@@ -1,0 +1,39 @@
+﻿篇,臂,模型,项,结果,说明
+Z13,B4,qwen2.5-7b-instruct,doi,PASS,gold=10.1002/adma.201301244 out=10.1002/adma.201301244
+Z13,B4,qwen2.5-7b-instruct,journal_year,PASS,gold=adv. mater/2013 out=Adv. Mater./2013
+Z13,B4,qwen2.5-7b-instruct,material_thickness,FAIL,gold=0.75 out=MoS2/None
+Z13,B4,qwen2.5-7b-instruct,layer,PASS,gold=单层 out=单层
+Z13,B4,qwen2.5-7b-instruct,electrode,FAIL,"gold=['ti', 'au']/[10, 80] out={'material': 'Ti/Au', 'thickness_nm': None}"
+Z13,B4,qwen2.5-7b-instruct,best_responsivity,FAIL,gold=2200 out=None
+Z13,B4,qwen2.5-7b-instruct,conditions,FAIL,"gold={'wave': 532, 'power_w': None, 'vds': 1, 'vg': 100} out={} | 波长False 偏压False"
+Z13,B4,qwen2.5-7b-instruct,zero_gate,PASS,gold=None out=None
+C12,B4,qwen2.5-7b-instruct,doi,FAIL,gold=10.1002/adma.201201909 out=
+C12,B4,qwen2.5-7b-instruct,journal_year,PASS,gold=adv. mater/2012 out=Adv. Mater./2012
+C12,B4,qwen2.5-7b-instruct,material_thickness,FAIL,gold=20 out=MoS2/None
+C12,B4,qwen2.5-7b-instruct,layer,PASS,gold=多层 out=多层(>10层)
+C12,B4,qwen2.5-7b-instruct,electrode,FAIL,"gold=['au']/[300] out={'material': 'Ti/Au', 'thickness_nm': None}"
+C12,B4,qwen2.5-7b-instruct,conditions,FAIL,"gold={'wave': 633, 'power_w': None, 'vds': 1, 'vg': -3} out={} | 波长False 偏压False 栅压False"
+C12,B4,qwen2.5-7b-instruct,zero_gate,FAIL,gold=None out={}
+C12,B4,qwen2.5-7b-instruct,attribution,FAIL,out=原文未明确提及具体器件数量及性能归属
+W15,B4,qwen2.5-7b-instruct,doi,PASS,gold=10.1002/adfm.201500216 out=10.1002/adfm.201500216
+W15,B4,qwen2.5-7b-instruct,journal_year,FAIL,gold=adv. funct. mater/2015 out=None/2015
+W15,B4,qwen2.5-7b-instruct,material_thickness,FAIL,gold=150 out=MoS2/None
+W15,B4,qwen2.5-7b-instruct,electrode,FAIL,"gold=['ag', 'au']/[50, 50] out={}"
+W15,B4,qwen2.5-7b-instruct,best_responsivity,FAIL,gold=0.3 out=None
+W15,B4,qwen2.5-7b-instruct,conditions,FAIL,"gold={'wave': 808, 'power_w': None, 'vds': 0, 'vg': None} out={} | 波长False 偏压False"
+W15,B4,qwen2.5-7b-instruct,zero_gate,FAIL,gold=0.3 out=None
+W15,B4,qwen2.5-7b-instruct,response_time,FAIL,"gold=3e-06/4e-05s out={'rise': None, 'fall': None}"
+C22,B4,qwen2.5-7b-instruct,doi,PASS,gold=10.1007/s40843-021-1955-0 out=10.1007/s40843-021-1955-0
+C22,B4,qwen2.5-7b-instruct,journal_year,FAIL,gold=sci china mater/2022 out=None/None
+C22,B4,qwen2.5-7b-instruct,material_thickness,FAIL,gold=0.8 out=MoS2/None
+C22,B4,qwen2.5-7b-instruct,layer,PASS,gold=单层 out=单层
+C22,B4,qwen2.5-7b-instruct,best_responsivity,FAIL,gold=703 out=None
+C22,B4,qwen2.5-7b-instruct,conditions,FAIL,"gold={'wave': 440, 'power_w': None, 'vds': -15, 'vg': None} out={'wavelength_nm': None, 'optical_power': None, 'vds_v': None, 'vg_v': None} | 波长False 偏压False"
+C22,B4,qwen2.5-7b-instruct,zero_gate,FAIL,gold=0.0084 out={}
+C22,B4,qwen2.5-7b-instruct,response_time,FAIL,gold=0.86/0.46s out={}
+K15,B4,qwen2.5-7b-instruct,doi,PASS,gold=10.1021/acs.nanolett.5b02559 out=10.1021/acs.nanolett.5b02559
+K15,B4,qwen2.5-7b-instruct,journal_year,PASS,gold=nano lett/2015 out=Nano Letters/2015
+K15,B4,qwen2.5-7b-instruct,layer,PASS,gold=单层 out=单层 / 双层
+K15,B4,qwen2.5-7b-instruct,best_responsivity,FAIL,gold=50000 out=103
+K15,B4,qwen2.5-7b-instruct,conditions,FAIL,"gold={'wave': 635, 'power_w': None, 'vds': 5, 'vg': 0} out={'wavelength_nm': None, 'optical_power': None, 'vds_v': None, 'vg_v': None} | 波长False 偏压False 栅压False"
+K15,B4,qwen2.5-7b-instruct,zero_gate,FAIL,gold=10000 out=None

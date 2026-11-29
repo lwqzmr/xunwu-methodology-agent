@@ -1,0 +1,167 @@
+{
+  "model": "qwen2.5-7b-instruct",
+  "arm": "B4",
+  "key": "W15",
+  "data": {
+    "doi": "10.1002/adfm.201500216",
+    "journal_year": {
+      "journal": null,
+      "year": 2015
+    },
+    "material_thickness_nm": {
+      "material": "MoS2",
+      "thickness_nm": null
+    },
+    "layer_count": "单层",
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {},
+    "best_responsivity_aw": null,
+    "responsivity_conditions": {},
+    "zero_gate_responsivity_aw": null,
+    "response_time": {
+      "rise": null,
+      "fall": null
+    },
+    "device_count_and_attribution": {
+      "count": null,
+      "note": "原文未明确指出具体有几个独立器件"
+    }
+  },
+  "_parts": {
+    "doi": {
+      "doi": "10.1002/adfm.201500216"
+    },
+    "journal_year": {
+      "journal": null,
+      "year": 2015
+    },
+    "material_thickness_nm": {
+      "material": "MoS2",
+      "thickness_nm": null
+    },
+    "layer_count": {
+      "layer_count": "单层"
+    },
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {},
+    "best_responsivity_aw": {
+      "best_responsivity_aw": null
+    },
+    "responsivity_conditions": {},
+    "zero_gate_responsivity_aw": {
+      "zero_gate_responsivity_aw": null
+    },
+    "response_time": {
+      "rise": null,
+      "fall": null
+    },
+    "device_count_and_attribution": {
+      "count": null,
+      "note": "原文未明确指出具体有几个独立器件"
+    }
+  },
+  "_plan": {
+    "doi": [
+      "DOI"
+    ],
+    "journal_year": [
+      "WILEY-VCH Verlag GmbH & Co. KGaA",
+      "2015"
+    ],
+    "material_thickness_nm": [
+      "MoS2",
+      "thickness"
+    ],
+    "layer_count": [
+      "monolayer"
+    ],
+    "channel_lw_um": [
+      "length",
+      "width"
+    ],
+    "electrode": [
+      "Ti/Au"
+    ],
+    "best_responsivity_aw": [
+      "responsivity",
+      "A/W"
+    ],
+    "responsivity_conditions": [
+      "measurement",
+      "conditions"
+    ],
+    "zero_gate_responsivity_aw": [
+      "zero gate",
+      "responsivity"
+    ],
+    "response_time": [
+      "response time"
+    ],
+    "device_count_and_attribution": [
+      "device count"
+    ]
+  },
+  "_stat": {
+    "doi": [
+      1,
+      9,
+      false
+    ],
+    "journal_year": [
+      2,
+      10,
+      false
+    ],
+    "material_thickness_nm": [
+      2,
+      10,
+      false
+    ],
+    "layer_count": [
+      1,
+      10,
+      false
+    ],
+    "channel_lw_um": [
+      2,
+      10,
+      false
+    ],
+    "electrode": [
+      1,
+      0,
+      true
+    ],
+    "best_responsivity_aw": [
+      2,
+      6,
+      false
+    ],
+    "responsivity_conditions": [
+      2,
+      10,
+      false
+    ],
+    "zero_gate_responsivity_aw": [
+      2,
+      6,
+      false
+    ],
+    "response_time": [
+      1,
+      2,
+      true
+    ],
+    "device_count_and_attribution": [
+      1,
+      14,
+      true
+    ]
+  }
+}

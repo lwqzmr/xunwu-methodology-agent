@@ -1,0 +1,150 @@
+{
+  "model": "qwen2.5-7b-instruct",
+  "arm": "B4",
+  "key": "C22",
+  "data": {
+    "doi": "10.1007/s40843-021-1955-0",
+    "journal_year": {},
+    "material_thickness_nm": {
+      "material": "MoS2",
+      "thickness_nm": null
+    },
+    "layer_count": "单层",
+    "channel_lw_um": {},
+    "electrode": {},
+    "best_responsivity_aw": null,
+    "responsivity_conditions": {
+      "wavelength_nm": null,
+      "optical_power": null,
+      "vds_v": null,
+      "vg_v": null
+    },
+    "zero_gate_responsivity_aw": {},
+    "response_time": {},
+    "device_count_and_attribution": {
+      "count": null,
+      "note": "原文未明确说明器件的数量"
+    }
+  },
+  "_parts": {
+    "doi": {
+      "doi": "10.1007/s40843-021-1955-0"
+    },
+    "journal_year": {},
+    "material_thickness_nm": {
+      "material": "MoS2",
+      "thickness_nm": null
+    },
+    "layer_count": {
+      "layer_count": "单层"
+    },
+    "channel_lw_um": {},
+    "electrode": {},
+    "best_responsivity_aw": {
+      "best_responsivity_aw": null
+    },
+    "responsivity_conditions": {
+      "wavelength_nm": null,
+      "optical_power": null,
+      "vds_v": null,
+      "vg_v": null
+    },
+    "zero_gate_responsivity_aw": {},
+    "response_time": {},
+    "device_count_and_attribution": {
+      "count": null,
+      "note": "原文未明确说明器件的数量"
+    }
+  },
+  "_plan": {
+    "doi": [
+      "10.1007/s40843-021-1955-0"
+    ],
+    "journal_year": [
+      "Sci China Mater",
+      "2022"
+    ],
+    "material_thickness_nm": [
+      "monolayer",
+      "MoS2"
+    ],
+    "layer_count": [
+      "monolayer"
+    ],
+    "channel_lw_um": [],
+    "electrode": [],
+    "best_responsivity_aw": [
+      "response",
+      "A W"
+    ],
+    "responsivity_conditions": [
+      "asymmetric Fabry-Perot cavity"
+    ],
+    "zero_gate_responsivity_aw": [
+      "Vg = 0 V"
+    ],
+    "response_time": [
+      "response time"
+    ],
+    "device_count_and_attribution": [
+      "heterojunction PD"
+    ]
+  },
+  "_stat": {
+    "doi": [
+      1,
+      1,
+      true
+    ],
+    "journal_year": [
+      2,
+      10,
+      false
+    ],
+    "material_thickness_nm": [
+      2,
+      10,
+      false
+    ],
+    "layer_count": [
+      1,
+      10,
+      false
+    ],
+    "channel_lw_um": [
+      0,
+      0,
+      true
+    ],
+    "electrode": [
+      0,
+      0,
+      true
+    ],
+    "best_responsivity_aw": [
+      2,
+      10,
+      false
+    ],
+    "responsivity_conditions": [
+      1,
+      3,
+      false
+    ],
+    "zero_gate_responsivity_aw": [
+      1,
+      0,
+      true
+    ],
+    "response_time": [
+      1,
+      0,
+      true
+    ],
+    "device_count_and_attribution": [
+      1,
+      10,
+      false
+    ]
+  }
+}

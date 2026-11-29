@@ -1,0 +1,65 @@
+[A] R00: 4/6  3.6s
+     X reserve   gold=h_10 pred=h_07
+     O merge     gold=h_08 pred=h_08
+     X fx        gold=h_04 pred=h_02
+     O wac       gold=h_11 pred=h_11
+     O refund    gold=h_16 pred=h_16
+     O aging     gold=h_12 pred=h_12
+[A] R01: 4/6  3.5s
+     O release   gold=h_06 pred=h_06
+     X taxsplit  gold=h_09 pred=h_02
+     O credit    gold=h_15 pred=h_15
+     X rop       gold=h_01 pred=h_07
+     O split     gold=h_03 pred=h_03
+     O freight   gold=h_10 pred=h_10
+[A] R02: 4/6  3.4s
+     X unbundle  gold=h_10 pred=h_05
+     O round     gold=h_11 pred=h_11
+     O fifo      gold=h_03 pred=h_03
+     X tier      gold=h_04 pred=h_08
+     O cycle     gold=h_14 pred=h_14
+     O promo     gold=h_15 pred=h_15
+[A] R03: 5/6  3.5s
+     O merge     gold=h_15 pred=h_15
+     X fx        gold=h_17 pred=h_10
+     O wac       gold=h_03 pred=h_03
+     O refund    gold=h_07 pred=h_07
+     O aging     gold=h_02 pred=h_02
+     O reserve   gold=h_18 pred=h_18
+
+[B] 洞察提炼 5.0s, 239 字
+- 同一收货人订单合并通常涉及循环和条件判断。
+- 计算运费规则常包含固定值与变量值的组合逻辑。
+- 货物出库遵循先进先出原则时会用到列表操作及索引变化。
+- 处理退货冲销需关注库存数量调整与收入记录更新。
+- 预售锁库涉及标记和锁定可售库存的操作。
+- 计算加权平均成本通常需要累加和除法运算。
+- 按批次拆分出库单可能包含多条件分支判断。
+- 信用额度校验逻辑中会用到数值比较与累计操作。
+- 库龄分档规则可通过简单的条件语句实现。
+- 预售锁库解除通常涉及时间或状态判断。
+[C] E0 R04: 6/6  示例0条  3.4s
+[C] E0 R05: 4/6  示例0条  3.4s
+[C] E0 R06: 4/6  示例0条  3.5s
+[C] E0 R07: 4/6  示例0条  3.4s
+  → E0 合计 18/24
+
+[C] E1 R04: 6/6  示例0条  3.5s
+[C] E1 R05: 4/6  示例0条  3.4s
+[C] E1 R06: 5/6  示例0条  3.4s
+[C] E1 R07: 5/6  示例0条  3.4s
+  → E1 合计 20/24
+
+[C] E2 R04: 4/6  示例6条  3.6s
+[C] E2 R05: 4/6  示例6条  3.6s
+[C] E2 R06: 2/6  示例6条  3.7s
+[C] E2 R07: 4/6  示例6条  3.6s
+  → E2 合计 14/24
+
+[C] E3 R04: 0/6  示例0条  3.1s
+[C] E3 R05: 0/6  示例0条  3.0s
+[C] E3 R06: 0/6  示例0条  3.0s
+[C] E3 R07: 0/6  示例0条  3.0s
+  → E3 合计 0/24
+
+完成。

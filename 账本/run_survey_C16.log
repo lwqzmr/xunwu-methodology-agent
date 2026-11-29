@@ -1,0 +1,55 @@
+[A0] C00: 0.000  5.2s  pred=0 真值=6  覆盖=None  finish=stop 61
+[A0] C01: 0.000  2.3s  pred=0 真值=7  覆盖=None  finish=stop 16
+[A0] C02: 0.000  2.9s  pred=0 真值=5  覆盖=None  finish=stop 52
+[A0] C03: 0.000  2.7s  pred=0 真值=3  覆盖=None  finish=stop 39
+[A0] C04: 0.000  3.0s  pred=0 真值=6  覆盖=None  finish=stop 61
+[A0] C05: 0.000  3.1s  pred=0 真值=10  覆盖=None  finish=stop 73
+[A0] C06: 0.000  2.6s  pred=0 真值=3  覆盖=None  finish=stop 26
+[A0] C07: 0.000  3.4s  pred=0 真值=7  覆盖=None  finish=stop 73
+[A0] C08: 0.000  2.8s  pred=0 真值=5  覆盖=None  finish=stop 38
+[A0] C09: 0.250  2.7s  pred=4 真值=4  覆盖=None  finish=stop 27
+[A0] C10: 0.000  2.6s  pred=0 真值=1  覆盖=None  finish=stop 26
+[A0] C11: 0.000  2.7s  pred=0 真值=6  覆盖=None  finish=stop 28
+[A0] C12: 0.000  3.1s  pred=0 真值=7  覆盖=None  finish=stop 61
+[A0] C13: 0.000  2.8s  pred=0 真值=8  覆盖=None  finish=stop 39
+[A0] C14: 0.000  2.9s  pred=0 真值=6  覆盖=None  finish=stop 49
+[A0] C15: 0.000  2.7s  pred=0 真值=7  覆盖=None  finish=stop 29
+  → A0 平均 0.015625
+
+[A2] C00: 0.222  15.2s  pred=3 真值=6  覆盖=0.75  finish=stop 920tok/rows=30
+[A2] C01: 1.000  20.0s  pred=7 真值=7  覆盖=1.0  finish=stop 1217tok/rows=40
+[A2] C02: 1.000  20.3s  pred=5 真值=5  覆盖=1.0  finish=stop 1229tok/rows=40
+[A2] C03: 1.000  20.2s  pred=3 真值=3  覆盖=1.0  finish=stop 1214tok/rows=40
+[A2] C04: 0.000  16.2s  pred=2 真值=6  覆盖=0.775  finish=stop 944tok/rows=31
+[A2] C05: 1.000  20.2s  pred=10 真值=10  覆盖=1.0  finish=stop 1210tok/rows=40
+[A2] C06: 1.000  20.4s  pred=3 真值=3  覆盖=1.0  finish=stop 1210tok/rows=40
+[A2] C07: 1.000  20.5s  pred=7 真值=7  覆盖=1.0  finish=stop 1214tok/rows=40
+[A2] C08: 1.000  20.5s  pred=5 真值=5  覆盖=1.0  finish=stop 1215tok/rows=40
+[A2] C09: 1.000  20.5s  pred=4 真值=4  覆盖=1.0  finish=stop 1218tok/rows=40
+[A2] C10: 1.000  20.3s  pred=1 真值=1  覆盖=1.0  finish=stop 1200tok/rows=40
+[A2] C11: 1.000  20.1s  pred=6 真值=6  覆盖=0.975  finish=stop 1185tok/rows=39
+[A2] C12: 0.923  20.7s  pred=6 真值=7  覆盖=1.0  finish=stop 1225tok/rows=40
+[A2] C13: 1.000  20.7s  pred=8 真值=8  覆盖=1.0  finish=stop 1223tok/rows=40
+[A2] C14: 1.000  20.5s  pred=6 真值=6  覆盖=1.0  finish=stop 1199tok/rows=40
+[A2] C15: 1.000  20.9s  pred=7 真值=7  覆盖=1.0  finish=stop 1220tok/rows=40
+  → A2 平均 0.884（覆盖 0.969）
+
+[A4] C00: 1.000  0.0s  pred=6 真值=6  覆盖=1.0  finish=chunked Nonetok/rows=40
+[A4] C01: 1.000  0.0s  pred=7 真值=7  覆盖=1.0  finish=chunked Nonetok/rows=40
+[A4] C02: 1.000  0.0s  pred=5 真值=5  覆盖=1.0  finish=chunked Nonetok/rows=40
+[A4] C03: 1.000  0.0s  pred=3 真值=3  覆盖=1.0  finish=chunked Nonetok/rows=40
+[A4] C04: 1.000  0.0s  pred=6 真值=6  覆盖=1.0  finish=chunked Nonetok/rows=40
+[A4] C05: 1.000  0.0s  pred=10 真值=10  覆盖=1.0  finish=chunked Nonetok/rows=40
+[A4] C06: 1.000  0.0s  pred=3 真值=3  覆盖=1.0  finish=chunked Nonetok/rows=40
+[A4] C07: 1.000  0.0s  pred=7 真值=7  覆盖=1.0  finish=chunked Nonetok/rows=40
+[A4] C08: 1.000  0.0s  pred=5 真值=5  覆盖=1.0  finish=chunked Nonetok/rows=40
+[A4] C09: 1.000  0.0s  pred=4 真值=4  覆盖=1.0  finish=chunked Nonetok/rows=40
+[A4] C10: 1.000  0.0s  pred=1 真值=1  覆盖=1.0  finish=chunked Nonetok/rows=40
+[A4] C11: 1.000  0.0s  pred=6 真值=6  覆盖=1.0  finish=chunked Nonetok/rows=40
+[A4] C12: 1.000  0.0s  pred=7 真值=7  覆盖=1.0  finish=chunked Nonetok/rows=40
+[A4] C13: 1.000  0.0s  pred=8 真值=8  覆盖=1.0  finish=chunked Nonetok/rows=40
+[A4] C14: 1.000  0.0s  pred=6 真值=6  覆盖=1.0  finish=chunked Nonetok/rows=40
+[A4] C15: 1.000  0.0s  pred=7 真值=7  覆盖=1.0  finish=chunked Nonetok/rows=40
+  → A4 平均 1.000（覆盖 1.000）
+
+汇总： {'A0': 0.016, 'A2': 0.884, 'A4': 1.0}

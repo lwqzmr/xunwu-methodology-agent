@@ -1,0 +1,34 @@
+{
+  "doi": [
+    "10.1007/s40843-021-1955-0"
+  ],
+  "journal_year": [
+    "Sci China Mater",
+    "2022"
+  ],
+  "material_thickness_nm": [
+    "monolayer",
+    "MoS2"
+  ],
+  "layer_count": [
+    "monolayer"
+  ],
+  "channel_lw_um": [],
+  "electrode": [],
+  "best_responsivity_aw": [
+    "response",
+    "A W"
+  ],
+  "responsivity_conditions": [
+    "asymmetric Fabry-Perot cavity"
+  ],
+  "zero_gate_responsivity_aw": [
+    "Vg = 0 V"
+  ],
+  "response_time": [
+    "response time"
+  ],
+  "device_count_and_attribution": [
+    "heterojunction PD"
+  ]
+}

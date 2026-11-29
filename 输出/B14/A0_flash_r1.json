@@ -1,0 +1,50 @@
+{
+  "key": "B14",
+  "arm": "A0",
+  "model": "flash",
+  "rep": 1,
+  "data": {
+    "doi": "10.1021/nl5008085",
+    "journal_year": {
+      "journal": "Nano Letters",
+      "year": 2014
+    },
+    "material_thickness_nm": {
+      "material": "few-layer black phosphorus (b-P)",
+      "thickness_nm": 8
+    },
+    "layer_count": "多层(>10层)",
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {
+      "material": "Ti/Au (Ti 5 nm / Au 50 nm)",
+      "thickness_nm": null
+    },
+    "best_responsivity_aw": 0.0048,
+    "responsivity_conditions": {
+      "wavelength_nm": 640,
+      "optical_power": null,
+      "vds_v": 0.2,
+      "vg_v": 0
+    },
+    "zero_gate_responsivity_aw": 0.0048,
+    "response_time": {
+      "rise": "1 ms",
+      "fall": "4 ms"
+    },
+    "device_count_and_attribution": {
+      "count": 6,
+      "note": "论文研究了 6 个独立的 b-P FET 器件（Figure S1、S5、S6、S7 中的 6 个 panel 一一对应）；正文展示的器件是 Device 6（厚度 8 nm，约 15 层），最高响应度 4.8 mA/W（λ = 640 nm，Vds = 200 mV，Vg = 0 V）属于该 Device 6。"
+    }
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 8871,
+  "completion_tokens": 1600,
+  "reasoning_tokens": 1282,
+  "error": null,
+  "seconds": 7.7,
+  "artifact_sha": null,
+  "raw": "{\"doi\": \"10.1021/nl5008085\", \"journal_year\": {\"journal\": \"Nano Letters\", \"year\": 2014}, \"material_thickness_nm\": {\"material\": \"few-layer black phosphorus (b-P)\", \"thickness_nm\": 8}, \"layer_count\": \"多层(>10层)\", \"channel_lw_um\": {\"L\": null, \"W\": null}, \"electrode\": {\"material\": \"Ti/Au (Ti 5 nm / Au 50 nm)\", \"thickness_nm\": null}, \"best_responsivity_aw\": 0.0048, \"responsivity_conditions\": {\"wavelength_nm\": 640, \"optical_power\": null, \"vds_v\": 0.2, \"vg_v\": 0}, \"zero_gate_responsivity_aw\": 0.0048, \"response_time\": {\"rise\": \"1 ms\", \"fall\": \"4 ms\"}, \"device_count_and_attribution\": {\"count\": 6, \"note\": \"论文研究了 6 个独立的 b-P FET 器件（Figure S1、S5、S6、S7 中的 6 个 panel 一一对应）；正文展示的器件是 Device 6（厚度 8 nm，约 15 层），最高响应度 4.8 mA/W（λ = 640 nm，Vds = 200 mV，Vg = 0 V）属于该 Device 6。\"}}"
+}

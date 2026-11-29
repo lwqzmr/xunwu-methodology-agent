@@ -1,0 +1,50 @@
+{
+  "key": "D14",
+  "arm": "A0",
+  "model": "flash",
+  "rep": 1,
+  "data": {
+    "doi": "10.1021/nn5027388",
+    "journal_year": {
+      "journal": "ACS Nano",
+      "year": 2014
+    },
+    "material_thickness_nm": {
+      "material": "black phosphorus",
+      "thickness_nm": 11
+    },
+    "layer_count": "少层(3-10层)",
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {
+      "material": "Ni/Au",
+      "thickness_nm": null
+    },
+    "best_responsivity_aw": 3.54,
+    "responsivity_conditions": {
+      "wavelength_nm": 633,
+      "optical_power": "1 μW",
+      "vds_v": 2,
+      "vg_v": null
+    },
+    "zero_gate_responsivity_aw": null,
+    "response_time": {
+      "rise": null,
+      "fall": null
+    },
+    "device_count_and_attribution": {
+      "count": 4,
+      "note": "主器件（BP约11 nm，图3-5）；光电流映射器件（BP约22 nm，图6）；SI图S1a和S1b所示另外两个器件。最高响应度3.54 A/W（Vd=+2 V，1 μW）来自SI所述one particular device，原文未明确其编号。"
+    }
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 10232,
+  "completion_tokens": 9530,
+  "reasoning_tokens": 9286,
+  "error": null,
+  "seconds": 47.5,
+  "artifact_sha": null,
+  "raw": "{\"doi\":\"10.1021/nn5027388\",\"journal_year\":{\"journal\":\"ACS Nano\",\"year\":2014},\"material_thickness_nm\":{\"material\":\"black phosphorus\",\"thickness_nm\":11},\"layer_count\":\"少层(3-10层)\",\"channel_lw_um\":{\"L\":null,\"W\":null},\"electrode\":{\"material\":\"Ni/Au\",\"thickness_nm\":null},\"best_responsivity_aw\":3.54,\"responsivity_conditions\":{\"wavelength_nm\":633,\"optical_power\":\"1 μW\",\"vds_v\":2,\"vg_v\":null},\"zero_gate_responsivity_aw\":null,\"response_time\":{\"rise\":null,\"fall\":null},\"device_count_and_attribution\":{\"count\":4,\"note\":\"主器件（BP约11 nm，图3-5）；光电流映射器件（BP约22 nm，图6）；SI图S1a和S1b所示另外两个器件。最高响应度3.54 A/W（Vd=+2 V，1 μW）来自SI所述one particular device，原文未明确其编号。\"}}"
+}

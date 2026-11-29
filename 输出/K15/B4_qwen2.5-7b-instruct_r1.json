@@ -1,0 +1,181 @@
+{
+  "model": "qwen2.5-7b-instruct",
+  "arm": "B4",
+  "key": "K15",
+  "data": {
+    "doi": "10.1021/acs.nanolett.5b02559",
+    "journal_year": {
+      "journal": "Nano Letters",
+      "year": 2015
+    },
+    "material_thickness_nm": {
+      "material": "MoS2",
+      "thickness_nm": 1
+    },
+    "layer_count": "单层 / 双层",
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {},
+    "best_responsivity_aw": 103,
+    "responsivity_conditions": {
+      "wavelength_nm": null,
+      "optical_power": null,
+      "vds_v": null,
+      "vg_v": null
+    },
+    "zero_gate_responsivity_aw": null,
+    "response_time": {
+      "rise": null,
+      "fall": null
+    },
+    "device_count_and_attribution": {
+      "count": null,
+      "note": "原文未明确指出具体器件的数量"
+    }
+  },
+  "_parts": {
+    "doi": {
+      "doi": "10.1021/acs.nanolett.5b02559"
+    },
+    "journal_year": {
+      "journal": "Nano Letters",
+      "year": 2015
+    },
+    "material_thickness_nm": {
+      "material": "MoS2",
+      "thickness_nm": 1
+    },
+    "layer_count": {
+      "layer_count": "单层 / 双层"
+    },
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {},
+    "best_responsivity_aw": {
+      "best_responsivity_aw": 103
+    },
+    "responsivity_conditions": {
+      "wavelength_nm": null,
+      "optical_power": null,
+      "vds_v": null,
+      "vg_v": null
+    },
+    "zero_gate_responsivity_aw": {
+      "zero_gate_responsivity_aw": null
+    },
+    "response_time": {
+      "rise": null,
+      "fall": null
+    },
+    "device_count_and_attribution": {
+      "count": null,
+      "note": "原文未明确指出具体器件的数量"
+    }
+  },
+  "_plan": {
+    "doi": [
+      "DOI"
+    ],
+    "journal_year": [
+      "ICFO-Institut",
+      "2019"
+    ],
+    "material_thickness_nm": [
+      "monolayer",
+      "bilayer",
+      "MoS2"
+    ],
+    "layer_count": [
+      "monolayer",
+      "bilayer"
+    ],
+    "channel_lw_um": [
+      "length",
+      "width"
+    ],
+    "electrode": [
+      "Ti/Au"
+    ],
+    "best_responsivity_aw": [
+      "responsivity",
+      "A/W"
+    ],
+    "responsivity_conditions": [
+      "test",
+      "conditions"
+    ],
+    "zero_gate_responsivity_aw": [
+      "Vg=0",
+      "response"
+    ],
+    "response_time": [
+      "response",
+      "time"
+    ],
+    "device_count_and_attribution": [
+      "devices",
+      "performance"
+    ]
+  },
+  "_stat": {
+    "doi": [
+      1,
+      5,
+      false
+    ],
+    "journal_year": [
+      2,
+      7,
+      true
+    ],
+    "material_thickness_nm": [
+      3,
+      10,
+      false
+    ],
+    "layer_count": [
+      2,
+      10,
+      false
+    ],
+    "channel_lw_um": [
+      2,
+      7,
+      false
+    ],
+    "electrode": [
+      1,
+      0,
+      true
+    ],
+    "best_responsivity_aw": [
+      2,
+      10,
+      false
+    ],
+    "responsivity_conditions": [
+      2,
+      10,
+      false
+    ],
+    "zero_gate_responsivity_aw": [
+      2,
+      10,
+      false
+    ],
+    "response_time": [
+      2,
+      10,
+      false
+    ],
+    "device_count_and_attribution": [
+      2,
+      10,
+      false
+    ]
+  }
+}

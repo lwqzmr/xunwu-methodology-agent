@@ -1,0 +1,50 @@
+{
+  "key": "C12",
+  "arm": "A0",
+  "model": "flash",
+  "rep": 1,
+  "data": {
+    "doi": "10.1002/adma.201201909",
+    "journal_year": {
+      "journal": "Advanced Materials",
+      "year": 2012
+    },
+    "material_thickness_nm": {
+      "material": "MoS2",
+      "thickness_nm": 20
+    },
+    "layer_count": "多层(>10层)",
+    "channel_lw_um": {
+      "L": 3,
+      "W": 7
+    },
+    "electrode": {
+      "material": "Ti/Au",
+      "thickness_nm": 300
+    },
+    "best_responsivity_aw": 0.1,
+    "responsivity_conditions": {
+      "wavelength_nm": null,
+      "optical_power": null,
+      "vds_v": null,
+      "vg_v": null
+    },
+    "zero_gate_responsivity_aw": null,
+    "response_time": {
+      "rise": null,
+      "fall": null
+    },
+    "device_count_and_attribution": {
+      "count": 3,
+      "note": "正文展示3个不同厚度器件（约60 nm、35 nm、20 nm）；最高响应度 >100 mA/W 未明确归属到具体器件；12 mA/W 的测量条件为633 nm、4–50 mW/cm2、Vds=1 V、Vgs=-3 V，但未明确其对应器件厚度。"
+    }
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 6013,
+  "completion_tokens": 7094,
+  "reasoning_tokens": 6808,
+  "error": null,
+  "seconds": 36.7,
+  "artifact_sha": null,
+  "raw": "{\n  \"doi\": \"10.1002/adma.201201909\",\n  \"journal_year\": {\"journal\": \"Advanced Materials\", \"year\": 2012},\n  \"material_thickness_nm\": {\"material\": \"MoS2\", \"thickness_nm\": 20},\n  \"layer_count\": \"多层(>10层)\",\n  \"channel_lw_um\": {\"L\": 3, \"W\": 7},\n  \"electrode\": {\"material\": \"Ti/Au\", \"thickness_nm\": 300},\n  \"best_responsivity_aw\": 0.1,\n  \"responsivity_conditions\": {\"wavelength_nm\": null, \"optical_power\": null, \"vds_v\": null, \"vg_v\": null},\n  \"zero_gate_responsivity_aw\": null,\n  \"response_time\": {\"rise\": null, \"fall\": null},\n  \"device_count_and_attribution\": {\"count\": 3, \"note\": \"正文展示3个不同厚度器件（约60 nm、35 nm、20 nm）；最高响应度 >100 mA/W 未明确归属到具体器件；12 mA/W 的测量条件为633 nm、4–50 mW/cm2、Vds=1 V、Vgs=-3 V，但未明确其对应器件厚度。\"}\n}"
+}

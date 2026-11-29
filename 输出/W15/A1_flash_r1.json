@@ -1,0 +1,50 @@
+{
+  "key": "W15",
+  "arm": "A1",
+  "model": "flash",
+  "rep": 1,
+  "data": {
+    "doi": "10.1002/adfm.201500216",
+    "journal_year": {
+      "journal": "Advanced Functional Materials",
+      "year": 2015
+    },
+    "material_thickness_nm": {
+      "material": "MoS2 (sputter-deposited, vertically standing layered film)",
+      "thickness_nm": 150
+    },
+    "layer_count": "多层(>10层)",
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {
+      "material": "Ag top contact / Au back contact",
+      "thickness_nm": 50
+    },
+    "best_responsivity_aw": 0.3,
+    "responsivity_conditions": {
+      "wavelength_nm": 808,
+      "optical_power": "1 mW cm−2",
+      "vds_v": 0,
+      "vg_v": null
+    },
+    "zero_gate_responsivity_aw": 0.3,
+    "response_time": {
+      "rise": "3 µs",
+      "fall": "40 µs"
+    },
+    "device_count_and_attribution": {
+      "count": 1,
+      "note": "论文中的性能器件只有一个，即 MoS2/p-Si 异质结光电探测器（有效面积由 3 mm × 3 mm 的 SiO2 窗口限定，为 9 mm2）；所有性能（响应度约 300 mA W−1、探测率约 10^13 Jones、上升时间 3 µs、下降时间 40 µs）均来自这一器件；Ag/MoS2/Ag 叠层（图 S1）仅为验证欧姆接触的对照结构，不是性能器件；表 1 其余各行均为文献报道的其他 MoS2 基器件，不应计入本工作器件。"
+    }
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 12462,
+  "completion_tokens": 1740,
+  "reasoning_tokens": 1373,
+  "error": null,
+  "seconds": 9.5,
+  "artifact_sha": "4ecb7b9880c99783",
+  "raw": "{\"doi\": \"10.1002/adfm.201500216\", \"journal_year\": {\"journal\": \"Advanced Functional Materials\", \"year\": 2015}, \"material_thickness_nm\": {\"material\": \"MoS2 (sputter-deposited, vertically standing layered film)\", \"thickness_nm\": 150}, \"layer_count\": \"多层(>10层)\", \"channel_lw_um\": {\"L\": null, \"W\": null}, \"electrode\": {\"material\": \"Ag top contact / Au back contact\", \"thickness_nm\": 50}, \"best_responsivity_aw\": 0.3, \"responsivity_conditions\": {\"wavelength_nm\": 808, \"optical_power\": \"1 mW cm−2\", \"vds_v\": 0, \"vg_v\": null}, \"zero_gate_responsivity_aw\": 0.3, \"response_time\": {\"rise\": \"3 µs\", \"fall\": \"40 µs\"}, \"device_count_and_attribution\": {\"count\": 1, \"note\": \"论文中的性能器件只有一个，即 MoS2/p-Si 异质结光电探测器（有效面积由 3 mm × 3 mm 的 SiO2 窗口限定，为 9 mm2）；所有性能（响应度约 300 mA W−1、探测率约 10^13 Jones、上升时间 3 µs、下降时间 40 µs）均来自这一器件；Ag/MoS2/Ag 叠层（图 S1）仅为验证欧姆接触的对照结构，不是性能器件；表 1 其余各行均为文献报道的其他 MoS2 基器件，不应计入本工作器件。\"}}"
+}

@@ -1,0 +1,45 @@
+{
+  "doi": [
+    "DOI"
+  ],
+  "journal_year": [
+    "ICFO-Institut",
+    "2019"
+  ],
+  "material_thickness_nm": [
+    "monolayer",
+    "bilayer",
+    "MoS2"
+  ],
+  "layer_count": [
+    "monolayer",
+    "bilayer"
+  ],
+  "channel_lw_um": [
+    "length",
+    "width"
+  ],
+  "electrode": [
+    "Ti/Au"
+  ],
+  "best_responsivity_aw": [
+    "responsivity",
+    "A/W"
+  ],
+  "responsivity_conditions": [
+    "test",
+    "conditions"
+  ],
+  "zero_gate_responsivity_aw": [
+    "Vg=0",
+    "response"
+  ],
+  "response_time": [
+    "response",
+    "time"
+  ],
+  "device_count_and_attribution": [
+    "devices",
+    "performance"
+  ]
+}

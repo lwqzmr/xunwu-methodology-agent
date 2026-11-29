@@ -1,0 +1,9 @@
+[A4] R00: 1.000  0.0s  pred=['D03', 'D04', 'D07'] 真值=['D03', 'D04', 'D07']  覆盖=0.542  finish=chunked Nonetok/rows=13
+[A4] R01: 1.000  0.0s  pred=['D14', 'D17', 'D22'] 真值=['D14', 'D17', 'D22']  覆盖=0.625  finish=chunked Nonetok/rows=15
+[A4] R02: 1.000  0.0s  pred=['D13', 'D14', 'D15'] 真值=['D13', 'D14', 'D15']  覆盖=1.0  finish=chunked Nonetok/rows=24
+[A4] R03: 1.000  0.0s  pred=['D01', 'D07', 'D18', 'D19'] 真值=['D01', 'D07', 'D18', 'D19']  覆盖=0.5  finish=chunked Nonetok/rows=12
+[A4] R04: 1.000  0.0s  pred=['D12', 'D16', 'D20', 'D22'] 真值=['D12', 'D16', 'D20', 'D22']  覆盖=0.75  finish=chunked Nonetok/rows=18
+[A4] R05: 1.000  0.0s  pred=['D07', 'D22', 'D24'] 真值=['D07', 'D22', 'D24']  覆盖=0.625  finish=chunked Nonetok/rows=15
+  → A4 平均 1.000（覆盖 0.674）
+
+汇总： {'A4': 1.0}

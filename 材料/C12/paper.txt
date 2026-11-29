@@ -1,0 +1,409 @@
+# 正文（已剥离参考文献）
+
+© 2012 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+5832
+www.advmat.de
+www.MaterialsViews.com
+wileyonlinelibrary.com
+COMMUNICATION
+ Woong  Choi ,  Mi Yeon  Cho ,  Aniruddha  Konar ,  Jong Hak  Lee ,  Gi-Beom  Cha ,  Soon Cheol  Hong , 
+ Sangsig  Kim ,  Jeongyong  Kim ,  Debdeep  Jena ,  Jinsoo  Joo , *  and  Sunkook  Kim * 
+ High-Detectivity Multilayer MoS 2 Phototransistors with 
+Spectral Response from Ultraviolet to Infrared 
+ Dr. J. H. Lee, Prof. S. Kim
+Department of Electronics and Radio Engineering
+Institute for Laser Engineering
+Kyung Hee University
+Gyeonggi, 446-701, South Korea
+E-mail: intel0616@gmail.com 
+ Prof. W. Choi
+School of Advanced Materials Engineering
+Kookmin University
+Seoul 136-702, South Korea 
+ Dr. M. Y. Cho, Prof. J. Joo 
+Department of Physics
+Korea University
+Seoul 136-713, South Korea
+E-mail: jjoo@korea.ac.kr 
+ Dr. A. Konar, Prof. D. Jena
+Department of Electrical Engineering
+University of Notre Dame
+Notre Dame, Indiana 46556, USA 
+ Dr. G.-B. Cha, Prof. S. C. Hong
+Department of Physics and Energy Harvest-Storage Research Center
+University of Ulsan
+Ulsan 680-749, South Korea 
+ Prof. J. Kim
+Department of Physics
+University of Incheon
+Incheon 406-772, South Korea 
+ Prof. S. Kim
+School of Electrical Engineering
+Korea University
+Seoul 136-713, South Korea 
+ DOI: 10.1002/adma.201201909 
+ Recently, one of the transition metal dichalcogenides MoS 2 has 
+generated substantial interest as a promising channel mate-
+rial for ﬁ eld-effect transistors (FETs), because of its intriguing 
+electrical [ 1 , 2 ] and optical properties. [ 3 ] For example, FETs using 
+single layer MoS 2 exhibited a high current ON/OFF ratio ( ∼ 10 8 ) 
+and a low subthreshold swing (SS,  ∼ 70 mV decade  − 1 ) with an 
+electron mobility of  ∼ 200 cm 2 V  − 1 s  − 1 in an HfO 2 /MoS 2 /SiO 2 
+dielectric environment. [ 1 ] In addition, single layer MoS 2 tran-
+sistors exhibited a higher photoresponsivity (7.5 mAW  − 1 ) than 
+graphene FETs, presenting a potential application as a photo 
+transistor. [ 3 ] Yet, the fabrication demands and the physics of 
+MoS 2 , among other reasons, suggest that multilayer MoS 2 may 
+be more attractive than single layer MoS 2 for FET applications 
+in a thin-ﬁ lm transistor (TFT) conﬁ guration. [ 4 ] For example, 
+the synthesis of single layer MoS 2 followed by the deposition 
+of an additional high- k dielectric layer may not be well-suited 
+for commercial fabrication processes. In addition, the density 
+of states in multilayer MoS 2 is three times higher than in single 
+layer MoS 2 , which can produce considerably high drive cur-
+rents in the ballistic limit. [ 5 ] In long-channel TFTs, multiple 
+conducting channels can be created by ﬁ eld-effects in multi-
+layer MoS 2, which can boost the current drive of TFTs, similar 
+to silicon-on-insulator MOSFETs. Moreover, multilayer MoS 2 
+offers a wider spectral response than single layer MoS 2  − from 
+ultraviolet (UV) to near infrared (NIR) wavelengths  − due to its 
+narrower bandgap, which can be advantageous in a variety of 
+photodetector applications. [ 6 ] However, multilayer MoS 2 and the 
+corresponding dichalcogenide semiconductors have not been 
+extensively studied for use in electronics or optoelectronics. [ 7 , 8 ] 
+The characteristics in the few early reports [ 9 , 10 ] are not particu-
+larly competitive with current TFT technologies. 
+ Therefore, in this work, we further explore the optoelec-
+tronic properties of multilayer MoS 2 TFTs and show a compel-
+ling case of multilayer MoS 2 phototransistors for applications 
+in photodetectors. In particular, the interesting optoelectronic 
+properties of our multilayer MoS 2 phototransistors could 
+potentially lead to their integration into touch screen panels 
+for ﬂ at panel or ﬂ exible display devices. Since the presence of 
+external millimeter-scale touch-detecting devices (e.g., using 
+capacitive or resistive touch sensors) in touch screen panels sig-
+niﬁ cantly degrades the image quality and brightness of these 
+display devices, integration of sub-micrometer phototransis-
+tors into touch screen panels has been suggested as a way of 
+minimizing the degradation. [ 11 ] While several semiconductors, 
+including amorphous InGaZnO, have been reported for uses 
+as phototransistors in touch screen panels, [ 12 ] problems, such 
+as high power consumption and reliability, remain due to their 
+high gate bias ( > 10 V), high SS ( > 100 mV decade  − 1 ) and notable 
+shift (a few V) in the threshold voltage during illumination. In 
+contrast, our multilayer MoS 2 phototransistors with an atomic-
+layer-deposited (ALD) Al 2 O 3 gate dielectric layer in a bottom 
+gate TFT conﬁ guration achieve high room temperature mobili-
+ties ( > 70 cm 2 V  − 1 s  − 1 ), a low operating gate bias ( < 5 V), and a 
+negligible shift in the threshold voltages during illumination. 
+Furthermore, our multilayer MoS 2 phototransistors exhibit 
+better optoelectronic properties than single layer MoS 2 photo-
+transistors, including a wider spectral response ( < ∼ 900 nm) 
+and higher photoresponsivity ( > 100 mAW  − 1 ). 
+ Before fabricating the MoS 2 phototransistors, we ﬁ rst meas-
+ured the optical absorption in multilayer MoS 2 ﬂ akes with dif-
+ferent thicknesses across the visible and near-infrared (NIR) 
+spectral ranges ( Figure  1 (a)). The thicknesses of MoS 2 ﬂ akes 
+measured by a tapping mode atomic force microscopy (AFM) 
+are  ∼ 40 nm,  ∼ 4 nm, and  ∼ 1 nm, in sequence. Regardless of 
+their thicknesses, all of the MoS 2 ﬂ akes show two excitonic 
+Adv. Mater. 2012, 24, 5832–5836
+
+5833
+www.advmat.de
+www.MaterialsViews.com
+wileyonlinelibrary.com
+© 2012 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+COMMUNICATION
+absorption peaks  − ‘A’ and ‘B’  − between 600 nm and 700 nm 
+arising from the K point of the Brillouin zone. [ 13 , 14 ] Their energy 
+differences are due to the spin-orbital splitting of the valence 
+band, as indicated in Figure  1 (b). For the thick MoS 2 ﬂ ake 
+(40 nm), an optical absorption tail  − labeled ‘I’  − is observed 
+through the indirect band transition at a 
+wavelength longer than  ∼ 700 nm. However, 
+as the thickness of MoS 2 ﬂ akes approached 
+1 nm, this absorption tail becomes weaker. 
+This observation is consistent with the fact 
+that single layer MoS 2 is a direct band gap 
+semiconductor where the lowest energy 
+interband transition occurs at the K point of 
+the Brillouin zone. [ 13 , 14 ] 
+ Next, multilayer MoS 2 TFTs are fabricated 
+as shown in  Figure  2 (a) and their electrical 
+transport properties are measured in a back-
+gated structure at room temperature. The 
+thicknesses of MoS 2 ﬂ akes are in the range 
+of 10–60 nm. Figures  2 (c)-(d) show the tran-
+sistor characteristics for multilayer MoS 2 
+TFTs (gate length  ∼ 3  μ m, width  ∼ 7  μ m, and 
+thickness of MoS 2 channel  ∼ 20 nm) with a 
+50-nm-thick ALD Al 2 O 3 gate insulator. The 
+integration of high- κ dielectrics allows lower 
+power consumption than SiO 2 ( κ  = 3.9) due 
+to increased gate capacitance and dielectric 
+screening of Coulomb scattering. [ 15 ] The measured current-
+voltage (I–V) behavior shows good agreement with a conven-
+tional long-channel NMOS transistor, exhibiting a linear triode 
+regime at low drain voltages (V ds ) and a saturation regime at 
+high V ds . Unlike the reported 2D-crystal-based electronics, such 
+as pristine graphene FETs [ 16 , 17 ] and single 
+layer MoS 2 TFTs, [ 3 ] our transistors exhibit 
+a current saturation at high V ds . Saturation 
+current at the “pinched-off” condition is 
+independent of V ds and is operated by the 
+gate voltage according to the CMOS square-
+law model, in which the high output resist-
+ance in the saturation regime is a key factor 
+to achieve a high voltage gain and to isolate 
+output from the input signal in digital cir-
+cuits. The representative multilayer MoS 2 
+TFT exhibits a maximum transconductance 
+(g m  = dI d /dV gs | Vds  = 0.2V ) of 3.12  μ S, and an 
+I on /I off of  ∼ 1  × 10 6 . Note that the leakage cur-
+rent through the back gate in the operating 
+regime is lower than the drain current by at 
+least eight orders of magnitude. Based on 
+the standard model of metal-oxide-semicon-
+ductor ﬁ eld-effect transistors (MOSFETs) 
+and a parallel plate model of gate capaci-
+tance, the ﬁ eld effect mobility ( μ eff  = Lg m /
+(WC ox V ds )) extracted from our experimental 
+transfer curves is  > 70 cm 2 V  − 1 s  − 1 in the linear 
+regime (V ds  = 0.2 V). Interestingly, our mul-
+tilayer MoS 2 transistors provide a higher 
+ μ eff than those reported in conventional 
+TFTs that are based on amorphous Si, low 
+temperature poly-Si, or amorphous oxide 
+semiconductors. [ 12 ] 
+ Figure 
+3 
+shows 
+the 
+optoelectronic 
+behavior of our multilayer MoS 2 phototran-
+sistors in the dark and under incident light 
+ Figure  1 .  (a) Absorption spectra of MoS 2 crystals with three different thicknesses. Absorption 
+peaks A and B correspond to the direct band transitions with the energy split from the valence 
+band spin-orbital coupling. Broad absorption tail ‘I’ corresponds to the indirect band transi-
+tion. As the MoS 2 crystal becomes thinner, this tail becomes weaker. (b) Band structure of 
+bulk MoS 2 . Direct band transitions A and B occur at K point. Indirect band transition I occurs 
+between the valence band maximum at  Γ point and the conduction band minimum. 
+ Figure 2 .  (a) Cross-sectional view and atomic force microscopy of multilayer MoS 2 TFTs consisting 
+of an ALD Al 2 O 3 gate insulator (50 nm), patterned Au electrodes (300 nm), and multilayer MoS 2 
+(thickness  ∼ 60 nm) as an active channel. (b) I–V characteristics of the multilayer MoS 2 (thickness 
+ ∼ 35 nm) transistor with a gate length of 3.2  μ m and MoS 2 width of 11  μ m. The I d -V gs curves 
+were measured under V ds  = 200 mV and 2 V. (c) I d –V ds curves recorded for various back-gated 
+voltages with a step of 0.5 V. 
+Adv. Mater. 2012, 24, 5832–5836
+ 15214095, 2012, 43, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.201201909 by Zhongshan University, Wiley Online Library on [23/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+5834
+www.advmat.de
+www.MaterialsViews.com
+wileyonlinelibrary.com
+© 2012 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+COMMUNICATION
+light illumination shows the dominating 
+effects of the thermionic and tunneling cur-
+rents, and the negligible contribution of the 
+photogenerated current. 
+ Figure 4 (a) schematically shows the car-
+rier proﬁ le along the MoS 2 channel in the 
+saturation regime of the transistor. The drain 
+voltage primarily controls the carrier proﬁ le 
+close to the drain region, which pinches off 
+the channel at high source-drain voltages. 
+This process leads to current saturation, as 
+shown in Figure  2 (c). When light is illumi-
+nated on the MoS 2 channel, carriers (both 
+electrons and holes) are generated due to the 
+band-to-band transition in addition to the elec-
+trons accumulated by the gate voltage. These 
+photogenerated carriers modify the carrier 
+proﬁ le along the channel particularly at the 
+drain side where the carrier density is van-
+ishingly small before illumination, as shown 
+in Figure  4 (b). The photogenerated electrons 
+and holes move in opposite directions under 
+the high source-drain electric ﬁ eld, leading 
+to a generation current (I G ) in addition to the 
+dark current. Hence, if  P in is the light power 
+incident on the surface of the MoS 2 ﬁ lm, the 
+residual power at a distance  x from the sur-
+face is given by  P(x)  = P in e  − α x , where  α is the 
+absorption coefﬁ cient of the MoS 2 ﬁ lm at 
+the incident photon energy. The amount of 
+power absorbed by a slab of MoS 2 with thick-
+ness  Δ x at a distance  x from the surface is  dR a  =  − (dP/dx) Δ x . 
+Then, the total power absorbed by the MoS 2 ﬁ lm of thickness 
+ d is  R a  = P in ( 1 -e  − α d ) . For  α d  < < 1, the absorbed power can be 
+written as  R a  = P in α d. Note that for a MoS 2 ﬁ lm with a thickness 
+with a schematic energy band diagram illustrating the photo-
+generation process of the electron-hole pairs. When a tung-
+sten lamp with  λ  = 630 nm and an intensity of 50 mWcm  − 2 
+is illuminated on the MoS 2 channel at V ds  = 1 V, we observe 
+a 10 3 –fold increase in I d in the “OFF-state”; 
+yet, the accumulation current in the “ON-
+state” is independent of the incident light 
+(see Figure  3 (a)). Such opposing behavior can 
+be explained by combining the dominant car-
+rier transport mechanisms in the two distinct 
+regimes: (i) photogenerated current, which 
+dominates the depletion regime, and (ii) 
+thermionic emission and tunneling current, 
+which dominate the accumulation regime. 
+Figure  3 (b) shows an energy band diagram 
+of a multilayer MoS 2 phototransistor with a 
+Schottky barrier. Under equilibrium condi-
+tions, the Schottky barrier ( Φ B ) between the 
+Ti/Au electrodes and the n-type semicon-
+ducting MoS 2 channel can be expressed as 
+ Φ B  =  Φ M – χ , where  Φ M is the Ti/Au metal 
+workfunction and  χ is the electron afﬁ nity 
+of MoS 2 . The schematic band diagram in the 
+OFF-state under light illumination depicts 
+the photogeneration of electron-hole pairs by 
+the absorption of light inside the MoS 2 . How-
+ever, the schematic band diagram in the ON-
+state during accumulation (V gs  > 0) under 
+ Figure  3 .  (a) Comparison of the I–V characteristics of an MoS 2 phototransistor under dark and 
+light illumination conditions ( λ ex  = 630 nm and power  ∼ 50 mWcm  − 2 ). b) Energy-band diagram 
+of a multilayer MoS 2 phototransistor with a Schottky barrier: Under equilibrium conditions, a 
+Schottky barrier ( Φ B ) between Ti/Au electrodes and an n-type semiconducting MoS 2 channel 
+can be expressed as  Φ B  =  Φ M – χ , where  χ is the electron afﬁ nity of MoS 2 and  Φ M is the Ti/Au 
+metal workfunction. (i) Schematic OFF-state band diagram under light illumination, depicting 
+the photogeneration of electron-hole pairs by the absorption of light inside MoS 2 . (ii) Sche-
+matic ON-state band diagram in accumulation (V gs  > 0) with light. Photocurrent generated 
+by light is negligible as thermionic and tunneling currents dominate channel current in the 
+accumulation regime. 
+ Figure  4 .  Schematic illustration of the carrier proﬁ le along the channel MoS 2 in the satu-
+ration regime (a) before and (b) after light illumination. Note that, due to photogenerated 
+carriers after illumination, the channel does not pinch-off at the drain side. (c) Comparison 
+between the theoretical model and the experimental measurements for the drain current under 
+illumination. 
+Adv. Mater. 2012, 24, 5832–5836
+ 15214095, 2012, 43, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.201201909 by Zhongshan University, Wiley Online Library on [23/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+5835
+www.advmat.de
+www.MaterialsViews.com
+wileyonlinelibrary.com
+© 2012 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+COMMUNICATION
+ To further characterize our phototransistors, the illumination 
+intensity-dependence of the transfer curves is measured under 
+a visible light (633 nm). As shown in Figure  5 (c), as the illumi-
+nation intensity increases from 4 mWcm  − 2 to 50 mWcm  − 2 , the 
+photocurrent also increases. Since the linear device response to 
+the incident light intensity is important, a plot of photocurrent 
+as a function of illumination intensity is shown in the inset of 
+Figure  5 (c) at V ds  = 1 V and V gs  = –3 V. The good linear output 
+between the photocurrents and the illumination intensity indi-
+cates that photocurrent is determined by the number of photo 
+generated carriers under illumination. From the slope of the 
+linear ﬁ t, a responsivity of  ∼ 12 mAW  − 1 is obtained, which is 
+consistent with the result in Figure  5 (b). In addition, the time-
+resolved photoresponse is measured for multiple illumina-
+tion cycles, as depicted in Figure  5 (d). Although an accurate 
+response time is not measurable within our experimental setup, 
+a nearly identical response was observed for multiple cycles, 
+which demonstrates the robustness and reproducibility of our 
+phototransistors. 
+ In conclusion, we fabricated phototransistors based on multi-
+layer MoS 2 ﬂ akes and investigated their optoelectronic proper-
+ties, including their photogeneration and photoresponse in wide-
+spectrum ranges. Due to its relatively small bandgap ( ∼ 1.3 eV), 
+multilayer MoS 2 can potentially be integrated into various optical 
+sensors that require a broad range of spectral responses from 
+UV to near-IR, as an alternative to the conventional GaN-, Si-, 
+and GaAs-based photodetectors. Furthermore, the high photo-
+responsivity ( > 100 mAW  − 1 ) of multilayer MoS 2 phototransis-
+tors, combined with their optical stability (i.e., no-shift in the 
+threshold voltage) under illumination, can be attractive for a 
+variety of industrial applications, including touch sensor panels, 
+image sensors, solar cells, and communication devices. 
+of 30 nm and an absorption coefﬁ cient of 
+ α  = 2  × 10 5 cm  − 1 , [ 18 ] only 60% of the incident 
+power is absorbed. If  h ν is the energy of an 
+incident photon, the number of electron-hole 
+pairs generated per unit time per unit area is 
+ G  = R a /h ν , where it is assumed that a single 
+photon generates only one electron-hole pair. 
+Deﬁ ning  τ as the carrier lifetime, the number 
+of excess electron and hole generated per 
+unit area is  Δ n  =  Δ p  =  G τ . Thus, the cur-
+rent due to these photogenerated carriers is 
+I G  = 2 Δ ne μ (W/L)V ds , where  e is the electronic 
+charge,  μ is the carrier mobility (assuming 
+an identical value for electrons and holes), 
+W is the device width, L is the device length, 
+and V ds is the applied source-drain voltage. 
+The total drain current under illumination 
+is therefore I D  = I D (dark)  + I G . By comparing 
+the experimentally measured current under 
+illumination with the theory, we determine 
+the carrier lifetime  τ to be 1.27 ns, as shown 
+in Figure  4 (c). Note that the photogenerated 
+current is not only proportional to V ds (as in 
+Figure  4 (c)), but it also varies linearly with 
+the incident power, which agrees well with the 
+experimental results (see inset of  Figure  5 (c)). 
+ As a next step, we also measure the dark 
+currents and photocurrents of the MoS 2 photo transistor across a 
+wide range of wavelengths and powers (Figure  5 ). In Figure  5 (a), 
+illuminating the phototransistor with monochromatic vis-
+ible light (455 nm, 530 nm, and 633 nm) at a power density of 
+50 mWcm  − 2 increases the current up to almost three orders of 
+magnitudes at an OFF-state gate bias. Under an infrared light 
+(850 nm), a signiﬁ cantly higher power density (2.3 Wcm  − 2 ) is 
+needed to increase the current by an order of magnitude at the 
+same gate bias. This low sensitivity for infrared light is related 
+to the weak absorption tail of the indirect band gap semicon-
+ductor MoS 2 at the wavelength of 850 nm. The performance of 
+the photo transistor as a photodetector can be evaluated by its 
+ﬁ gures of merit such as responsivity ( R ) and
+
+# 补充材料（SI）
+
+Copyright WILEY-VCH Verlag GmbH & Co. KGaA, 69469 Weinheim, Germany, 2012. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Supporting Information 
+ 
+ 
+for Adv. Mater., DOI: 10.1002/adma.201201909 
+ 
+High-Detectivity Multilayer MoS2 Phototransistors with 
+Spectral Response from Ultraviolet to Infrared 
+ 
+Woong Choi, Mi Yeon Cho, Aniruddha Konar, Jong Hak Lee, 
+Gi-Beom Cha, Soon Cheol Hong, Sangsig Kim, Jeongyong 
+Kim, Debdeep Jena, Jinsoo Joo,*  and Sunkook Kim* 
+
+ 
+ 
+ 
+Submitted to 
+ 
+ 
+1 
+Supporting Information 
+ 
+High-Detectivity Multilayer MoS2 Phototransistors with Spectral Response from 
+Ultraviolet to Infrared 
+ 
+By Woong Choi, Mi Yeon Cho, Aniruddha Konar, Jong Hak Lee, Gi-Beom Cha, Soon Cheol 
+Hong, Sangsig Kim, Jeongyong Kim, Debdeep Jena, Jinsoo Joo* and Sunkook Kim* 
+ 
+ 
+1. Optical images before and after device fabrication 
+ 
+ 

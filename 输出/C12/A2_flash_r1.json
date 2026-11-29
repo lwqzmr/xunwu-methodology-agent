@@ -1,0 +1,50 @@
+{
+  "key": "C12",
+  "arm": "A2",
+  "model": "flash",
+  "rep": 1,
+  "data": {
+    "doi": "10.1002/adma.201201909",
+    "journal_year": {
+      "journal": "Advanced Materials",
+      "year": 2012
+    },
+    "material_thickness_nm": {
+      "material": "多层MoS2",
+      "thickness_nm": 20
+    },
+    "layer_count": "多层(>10层)",
+    "channel_lw_um": {
+      "L": 3,
+      "W": 7
+    },
+    "electrode": {
+      "material": "Au",
+      "thickness_nm": 300
+    },
+    "best_responsivity_aw": 0.1,
+    "responsivity_conditions": {
+      "wavelength_nm": null,
+      "optical_power": null,
+      "vds_v": null,
+      "vg_v": null
+    },
+    "zero_gate_responsivity_aw": null,
+    "response_time": {
+      "rise": null,
+      "fall": null
+    },
+    "device_count_and_attribution": {
+      "count": null,
+      "note": "论文未报告器件总数，只涉及多个厚度或尺寸不同的多层MoS2 TFT/光晶体管：包括栅长约3 μm、宽约7 μm、MoS2厚约20 nm的代表性器件（图2(c)-(d)）；栅长3.2 μm、MoS2宽11 μm、厚约35 nm的器件（图2(b)）；以及厚约60 nm的器件（图2(a)）。最高响应度>100 mA W−1归属于多层MoS2光晶体管总体，未指明具体器件，也未给出测量条件；约12 mA W−1归属于图5(c)插图线性拟合所用的器件（633 nm、4–50 mW cm−2、Vds=1 V、Vgs=−3 V），该器件编号未报告。"
+    }
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 6677,
+  "completion_tokens": 925,
+  "reasoning_tokens": 591,
+  "error": null,
+  "seconds": 5.3,
+  "artifact_sha": "77042690e39016c6",
+  "raw": "{\"doi\":\"10.1002/adma.201201909\",\"journal_year\":{\"journal\":\"Advanced Materials\",\"year\":2012},\"material_thickness_nm\":{\"material\":\"多层MoS2\",\"thickness_nm\":20},\"layer_count\":\"多层(>10层)\",\"channel_lw_um\":{\"L\":3,\"W\":7},\"electrode\":{\"material\":\"Au\",\"thickness_nm\":300},\"best_responsivity_aw\":0.1,\"responsivity_conditions\":{\"wavelength_nm\":null,\"optical_power\":null,\"vds_v\":null,\"vg_v\":null},\"zero_gate_responsivity_aw\":null,\"response_time\":{\"rise\":null,\"fall\":null},\"device_count_and_attribution\":{\"count\":null,\"note\":\"论文未报告器件总数，只涉及多个厚度或尺寸不同的多层MoS2 TFT/光晶体管：包括栅长约3 μm、宽约7 μm、MoS2厚约20 nm的代表性器件（图2(c)-(d)）；栅长3.2 μm、MoS2宽11 μm、厚约35 nm的器件（图2(b)）；以及厚约60 nm的器件（图2(a)）。最高响应度>100 mA W−1归属于多层MoS2光晶体管总体，未指明具体器件，也未给出测量条件；约12 mA W−1归属于图5(c)插图线性拟合所用的器件（633 nm、4–50 mW cm−2、Vds=1 V、Vgs=−3 V），该器件编号未报告。\"}}"
+}

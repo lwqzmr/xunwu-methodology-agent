@@ -1,0 +1,724 @@
+# 正文（已剥离参考文献）
+
+DENG ET AL.
+VOL. 8
+’ NO. 8
+’ 8292–8299
+’ 2014
+www.acsnano.org
+8292
+July 14, 2014
+C 2014 American Chemical Society
+Black PhosphorusMonolayer MoS2
+van der Waals Heterojunction pn
+Diode
+Yexin Deng,†,* Zhe Luo,§ Nathan J. Conrad,† Han Liu,† Yongji Gong,‡ Sina Najmaei,‡ Pulickel M. Ajayan,‡
+Jun Lou,‡ Xianfan Xu,§,* and Peide D. Ye†,*
+†School of Electrical and Computer Engineering and Birck Nanotechnology Center and §School of Mechanical Engineering and Birck Nanotechnology Center,
+Purdue University, West Lafayette, Indiana 47907, United States and ‡Department of Mechanical Engineering and Materials Science, Rice University, Houston,
+Texas 77005, United States
+T
+he successful isolation of graphene
+from graphite has led to its extensive
+study in physics, materials, and nano-
+engineering due to its extraordinary electri-
+cal and mechanical properties.14 However,
+a lack of a band gap limits its potential for
+electronic device applications and has in-
+spired the exploration of other 2D-layered
+materials.57 Among them, transition metal
+dichalcogenides (TMDCs), such as MoS2, are
+the most studied materials.811 Recently,
+phosphorene, the monolayer form of black
+phosphorus, has been successfully isolated.12
+Analogous to graphite and graphene, black
+phosphorusisa stack ofphosphorenemono-
+layers, bound together by van der Waals
+interactions.12,13
+Bulk
+black
+phosphorus
+shows a ∼0.3 eV direct band gap and a
+mobility of up to ∼10000 cm2/V3 s.1417 Its
+band gap increases as its thickness decreases
+and is predicted to have a >1 eV direct band
+gap in its monolayer form.12,13 Well-behaved
+p-type ﬁeld-eﬀect transistors with mobilities
+of up to 1000 cm2/V3 s, as well as inverters,
+have been demonstrated on few-layer black
+phosphorus.12,13,1820 Based on its direct
+band gap, few-layer blackphosphorus photo-
+transistors have been demonstrated with
+a responsivity of 4.8 mA/W.19 These results
+indicate that black phosphorus is a promis-
+ing candidate for both high-performance
+electronics and optoelectronics applications
+due to its ultrathin 2D nature, high hole
+mobility, and narrower direct band gap
+compared to most of TMDCs.
+The pn junctions are the basic building
+blocks of modern semiconductor devices,
+including diodes, bipolar transistors, photo-
+diodes, light-emitting diodes, and solar cells.
+In the conventional pn homojunction, the
+p- and n-type regions are formed by chemi-
+cally doping a bulk semiconductor, creating
+a graded junction region. The pn hetero-
+junctions can be realized by epitaxially
+growing an n-type semiconductor on an-
+other p-type semiconductor or vice versa
+and can form abrupt pn junctions. Relying
+on the van der Waals interactions, atomically
+* Address correspondence to
+deng58@purdue.edu,
+xxu@purdue.edu,
+yep@purdue.edu.
+Received for review May 19, 2014
+and accepted July 14, 2014.
+Published online
+10.1021/nn5027388
+ABSTRACT Phosphorene, a elemental 2D material, which is the monolayer of
+black phosphorus, has been mechanically exfoliated recently. In its bulk form,
+black phosphorus shows high carrier mobility (∼10 000 cm2/V 3 s) and a ∼0.3 eV
+direct band gap. Well-behaved p-type ﬁeld-eﬀect transistors with mobilities of up
+to 1000 cm2/V 3 s, as well as phototransistors, have been demonstrated on few-
+layer black phosphorus, showing its promise for electronics and optoelectronics
+applications due to its high hole mobility and thickness-dependent direct band
+gap. However, pn junctions, the basic building blocks of modern electronic and optoelectronic devices, have not yet been realized based on black
+phosphorus. In this paper, we demonstrate a gate-tunable pn diode based on a p-type black phosphorus/n-type monolayer MoS2 van der Waals pn
+heterojunction. Upon illumination, these ultrathin pn diodes show a maximum photodetection responsivity of 418 mA/W at the wavelength of 633 nm
+and photovoltaic energy conversion with an external quantum eﬃciency of 0.3%. These pn diodes show promise for broad-band photodetection and
+solar energy harvesting.
+KEYWORDS: black phosphorus . phosphorene . MoS2 . pn diode . van der Waals heterojunction . photodetection . solar cell
+ARTICLE
+Downloaded from pubs.​acs.​org/​ancac3/​article-pdf/​8/​8/​8292/​14048346/​nn5027388.​pdf by SUN YAT SEN (ZHONGSHAN) UNIV user on 18 November 2026
+
+DENG ET AL.
+VOL. 8
+’ NO. 8
+’ 8292–8299
+’ 2014
+www.acsnano.org
+8293
+sharp 2D heterostructures can be achieved without
+the problems caused by lattice mismatches between
+materials. Moreover, the ultrathin nature of 2D hetero-
+structures allows for electrical modulation of the band
+structure in the vertical direction. This creates a new
+avenue for the realization of novel 2D electronic and
+optoelectronic devices.2133
+Here, we report an electrically tunable black
+phosphorusmonolayer MoS2 van der Waals hetero-
+junction pn diode. To the best of our knowledge,
+this is the ﬁrst 2D heterostructure demonstrated
+using black phosphorus. The p-type black phosphorus
+and n-type monolayer MoS2 form an atomically
+sharp type II heterointerface through van der Waals
+interactions.13,34 The pn diode exhibits gate-tunable
+current-rectifying characteristics. Upon illumination,
+the pn diode can be used as photodetector with
+a maximum responsivity of 418 mA/W, which is nearly
+100 times higher than that reported for few-layer black
+phosphorus phototransistors and 26 times higher than
+that recently reported for WSe2 pn diodes.19,35,36 The
+photovoltaic power generation in the diode reaches
+a peak external quantum eﬃciency of ∼0.3%. Further-
+more, photocurrent mapping conﬁrms that the current
+is generated throughout the entire overlapped pn
+junction region, showing its feasibility for use in large
+area solar cells and photodetectors.
+RESULTS AND DISCUSSION
+In the experiments, monolayer MoS2 was synthe-
+sized by chemical vapor deposition (CVD) on a 285 nm
+SiO2/pþ-doped Si substrate using MoO3 and sulfur.
+More information about the synthesis method can
+be found in our previous papers.37,38 Few-layer black
+phosphorus was mechanically exfoliated using adhe-
+sive tape from bulk material onto a SiO2 substrate on
+which CVD monolayer MoS2 had been synthesized. Due
+to van der Waals interactions, 2D black phosphorus
+monolayer MoS2 heterojunctions can be formed at the
+overlapped regions. Electron-beam lithography was
+used to deﬁne the contact patterns. Finally, 20/60 nm
+of Ni/Au were deposited as metal contacts. Figure 1a,b
+shows the schematics of the device structure and
+the electrical connections. A voltage (Vd) was applied
+across the diode, and a voltage (Vg) was applied to the
+pþ-doped silicon as a back gate, which can electrically
+modulate the device. The optical image of the fabri-
+cated device is shown in Figure 1c, and all the follow-
+ing results were obtained from this particular device
+unless otherwise speciﬁed. To achieve better current
+collection and reduce series resistance, the MoS2 elec-
+trode is designed to surround the black phosphorus
+ﬂake.
+The thicknesses of the few-layer black phosphorus
+ﬂake and monolayer MoS2 are ∼11 and ∼0.9 nm,
+respectively, as determined from the atomic force
+microscopy measurements shown in Figure 2a. The
+monolayer nature of the MoS2 can be further con-
+ﬁrmed by the peak position (∼1.8 eV) in its photo-
+luminescence spectrum, shown in Figure 2b.39 The
+Raman spectra from the black phosphorus, monolayer
+MoS2, and the heterojunction regions are presented in
+Figure 2c. The observed Raman-active modes of black
+phosphorus and MoS2 are consistent with previously
+reported data12,37 The peaks of both MoS2 and black
+phosphorus can be observed in the overlapped region
+with very little shift from their positions in the non-
+overlapped regions, indicating good quality of thin
+Figure 1. (a,b) Schematics of the device structure. A pþ silicon wafer capped with 285 nm SiO2 is used as the global back gate
+and the gate dielectric. Few-layer black phosphorus ﬂakes were exfoliated onto monolayer MoS2 in order to form a van der
+Waals heterojunction. Ni/Au were deposited as contacts. During the electrical measurements, a voltage Vd is applied across
+the device. The voltage bias Vg is applied to the back gate. (c) Optical image of the fabricated device. The dark purple region is
+monolayer MoS2, while the blue ﬂake is few-layer black phosphorus. The light purple region is SiO2. Scale bar, 10 μm.
+ARTICLE
+Downloaded from pubs.​acs.​org/​ancac3/​article-pdf/​8/​8/​8292/​14048346/​nn5027388.​pdf by SUN YAT SEN (ZHONGSHAN) UNIV user on 18 November 2026
+
+DENG ET AL.
+VOL. 8
+’ NO. 8
+’ 8292–8299
+’ 2014
+www.acsnano.org
+8294
+ﬁlms in the junction region after exfoliation and device
+fabrication.
+Next, we studied the electrical characteristics of the
+fabricated device. In this paper, all the measurements
+were performed in ambient atmosphere. Figure 3a
+shows the gate-tunable IV characteristics of the
+pn diode, and the inset (1) shows the IV curves on
+a semilog plot. The current-rectifying characteristics
+can be modulated by the back gate voltage, shown in
+the inset (2) of Figure 3a. The rectiﬁcation ratio, deﬁned
+as the ratio of the forward/reverse current, increases as
+the back gate voltage decreases. By using 30 V back
+gate voltage, a rectiﬁcation ratio of ∼105 is obtained at
+Vd = 2/þ2 V. Additionally, the ideal factor of the pn
+diode increases as the back gate voltage increases
+(Supporting Information Figure S8) and achieves
+a minimum value of 2.7 with a back gate voltage of
+30 V. These strong current-rectifying characteristics
+indicate that a good van der Waals pn heterojunction
+formed between p-type black phosphorus and n-type
+MoS2. The modulation eﬀect of the back gate voltage
+can also be seen in the transfer curves (Figure 3b). Both
+forward and reverse currents can be substantially
+increased by increasing the back gate voltage.
+These results can be explained by a simpliﬁed model
+describing the current transport of the pn diode (see
+Supporting Information for more details). For simpli-
+city, the total resistance of the device can be roughly
+divided into three parts: the resistance of the pn
+junction near the interface, the sheet resistances of
+MoS2 and few-layer black phosphorus, and the contact
+resistances of metal/MoS2 and metal/black phos-
+phorus. The current-rectifying characteristics come
+from the pn interface region, which may be modeled
+as many parallel pn diodes (Figure S2a). The band
+alignment of MoS2 and black phosphorus at the pn
+junction interface can be modulated by the back gate
+voltage, as shown in Figure S3. This can explain why the
+rectiﬁcation ratio increases as the back gate voltage
+decreases, and the ideal factor decreases as the back
+gate voltage decreases. Moreover, the back gate vol-
+tage can also modulate the sheet resistance and the
+contact resistance. As the device size is relatively large,
+the sheet resistances are more signiﬁcant than the
+contact resistances. Because the sheet resistance of
+CVD monolayer MoS2 is much larger than the 11 nm
+black phosphorus, the overall device resistance is
+strongly impacted by the resistance of MoS2.12,40 By
+increasing the back gate voltage (Vg), both the resis-
+tance of MoS2 and its contact resistance are reduced,
+Figure 2. (a) Atomic force microscopy image of part of the junction region. It shows that the black phosphorus and MoS2 ﬁlms
+are ∼11 and ∼0.9 nm thick, respectively. Scale bar, 2 μm. (b) Photoluminescence spectrum of the MoS2 thin ﬁlm. It shows a
+strong peak close to 1.8 eV, conﬁrming that the MoS2 is a monolayer. (c) Raman spectra of the MoS2, black phosphorus, and
+the overlapped regions. Both of the black phosphorus and MoS2 Raman peaks can be observed in the overlapped region.
+ARTICLE
+Downloaded from pubs.​acs.​org/​ancac3/​article-pdf/​8/​8/​8292/​14048346/​nn5027388.​pdf by SUN YAT SEN (ZHONGSHAN) UNIV user on 18 November 2026
+
+DENG ET AL.
+VOL. 8
+’ NO. 8
+’ 8292–8299
+’ 2014
+www.acsnano.org
+8295
+which can eﬃciently boost the total current under both
+forward and reverse bias (see the Supporting Informa-
+tion for more details).
+As good current-rectifying characteristics were
+achieved, the optoelectronic characteristics of these
+2D pn diodes were then explored. A 633 nm HeNe
+laser was used to illuminate the device. The spot size of
+the laser was controlled to be much smaller than the
+junction area in order to exclude the photoresponse
+from the non-overlapped region. Figure 4a shows the
+IV curves of the pn diode under various incident
+laser power, and the inset shows the details of the
+negative Vd bias region. The photocurrent Iph is deﬁned
+as Iillumination  Idark, where Iillumination and Idark are the Id
+with and without laser illumination. Under reverse bias,
+the photocurrent has a strong dependence on the
+incident power (Figure 4b). By increasing the back
+gate voltage, the photocurrent is substantially in-
+creased. This can be attributed to the reduction of
+the MoS2 sheet resistance and the MoS2/metal contact
+resistance (see Supporting Information for more
+information). On the other hand, by applying a strong
+negative back gate voltage (40 V) to modulate
+the band alignment of MoS2 and black phosphorus
+(Figure S3), the ratio of the illumination current over
+the dark current (Iillumination/Idark) can be increased to
+3  103, though the illumination current decreases
+due to the increasing of sheet and contact resistance
+(see Supporting Information for more details). This is
+∼100 times larger than that of a MoS2 photodetector
+due to a better suppression of Idark by the reversed bias
+pn diode. Compared with the phototransistor, it is
+beneﬁcial for the device to detect signal from noise.41
+With these results, the photodetection responsivity, R,
+deﬁned as Iph/Plaser, where Plaser is the incident power
+of the laser, can be calculated for both forward (as
+photoconductor) and reverse bias (as photodiode)
+as shown in Figure 4c. The responsivity of both the
+forward and the reverse bias regions decreases as the
+laser power increases, which is due to the saturation of
+electronhole pair generation at higher incident light
+intensity and the increased surface recombination in
+either the junction region or the underlying SiO2.41
+Therefore, to further improve the responsivity, it is
+necessary to improve the ﬁlm quality of the CVD
+MoS2 and black phosphorus, as well as the dielectric
+interface quality. In this device, the responsivity
+reaches 1.27 A/W and 11 mA/W for forward and reverse
+bias, respectively. The maximum responsivity in our
+devices is up to 3.54 A/W (at Vd = þ2 V) and 418 mA/W
+(at Vd = 2 V) under 1 μW laser power (Figure S5). As a
+photodiode, this is nearly 100 times higher than that of
+the recently reported black phosphorus phototransis-
+tor and 4.8 times higher than that of the carbon
+nanotubeMoS2 pn diode with a much smaller
+Vd.19,32 By using this electrically tunable 2D pn diode,
+it is possible to realize sensitive and broad-band
+photodetection due to the high mobility and relatively
+small direct band gap of few-layer black phosphorus.
+In addition to the photodetection, this pn diode is
+also usable for photovoltaic energy conversion. Under
+laser illumination, the short circuit current (Isc), which
+is the current through the device with 0 V bias, is
+shown in Figure 5a. The open circuit voltage (Voc) can
+be obtained by examining the Vd axis intercepts in the
+plot. As seen in Figure 5c,d, both the Isc and Voc increase
+as the laser power increases. However, the back gate
+modulates the Isc and Voc in diﬀerent ways. Increasing
+the back gate voltage boosts the Isc while reducing the
+Voc. This can be attributed to the opposite modulation
+eﬀect of band alignment of MoS2/black phosphorus
+at the junction interface and the sheet and contact
+resistance of MoS2 (see Supporting Information for
+details). With these data, the power generated by the
+pn diode can be calculated by Pd = IdVd, as shown
+in Figure 5b. Then, the ﬁll factor, which is deﬁned as
+FF = Pd/(IscVoc), can be obtained. The maximum FF is
+∼0.5 in this 2D pn diode. Furthermore, the external
+quantum eﬃciency (EQE) can be calculated by EQE =
+(Isc/Plaser)(hc/eλ), where h is the Planck constant, e is the
+electron charge, c is the velocity of light, and λ is the
+Figure 3. (a) Gate tunable IV characteristics of the 2D pn
+diode. The current increases as the back gate voltage
+increases. The inset (1) shows the IV characteristics under
+semilog scale. The inset (2) shows the rectiﬁcation ratio as a
+function of back gate voltage Vg. (b) Transfer curves of pn
+diode for both forward and reverse Vd bias with back gate
+modulations.
+ARTICLE
+Downloaded from pubs.​acs.​org/​ancac3/​article-pdf/​8/​8/​8292/​14048346/​nn5027388.​pdf by SUN YAT SEN (ZHONGSHAN) UNIV user on 18 November 2026
+
+DENG ET AL.
+VOL. 8
+’ NO. 8
+’ 8292–8299
+’ 2014
+www.acsnano.org
+8296
+wavelength of the incident light. The peak EQE in this
+device is 0.3%. To the best of our knowledge, this is the
+ﬁrst time that eﬃcient photovoltaic energy conversion
+has been demonstrated using black phosphorus. By
+further reducing the thickness of the black phosphorus
+to bilayer, it is possible to essentially enhance the EQE
+to up to 18%, according to theoretical predictions.42
+Moreover, by stacking the 2D pn diode vertically, a
+stacked solar cell structure can be realized. Since the
+direct band gap of black phosphorus changes with its
+thicknesses, the eﬃciency may be further improved by
+tuning its thickness to better utilize the photon en-
+ergies of diﬀerent wavelengths of the solar spectrum.12
+To further understand the photoresponse process,
+photocurrent mapping was performed in order to
+determine the spatial distribution of the photocurrent
+generation. A device with a larger junction region was
+chosen to get more spatial information, as shown in
+Figure 6a. The thickness of the black phosphorus ﬂake
+is ∼22 nm (Figure S6). A 633 nm HeNe laser was used
+with ∼8 μW power and ∼1 μm spot size. The current
+was measured under 0 V bias. As seen in the Figure 6b,
+the current is generated throughout the junction
+region, which indicates the charge separation mainly
+in the heterojunction region. However, the photore-
+sponse across the junction is not uniform. This can be
+attributed to the non-uniform contacts between the
+two ﬂakes. Moreover, the part of the junction region
+that is near the metal contact on the MoS2 exhibits
+stronger photocurrent. This is related to the lateral
+sheet resistance of MoS2 and black phosphorus. Under
+illumination, the charges are separated near the vertical
+interface pn diode region. For simplicity, we treat the
+interface pn diode (see Figure S4) at a certain position
+as a voltage source under illumination. Here we assume
+the value of this voltage source is uniform across the
+junction if diﬀerent positions are under laser illumina-
+tion. The photocurrent ﬂows though MoS2 and black
+phosphorus to reach the metal contact (Figure S4).
+Because the sheet resistance of CVD monolayer MoS2
+is much larger than the black phosphorus, the resis-
+tance of the MoS2 makes a much stronger impact. The
+part of the junction region closer to the metal contact
+(B in Figure S4, compared with A) on MoS2 shows a
+lower MoS2 sheet resistance, resulting in the stronger
+photocurrent near the contact of MoS2 (see Supporting
+Information for details). To get a more uniform spatial
+photoresponse, a transparent contact material, such
+as graphene, could be used as top electrodes. This
+can increase the contact area and yield better carrier
+collection. Furthermore, graphene can also reduce
+the contact resistance as an interlayer between the
+metals and the TMDCs, further improving the device
+eﬃciency.43 This scheme makes it possible for the black
+Figure 4. (a) IV characteristics of the pn diode under various incident laser powers. The inset shows the details in the
+reverse bias region. (b) Photocurrent as a function of incident laser power. Increasing the back gate voltage can increase the
+photocurrent. The inset shows the ratio of Iillumination/Idark. (c) Photodetection responsivity (R) calculated as a function of
+incident power. The responsivity decreases as the power increases.
+ARTICLE
+Downloaded from pubs.​acs.​org/​ancac3/​article-pdf/​8/​8/​8292/​14048346/​nn5027388.​pdf by SUN YAT SEN (ZHONGSHAN) UNIV user on 18 November 2026
+
+DENG ET AL.
+VOL. 8
+’ NO. 8
+’ 8292–8299
+’ 2014
+www.acsnano.org
+8297
+phosphorus/MoS2 heterojunction to be used as large
+area transparent and ﬂexible solar cells, as well as
+photodetectors.
+CONCLUSION
+In conclusion, for the ﬁrst time, we demonstrate a
+gate-tunable black phosphorusmonolayer MoS2 van
+der Waals heterojunction pn diode. These 2D pn
+diodes exhibit strong gate-tunable current-rectifying
+IV characteristics, which is investigated using a
+simpliﬁed device model. As a photodetector, the
+pn diode shows a photodetection responsivity
+of 418 mA/W, which is nearly 100 times higher
+than the reported black phosphorus phototransistor.
+Due to the small band gap and high mobility of
+few-layer black phosphorus, it is very suitable for
+broad-band and sensitive photodetection. Our pn
+diodes also show photovoltaic power generation
+Figure 5. (a) Id as a function of function of Vd under various laser powers. The Isc and Voc can be obtained from the intercepts of
+the curves on Id and Vd axes. (b) Power generated by the pn diode as a function of Vd under diﬀerent laser power. (c) Isc as a
+function of laser power under diﬀerent back gate voltage. (d) Voc as a function of laser power under diﬀerent back gate
+voltage. Increasing the back gate voltage increases Isc but reduces Voc.
+Figure 6. (a) Optical image of the pn heterojunction used for photocurrent mapping. Scale bar, 5 μm. (b) Photocurrent
+mapping of the pn heterojunction under 0 V bias. The dashed lines outline the heterojunction regions. The solid lines
+outline the metal contacts. Contacts A and B are electrically connected to black phosphorus and MoS2, respectively.
+ARTICLE
+Downloaded from pubs.​acs.​org/​ancac3/​article-pdf/​8/​8/​8292/​14048346/​nn5027388.​pdf by SUN YAT SEN (ZHONGSHAN) UNIV user on 18 November 2026
+
+DENG ET AL.
+VOL. 8
+’ NO. 8
+’ 8292–8299
+’ 2014
+www.acsnano.org
+8298
+with a peak external quantum eﬃciency of 0.3%, which
+can be further improved by reducing the thickness
+of
+black
+phosphorus.
+Furthermore,
+photocurrent
+mapping is performed to study the spatial distribution
+of photoresponse, which reveals the importance
+of large area transparent electrodes for 2D pn
+diodes
+to
+achieve
+large
+area
+optoelectronics
+applications.
+METHODS
+First, monolayer MoS2 was synthesized using chemical vapor
+deposition method on heavily doped silicon wafer capping
+with 285 nm SiO2. The black phosphorus was mechanically
+exfoliated from the bulk black phosphorus onto the wafer.
+The black phosphorusmonolayer MoS2 heterojunction was
+achieved through the van der Waals interactions. Then the
+standard e-beam lithography process was used to deﬁne con-
+tact patterns and pads. A 20/60 nm Ni/Au was deposited as
+metal contacts. The electrical measurements were performed
+using Keithley 4200 semiconductor characterization system.
+All the electrical and optical measurements were performed
+in the ambient atmosphere.
+Conﬂict of Interest: The authors declare no competing
+ﬁ
+
+# 补充材料（SI）
+
+28 
+ 
+Supporting Information 
+Black Phosphorus-Monolayer MoS2 van der Waals 
+Heterojunction P-N Diode 
+ 
+ Yexin Deng†,*, Zhe Luo§, Nathan J. Conrad†, Han Liu†, Yongji Gong‡,  
+Sina Najmaei‡, Pulickel M. Ajayan‡, Jun Lou‡, Xianfan Xu§,*, Peide D. Ye†,* 
+ 
+† School of Electrical and Computer Engineering and Birck Nanotechnology Center, 
+Purdue University, West Lafayette, IN 47907, USA 
+§ School of Mechanical Engineering and Birck Nanotechnology Center, Purdue 
+University, West Lafayette, IN 47907, USA 
+‡ Department of Mechanical Engineering and Materials Science, Rice University, 
+Houston, TX 77005, USA 
+ 
+*Correspondence to: (Y. Deng) deng58@purdue.edu, (X. Xu) xxu@purdue.edu 
+(P. D. Ye) yep@purdue.edu. 
+ 
+ 
+S1. IV characteristics of various p-n diodes 
+S2. Analysis of the current transport in the p-n diode 
+S3. Photodetection Responsivity of a p-n diode 
+S4. The thickness of the black phosphorus flake for the photocurrent mapping 
+S5. Analysis of ideal factor of the p-n diode 
+Downloaded from pubs.​acs.​org/​ancac3/​article-supplement/​1361952/​pdf/​nn5027388_si_001/​ by SUN YAT SEN (ZHONGSHAN) UNIV user on 18 November 2026
+
+29 
+ 
+1. IV characteristics of various p-n diodes 
+The characteristics of the 2D p-n diodes are reproducible in many devices. However, 
+with different junction areas and contact qualities between the flakes, variations were 
+observed. Figure S1a, b show the IV characteristics of two different devices. 
+ 
+Figure S1 (a) and (b) show the gate tunable IV characteristics of two different p-n 
+diodes. 
+ 
+2. Analysis of the current transport in the p-n diode 
+In the 2D p-n diode demonstrated in this work, the vertical van der Waals 
+heterojunction results in a different way of current transport when compared with the 
+traditional lateral p-n diode. The current transport exists in both vertical and lateral 
+directions. Here we try to describe its behavior using a simplified model.  
+ 
+In general, the total resistance of the device is consists of several parts: the contact 
+resistance of metal/MoS2 and metal/black phosphorus, the sheet resistance of MoS2 
+and black phosphorus, and the resistance of p-n diode at the p-n interface. As shown 
+in Figure S2a, the contact resistance is represented by Rcm and Rcb. The resistances of 
+Downloaded from pubs.​acs.​org/​ancac3/​article-supplement/​1361952/​pdf/​nn5027388_si_001/​ by SUN YAT SEN (ZHONGSHAN) UNIV user on 18 November 2026
+
+30 
+ 
+black hosphorus and MoS2 outside of the overlapped region are represented by Rb and 
+Rm, respectively. In the overlapped region, Rbo and Rmo are the sheet resistances of 
+black phosphorus and MoS2, respectively. The resistance of the diode at the interface 
+is represented by Ri. Many diodes are in parallel to represent the p-n interface across 
+the junction region shown in Figure S2a.  
+ 
+For the diode at the interface region, an ideal schematic and band diagrams at 0 bias, 
+forward bias and reverse bias are shown in Figure S2b, c, d. When the diode is in 0 
+bias, charges generated by incident light are separated at the overlapped region. Under 
+forward bias, the carriers overcome the barrier, so the current increases. Under the 
+reverse bias, the barrier increases which causes the current to decrease. Minority 
+carriers (the electrons/holes in the black phosphorus/MoS2) are extracted to the other 
+side of the junction. As the concentration of minority carriers is quite low, the current 
+is much lower than in forward bias, which generates the current-rectifying IV curves 
+of the diode. Figure S2e shows the band diagram near a contact under various applied 
+voltage biases. Figure S2f shows the band diagram near a contact at different back 
+gate voltage. Figure S2e, f both represent Schottky contacts between metal and MoS2. 
+Similar diagrams can be drawn to represent holes injecting into black phosphorus. 
+Based on these basic models, we discuss the current transport and the related 
+phenomenon in the following sections. 
+ 
+Downloaded from pubs.​acs.​org/​ancac3/​article-supplement/​1361952/​pdf/​nn5027388_si_001/​ by SUN YAT SEN (ZHONGSHAN) UNIV user on 18 November 2026
+
+31 
+ 
+ 
+Figure S2 (a) Schematics of the simplified device model. (b) - (d) Schematics of the 
+band diagram at the heterojunction. (e) and (f) Band diagrams near a Schottky contact 
+under various voltage biases (e) and back gate voltages (f). 
+ 
+(1) IV characteristics: The total resistance of the device consists of several parts: p-n 
+interface region, sheet resistance and contact resistance. Here we analyze the 
+effect of these three parts with various back gate voltage to explain the IV 
+characteristics of our p-n diode.  
+a) The strong current-rectifying characteristics under forward/reverse bias are by 
+the p-n diode interface region. As shown in the inset (2) of Figure 3a in the 
+main text, this current-rectifying effect can be modulated by the back gate 
+voltage. As the back gate voltage reduces, the rectification ratio increases. This 
+can be explained by the modulation of the band alignment of MoS2 and black 
+phosphorus at the junction region, as shown in Figure S3. Such kind of band 
+Downloaded from pubs.​acs.​org/​ancac3/​article-supplement/​1361952/​pdf/​nn5027388_si_001/​ by SUN YAT SEN (ZHONGSHAN) UNIV user on 18 November 2026
+
+32 
+ 
+alignment is confirmed by the BP experiment in Ref. 1 and MoS2 band 
+alignment calculation, further verifying by this experiment. When a 
+negative/positive back gate voltage is applied, the Fermi levels in both MoS2 
+and black phosphorus are modulated, as shown in Figure S3a and b. This 
+difference in band alignment results in a different rectification ratio when 
+different back gate voltage is applied. 
+ 
+ 
+Figure S3 Schematics of the band alignments when (a) negative and (b) positive back 
+gate voltage is applied. 
+ 
+b) The sheet resistance and the contact resistance impact the total current in the 
+device. When increasing the back gate voltage, both the forward and reverse 
+current increase. This is due to these reasons: i) Compared to the few-layer 
+black phosphorus (11 nm in the main text for IV measurements), the sheet 
+resistance of monolayer CVD MoS2 (Rmo and Rm) is larger.1-3 So, the total 
+sheet resistance is dominated by the resistance of MoS2. Larger back gate 
+voltages reduce the resistance of MoS2, resulting in a large current. ii) In 
+addition to that, the contact resistance of MoS2/metal can also be reduced as 
+shown in Figure S2f. At the Schottky barrier near the contact, as the back gate 
+voltage increases, the tunneling current can be boosted, though the thermal 
+Downloaded from pubs.​acs.​org/​ancac3/​article-supplement/​1361952/​pdf/​nn5027388_si_001/​ by SUN YAT SEN (ZHONGSHAN) UNIV user on 18 November 2026
+
+33 
+ 
+emission current may not be significantly changed.  
+ 
+ 
+(2) Under illumination: Under reverse Vd bias, the band diagram is shown in Figure 
+S2d. The carriers are generated at the p-n interface region under illumination. 
+When increasing the back gate voltage, the sheet/contact resistance is reduced as 
+mentioned above. The band alignments of these two materials at the interface 
+region is also changed as shown in Figure S3. Here, the effect of a positive back 
+gate voltage on reducing the sheet/contact resistance is relatively larger, so the 
+total photocurrent is larger under a positive back gate voltage as shown in Figure 
+4b. However, when we compare the Iillumination/Idark under different back gate 
+voltage, it reaches a maximum value with a Vg of -40 V. If we simplify the p-n 
+interface region as an additional voltage source in this case, then the photocurrent 
+can be expressed as : Iillumination=Vph/R where Vph is the voltage source at the p-n 
+interface region and R is the total resistance of the device. The dark current: 
+Idark=Vd/R. Thus their ratio can represent the ability of generating electron/hole 
+pairs at the junction region under illumination. The larger Iillumination/Idark when the 
+back gate voltage is smaller indicates the band alignment is modulated by the back 
+gate, as shown in Figure S3. This can also explain why the back gate voltage 
+exhibits opposite modulation effect on the short circuit current (Isc) and open 
+circuit voltage (Voc), as shown in Figure 5c and d.  
+ 
+ 
+Downloaded from pubs.​acs.​org/​ancac3/​article-supplement/​1361952/​pdf/​nn5027388_si_001/​ by SUN YAT SEN (ZHONGSHAN) UNIV user on 18 November 2026
+
+34 
+ 
+ 
+Figure S4 Current flows in the device when different positions (A and B) are under 
+laser illumination during the photocurrent mapping measurement.  
+ 
+(3) Photocurrent mapping: the non-uniform photocurrent generation is due to these 
+reasons: a) non-uniform contact between the MoS2 and black phosphorus due to 
+non-uniform surfaces. b) As we can see in the Figure 6 in the main text, the 
+regions with stronger photocurrent generation are closer to the contact on the 
+MoS2. This is related to the lateral sheet resistance of MoS2 and black phosphorus. 
+Under illumination, the charges are separated at the interface region of the p-n 
+diode. Then they must go through the MoS2 or black phosphorus laterally to reach 
+the metal contact. For simplicity, we treat the diode in Figure S4 at a certain 
+position of the junction region as a voltage source. Here we assume a uniform 
+contact between MoS2 and black phosphorus, which results in a uniform voltage 
+value across the junction region. As shown in Figure S4, when different positions 
+(such as A and B in this figure) of the overlapped region are under laser 
+illumination, the photocurrent flows through the MoS2 and black phosphorus as 
+indicated in the figure. The photocurrent is mainly decided by the lateral sheet 
+resistance of the MoS2 and black phosphorus. Because the sheet resistance of 
+CVD monolayer MoS2 is much larger than the black phosphorus, the resistance of 
+Downloaded from pubs.​acs.​org/​ancac3/​article-supplement/​1361952/​pdf/​nn5027388_si_001/​ by SUN YAT SEN (ZHONGSHAN) UNIV user on 18 November 2026
+
+35 
+ 
+the MoS2 is much more significant. Compared with the positions far from the 
+MoS2/metal contact (such as A in Figure S4), the positions near the MoS2/metal 
+contact (such as B in Figure S4) shows lower MoS2 sheet resistance, resulting in a 
+stronger photocurrent near the contact of MoS2.  
+ 
+3. Photodetection responsivity of a p-n diode 
+The highest photodetection responsivity (R) can be obtained from one particular 
+device. In Figure S5, we can find the maximum R at 1µW is 3.54 A/W for forward 
+bias and 418 mA/W for the reverse bias. It is expected that it could reach a higher 
+value if we use a lower incident laser power for the measurements.  
+ 
+ 
+Figure S5 Photodetection responsivity (R) as a function of incident laser power. 
+ 
+4. The thickness of the flake for the photocurrent mapping 
+AFM measurements determined the thickness of the black phosphorus flake used for 
+photocurrent mapping to be about 22 nm, as shown in Figure S6. 
+ 
+Downloaded from pubs.​acs.​org/​ancac3/​article-supplement/​1361952/​pdf/​nn5027388_si_001/​ by SUN YAT SEN (ZHONGSHAN) UNIV user on 18 November 2026
+
+36 
+ 
+ 
+Figure S6 Thickness of the black phosphorus flake for photocurrent mapping. 
+ 
+5. Analysis of ideal factor of the p-n diode 
+In order to understand more of the p-n diode, here we analyze the ideal factor of the 
+fabricated p-n diode in the main text. Two different methods are used to extract the 
+ideal factor.  
+First, we try to use a simplified circuit model to fit the IV curves of the p-n diode. To 
+achieve a better fitting of curves under both forward and reverse bias, two opposed 
+diodes are connected in series, and each with its own series resistance. It can fits well 
+of both forward and reverse bias region, the fitting curves and the experiment data of 
+the device with zero back gate voltage are shown in Figure S7. Then the ideal factor 
+can be extracted under the forward bias with different back gate voltage, as shown in 
+Figure S8. The ideal factor increases as back gate voltage increases, which can be 
+attributed to the modulation of band alignment with various back gate voltage, as 
+discussed above.  
+Then, we extract the ideal factor directly from the IV curves using the method from 
+Downloaded from pubs.​acs.​org/​ancac3/​article-supplement/​1361952/​pdf/​nn5027388_si_001/​ by SUN YAT SEN (ZHONGSHAN) UNIV user on 18 November 2026
+
+37 
+ 
+ref. 4 at low voltage regime.4 The minimum ideal factor is 2.7 with a back gate 
+voltage of -30 V. The relatively large ideal factor can be attributed to large trap 
+density at the interface. 
+ 
+Figure S7 Fitting curves and the experiment data of the p-n diode under semi-log and 
+linear scale.  
+ 
+ 
+Figure S8 Ideal factor under forward bias as a function of back gate voltage. 
+Downloaded from pubs.​acs.​org/​ancac3/​article-supplement/​1361952/​pdf/​nn5027388_si_001/​ by SUN YAT SEN (ZHONGSHAN) UNIV user on 18 November 2026
+
+38 
+ 
+References: 
+(1) 
+Li, L.; Yu, Y.; Ye, G. J.; Ge, Q.; Ou, X.; Wu, H.; Feng, D.; Chen, X. H.; Zhang, 
+Y. Nat. Nanotechnol. 2014. 
+(2) 
+Liu, H.; Neal, A. T.; Zhu, Z.; Luo, Z.; Xu, X.; Tománek, D.; Ye, P. D. ACS 
+Nano 2014, 8, 4033-4041. 
+(3) 
+Liu, H.; Si, M.; Najmaei, S.; Neal, A.; Du, Y.; Ajayan, P.; Lou, J.; Ye. P. D., 
+Nano Lett. 2013, 13, 2640–2646. 
+(4) 
+Schroder, D. Semiconductor Material and Device Characterization, John 
+Wiley & Sons, 2006. 
+Downloaded from pubs.​acs.​org/​ancac3/​article-supplement/​1361952/​pdf/​nn5027388_si_001/​ by SUN YAT SEN (ZHONGSHAN) UNIV user on 18 November 2026

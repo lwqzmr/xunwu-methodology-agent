@@ -1,0 +1,141 @@
+{
+ "rule": {
+  "amount_ge": 2000,
+  "pays": [
+   "余额",
+   "支付宝",
+   "银行转账",
+   "微信"
+  ],
+  "addr_diff": true,
+  "hour_ge": 20
+ },
+ "cases": [
+  {
+   "id": "D01",
+   "amount": 4072,
+   "pay": "银行转账",
+   "addr_diff": false,
+   "hour": 9.5
+  },
+  {
+   "id": "D02",
+   "amount": 4059,
+   "pay": "微信",
+   "addr_diff": false,
+   "hour": 20.5
+  },
+  {
+   "id": "D03",
+   "amount": 1190,
+   "pay": "货到付款",
+   "addr_diff": true,
+   "hour": 12.5
+  },
+  {
+   "id": "D04",
+   "amount": 1738,
+   "pay": "余额",
+   "addr_diff": false,
+   "hour": 11.5
+  },
+  {
+   "id": "D05",
+   "amount": 1641,
+   "pay": "余额",
+   "addr_diff": false,
+   "hour": 23.5
+  },
+  {
+   "id": "D06",
+   "amount": 5744,
+   "pay": "货到付款",
+   "addr_diff": false,
+   "hour": 10.5
+  },
+  {
+   "id": "D07",
+   "amount": 1511,
+   "pay": "余额",
+   "addr_diff": true,
+   "hour": 19.5
+  },
+  {
+   "id": "D08",
+   "amount": 4921,
+   "pay": "微信",
+   "addr_diff": true,
+   "hour": 19.5
+  },
+  {
+   "id": "D09",
+   "amount": 3126,
+   "pay": "银行转账",
+   "addr_diff": false,
+   "hour": 10.5
+  },
+  {
+   "id": "D10",
+   "amount": 4503,
+   "pay": "支付宝",
+   "addr_diff": true,
+   "hour": 10.5
+  },
+  {
+   "id": "D11",
+   "amount": 3672,
+   "pay": "支付宝",
+   "addr_diff": true,
+   "hour": 17.5
+  },
+  {
+   "id": "D12",
+   "amount": 4377,
+   "pay": "支付宝",
+   "addr_diff": true,
+   "hour": 21.5
+  },
+  {
+   "id": "D16",
+   "amount": 5923,
+   "pay": "余额",
+   "addr_diff": true,
+   "hour": 20.5
+  },
+  {
+   "id": "D20",
+   "amount": 4962,
+   "pay": "余额",
+   "addr_diff": true,
+   "hour": 22
+  },
+  {
+   "id": "D21",
+   "amount": 3646,
+   "pay": "货到付款",
+   "addr_diff": true,
+   "hour": 14
+  },
+  {
+   "id": "D22",
+   "amount": 5931,
+   "pay": "微信",
+   "addr_diff": true,
+   "hour": 23
+  },
+  {
+   "id": "D23",
+   "amount": 2609,
+   "pay": "货到付款",
+   "addr_diff": false,
+   "hour": 8
+  },
+  {
+   "id": "D24",
+   "amount": 5683,
+   "pay": "银行转账",
+   "addr_diff": false,
+   "hour": 19
+  }
+ ]
+}

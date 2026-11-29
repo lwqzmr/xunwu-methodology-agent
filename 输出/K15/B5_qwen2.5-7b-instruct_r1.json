@@ -1,0 +1,92 @@
+{
+  "model": "qwen2.5-7b-instruct",
+  "arm": "B5",
+  "key": "K15",
+  "data": {
+    "doi": "10.1021/acs.nanolett.5b02559",
+    "journal_year": {
+      "journal": "Nano Lett.",
+      "year": 2015
+    },
+    "material_thickness_nm": {
+      "material": "SiO2",
+      "thickness_nm": 30
+    },
+    "layer_count": "单层 / 双层 / 多层(>10层)",
+    "channel_lw_um": {
+      "L": 3,
+      "W": 5
+    },
+    "electrode": {},
+    "best_responsivity_aw": 50000,
+    "responsivity_conditions": {
+      "wavelength_nm": 635,
+      "optical_power": null,
+      "vds_v": -40,
+      "vg_v": null
+    },
+    "zero_gate_responsivity_aw": null,
+    "response_time": {
+      "rise": null,
+      "fall": "7 ms, 10 ms, 180 ms"
+    },
+    "device_count_and_attribution": {
+      "count": 2,
+      "note": "图S1展示了两个不同的器件，且有具体的性能数据对应这两个器件"
+    }
+  },
+  "_parts": {
+    "doi": {
+      "doi": "10.1021/acs.nanolett.5b02559"
+    },
+    "journal_year": {
+      "journal": "Nano Lett.",
+      "year": 2015
+    },
+    "material_thickness_nm": {
+      "material": "SiO2",
+      "thickness_nm": 30
+    },
+    "layer_count": {
+      "layer_count": "单层 / 双层 / 多层(>10层)"
+    },
+    "channel_lw_um": {
+      "L": 3,
+      "W": 5
+    },
+    "electrode": {},
+    "best_responsivity_aw": {
+      "best_responsivity_aw": 50000
+    },
+    "responsivity_conditions": {
+      "wavelength_nm": 635,
+      "optical_power": null,
+      "vds_v": -40,
+      "vg_v": null
+    },
+    "zero_gate_responsivity_aw": {
+      "zero_gate_responsivity_aw": null
+    },
+    "response_time": {
+      "rise": null,
+      "fall": "7 ms, 10 ms, 180 ms"
+    },
+    "device_count_and_attribution": {
+      "count": 2,
+      "note": "图S1展示了两个不同的器件，且有具体的性能数据对应这两个器件"
+    }
+  },
+  "_stat": {
+    "doi": 5,
+    "journal_year": 9,
+    "material_thickness_nm": 9,
+    "layer_count": 5,
+    "channel_lw_um": 1,
+    "electrode": 0,
+    "best_responsivity_aw": 9,
+    "responsivity_conditions": 15,
+    "zero_gate_responsivity_aw": 1,
+    "response_time": 10,
+    "device_count_and_attribution": 2
+  }
+}

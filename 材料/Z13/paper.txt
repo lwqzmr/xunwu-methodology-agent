@@ -1,0 +1,934 @@
+# 正文（已剥离参考文献）
+
+© 2013 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+3456
+www.advmat.de
+www.MaterialsViews.com
+wileyonlinelibrary.com
+COMMUNICATION
+ Wenjing  Zhang ,  Jing-Kai  Huang ,  Chang-Hsiao  Chen ,  Yung-Huang  Chang ,  
+ Yuh-Jen  Cheng ,  and  Lain-Jong  Li * 
+ High-Gain Phototransistors Based on a CVD MoS 2 
+Monolayer 
+ DOI: 10.1002/adma.201301244 
+ Graphene, one of the most promising two-dimensional mate-
+rials, has great potential in various applications, including 
+nanoelectronics, optoelectronics, energy harvesting, and bio-
+sensing. [ 1 ] The linear dispersion of the Dirac electrons makes 
+graphene-based broadband optical modulators [ 2 ] and ultrafast 
+high frequency photodetectors [ 3 ] possible. However, the zero 
+bandgap of graphene limits its applications in nanoelectronics 
+and optoelectronics. With this consideration, the molybdenum 
+disulﬁ de (MoS 2 ) monolayer recently emerged with a direct 
+bandgap of 1.8 eV. [ 4 ] The large direct bandgap, high electron 
+mobility ( ≈ 200 cm 2 V  − 1 s  − 1 ), excellent current ON/OFF ratio 
+( ≈ 10 8 ), low subthreshold swing ( ≈ 74 mV dec  − 1 ), and high 
+quantum luminescence efﬁ ciency of monolayered MoS 2 make 
+it a new hot research topic, [ 5–7 ] especially in the ﬁ eld of optoelec-
+tronics. [ 8–10 ] A phototransistor made from a monolayer of MoS 2 
+has shown a high photoresponsivity ( ≈ 7.5 mA W  − 1 ) and a short 
+response time ( ≈ 50 ms). [ 11 ] Also, the wavelength dependent 
+photosensitivity varies with the thickness of MoS 2 . [ 12 ] Moreover, 
+the phototransistors based on multilayers of MoS 2 exhibit a 
+broad spectral response from ultraviolet to infrared. [ 13 ] All these 
+properties indicate that the MoS 2 layers are promising as new 
+building blocks for optoelectronic devices. [ 14–19 ] 
+ With a high surface-to-volume ratio, the photoelectrical 
+responses of the ultrathin monolayer of MoS 2 could be affected 
+by the adsorbates in ambient air. It has been demonstrated that 
+the electrical characteristics of a mechanically exfoliated MoS 2 
+monolayer can be remarkably changed after exposure to triethyl-
+amine or acetone. [ 20 ] Recently, we have successfully synthesized 
+large area mono- and few-layer MoS 2 by chemical vapor deposi-
+tion methods. [ 21–23 ] The photoluminescence, electron mobility, 
+and current ON/OFF ratio of chemical vapor deposited (CVD) 
+MoS 2 are comparable with that of mechanically exfoliated MoS 2 
+ﬂ akes in a backgate transistor structure. [ 5 , 6 , 21 , 22 ] In this contri-
+bution, we ﬁ nd that the photoresponsivity and photogain were 
+up to 2200 A W  − 1 and 5000, respectively, for a CVD MoS 2 mon-
+olayer at room temperature in a high vacuum. The shallow 
+trapped long-range Coulomb potentials, which could be from 
+the charged impurities at the MoS 2 /substrate interface, drasti-
+cally affect the recombination of the photogenerated carriers, 
+accounting for the observation of the persistent photocurrent 
+at room temperature. The adsorbates from ambient air interact 
+strongly with MoS 2 , resulting in the change of the out-of-plane 
+Raman A 1g mode, the enhancement of carrier scattering, and 
+the decrease in mobility, photoresponsivity, and photogain. The 
+study of the photocurrent decay time reveals that the adsorp-
+tion/desorption processes of the adsorbates assist the recombi-
+nation of the photogenerated carriers, causing the decrease of 
+the decay time. 
+ The large-area MoS 2 monolayer was directly grown on a 
+300 nm SiO 2 /Si substrate by the vapour-phase reaction of MoO 3 
+and sulfur powders in a hot-wall CVD system as described in 
+our previous work. [ 22 ]  Figure  1 a displays a typical Raman spec-
+trum taken for the CVD MoS 2 monolayer, where the energy dif-
+ference between the Raman A 1g and E 1 2g modes ( Δ  = A 1g – E 1 2g ) 
+is 18.2 cm  − 1 , indicating that it is a monolayer. [ 21 , 22 , 24 ] Figure  1 b 
+shows the typical photoluminescence (PL) spectrum of a MoS 2 
+monolayer ﬁ lm, which consists of two peaks at  ≈ 657 (1.89 eV) 
+ Figure  1 .  a) The Raman spectrum for the CVD MoS 2 monolayer on a 
+300 nm SiO 2 /Si substrate. The frequency separation between A 1g and 
+E 1 2g peaks is 18.2 cm  − 1 . b) The photoluminescence spectrum for the CVD 
+MoS 2 monolayer. c) Schematic diagram of the phototransistor device 
+structure based on a MoS 2 monolayer. The source/drain electrodes were 
+composed of 10 nm of Ti and 80 nm of Au. d) The top-view optical micro-
+scopy of the device, where the source and drain metals are comb-shaped. 
+370
+380
+390
+400
+410
+420
+Raman intensity (a.u.)
+Raman shift (cm
+-1)
+A1g
+E
+1
+2g
+(a)
+500 550 600 650 700 750
+B1
+PL intensity (a.u.)
+Wavelength (nm)
+A1
+Si Raman
+MoS2 Raman
+(b)
+ Dr. W. Zhang, J.-K. Huang, Dr. C.-H. Chen,
+Dr. Y.-H Chang, Dr. L.-J. Li
+Institute of Atomic and Molecular Sciences
+Academia Sinica
+Taipei 10617, Taiwan
+ E-mail:  lanceli@gate.sinica.edu.tw 
+ Dr. J.-Y. Cheng
+Research Center for Applied Sciences
+Academia Sinica, Taipei, 11529, Taiwan 
+Adv. Mater. 2013, 25, 3456–3461
+
+3457
+www.advmat.de
+www.MaterialsViews.com
+wileyonlinelibrary.com
+© 2013 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+COMMUNICATION
+and  ≈ 610 nm (2.03 eV), corresponding to the A 1 and B 1 direct 
+excitonic transitions with the energy split from valence band 
+spin-orbital coupling. [ 6 , 25 ] Both the Raman mappings of A 1g 
+and E 1 2g frequencies and the atomic force microscopy (AFM) 
+image show that the CVD MoS 2 ﬁ lm is a uniform monolayer 
+(Figure S1, Supporting Information). After the growth and 
+characterization of the MoS 2 monolayer ﬁ lms, standard pho-
+tolithography was then used to fabricate a MoS 2 transistor. 
+Figure  1 c schematically shows the device structure of the photo-
+transistor, where the 10 nm Ti and 80 nm Au interdigitated 
+electrodes were coated by thermal evaporation. Figure  1 d shows 
+the photograph of the interdigitated electrodes. The low work 
+function of Ti is expected to decrease the contact resistance, [ 26 ] 
+and the interdigitated electrodes can substantially increase the 
+metal–MoS 2 contact region, which shall lead to the enhance-
+ment in photocarrier generation. 
+ First we demonstrate that the electrical properties of MoS 2 
+are strongly affected by the gas environment. As shown in 
+ Figure  2 a, the current ON/OFF ratio of the MoS 2 monolayer 
+transistor is  ≈ 10 5 , and the threshold voltage ( V th ), deﬁ ned as 
+the intercept of the  V g axis with the regression ﬁ tted line, of 
+the monolayer transistor is around –47.5 V in ambient air, sug-
+gesting an n-type behavior for the MoS 2 monolayer. After over-
+night vacuum pumping to 2.5  × 10  − 5 mbar followed by 532 nm 
+continuous wavelength (CW) laser heating (1.1 W cm  − 2 ) for 
+half an hour to enhance the removal of surface adsorbates, the 
+ON state current increases by one order of magnitude, and the 
+ V th is shifted to –59.0 V, where the observed 
+more n-doped behavior after laser cleaning 
+indicates that the adsorbates in ambient air 
+act as p-dopants for MoS 2 . The hysteresis of 
+ V th , deﬁ ned as the  V th difference between the 
+forward and reverse  V g scans, decreases from 
+28.5 to 4.0 V (Figure S2, Supporting Informa-
+tion), and the electron ﬁ eld-effect mobility 
+increases from 0.03 to 0.23 cm 2 V  − 1 s  − 1 from 
+air to vacuum, respectively. Interestingly, 
+the drain current is liable to saturate when 
+the sweeping source–drain voltage ( V ds ) 
+ranges from 0 to 3 V in ambient air. How-
+ever, the current increases almost linearly 
+with the  V ds in the same sweeping range for 
+the laser-heated MoS 2 sample under high 
+vacuum (Figure  2 b). After the measurement 
+in vacuum, the electrical transfer curve can 
+be recovered to the original values once it 
+is exposed to the ambient again (Figure  2 a). 
+The decrease of the hysteresis, the increase of 
+the mobility, and the change in output char-
+acteristics under high vacuum clearly show 
+that the p-doping of the adsorbates plays an 
+important role on the electrical transport 
+properties of the MoS 2 monolayer. 
+ To further clarify the p-doping effect 
+caused by the air adsorption, we performed a 
+Raman spectroscopic study of the MoS 2 mon-
+olayer with laser exposure time in an argon 
+environment. As shown in the schematic in 
+Figure S3, Supporting Information, the stage 
+of the confocal Raman system is located in a sealed chamber. 
+During the experiments, the initial Raman spectrum in ambient 
+air was collected ﬁ rst, and then the air was pumped out. Ar gas 
+was then ﬁ lled into the chamber. To ensure the exclusion of 
+air, Ar purging was maintained for 30 min before the Raman 
+spectra in Ar were taken. To prevent the possible damage of 
+MoS 2 by laser heating during the experiment, the power of the 
+Raman laser was set to  ≈ 1 mW. As shown in Figure  2 c,d, the 
+A 1g frequency shows a red-shift from  ≈ 401.5 to  ≈ 399.3 cm  − 1 as 
+the laser exposure time increases, while the E 1 2g frequency is 
+ﬁ xed at  ≈ 384.5 cm  − 1 . The full width at half maximum (FWHM) 
+of the A 1g and E 1 2g modes increases by  ≈ 3.7 and  ≈ 0.5 cm  − 1 , 
+respectively, and the frequency separation between the A 1g and 
+E 1 2g decreases from 17.1 to 14.9 cm  − 1 . These results show that 
+the A 1g vibration mode is very sensitive to the air adsorption, 
+and the E 1 2g mode remains relatively inert. It has been proved 
+that the A 1g phonon couples more strongly with electrons com-
+pared with the E 1 2g phonon, and the A 1g Raman peak softens 
+and broadens with the increase of electron doping, while the 
+E 1 2g Raman peak is weakly dependent on the doping. [ 27 ] The 
+observation of the A 1g peak softening and broadening with 
+the desorption of the adsorbates conﬁ rms that the adsorbates 
+in ambient air p-dope the MoS 2 monolayer. The adsorbates 
+on the surface of the MoS 2 monolayer or at the MoS 2 /SiO 2 
+interface impose an additional coulomb potential, which inter-
+acts strongly with the out-of-plane A 1g mode, resulting in the 
+increase of the carrier scattering, [ 27–29 ] the decrease of carrier 
+ Figure  2 .  Effects of the ambient air on a MoS 2 monolayer. a) The transfer curves and b) output 
+characteristics of the MoS 2 monolayer transistor in ambient air and under vacuum in the dark. 
+c) The evolution of the MoS 2 monolayer Raman spectra with laser exposure time in an argon 
+environment. The wavelength of the Raman laser is 473 nm, the spot size is  ≈ 500 nm, and the 
+power is  ≈ 1 mW. d) The change of the frequencies and FWHMs of the A 1g and E 1 2g modes with 
+the environment; ambient air ﬁ rst, then laser cleaning in argon, and ﬁ nally back to ambient air 
+again. The peak frequencies and FWHMs were extracted by a Lorentz function ﬁ tting, where 
+the energy was calibrated by the silicon peak at 520 cm  − 1 . 
+0
+1
+2
+3
+0
+2
+4
+6
+0
+1
+2
+3
+0
+6
+12
+18
+Id (μA)
+in air
+in vacuum
+Vg=50V
+(b)
+10V
+10V
+Id (10μA)
+Vg=50V
+Vds (V)
+Vds (V)
+-50
+-25
+0
+25
+50
+10
+-10
+10
+-9
+10
+-8
+10
+-7
+10
+-6
+10
+-5
+10
+-4
+in air again(dark)
+in air(dark)
+Vg (V)
+I
+d (A)
+in vacuum(dark)
+(a)
+-2
+-1
+0
+1
+0
+2
+4
+-50
+0
+50
+100
+150
+200
+250
+300
+15
+16
+17
+in air
+ 
+ 
+Δω (cm
+-1)
+in air
+   laser cleaning(in argon)
+A1g
+E
+1
+2g
+ 
+ΔFWHM (cm
+-1)
+E
+1
+2g
+A1g
+ 
+ 
+ 
+ 
+A1g-E
+1
+2g (cm
+-1)
+Time (min)
+(d )
+370 380 390 400 410 420
+240 min
+Raman intensity (a.u.)
+Raman shift (cm
+-1)
+0 min
+10 min
+40 min
+100 min
+180 min
+240 min
+0 min
+(c)
+Adv. Mater. 2013, 25, 3456–3461
+ 15214095, 2013, 25, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.201301244 by Zhongshan University, Wiley Online Library on [23/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+3458
+www.advmat.de
+www.MaterialsViews.com
+wileyonlinelibrary.com
+© 2013 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+COMMUNICATION
+As photoresponsivity ( R ) and photogain ( G ) 
+are critical parameters to evaluate the per-
+formance of a phototransistor, the effect 
+of the ambient air adsorption on the opto-
+electronic properties are demonstrated with 
+these two parameters. The  R of a photo-
+transistor can be estimated by the equation 
+ R  =  I ph /P , where  P is the absorbed laser 
+power, we ﬁ nd that the  R is higher than 
+2200 A W  − 1 under vacuum at room tem-
+perature at  P 0  = 1.3 W m  − 2 ,  V g –V th  = 100 V, 
+and  V ds  = 1 V; however, the  R is decreased to 
+ ≈ 780 A W  − 1 in ambient air under the same 
+conditions. The  G is related to  R by the equa-
+tion  R  = I ph  /P  =  η Gq/h υ , [ 31 ] where  η is the 
+external quantum efﬁ ciency,  q is the electron 
+charge,  h is Planck's constant, and  υ is the 
+frequency of the incident laser. Assuming 
+ η  = 100%, the  G in vacuum is estimated to be 
+higher than 5000 at  P 0  = 1.3 W m  − 2 ,  V g – V th  = 
+100 V, and  V ds  = 1 V, while the  G is  ≈ 1840 in 
+ambient air under the same conditions. 
+ Figure  3 c and d shows the power density 
+dependence of the photocurrent at different 
+gate voltages in air and under vacuum. At a 
+low gate voltage under vacuum, the photo-
+current increases linearly with light power 
+density ( I ph  ≈  P  α  ,  α  = 1), demonstrating that 
+the efﬁ ciency of photogenerated charge car-
+riers is proportional to the absorbed photon 
+ﬂ ux. However, the dependence becomes 
+sublinear ( I ph  ≈  P  α  ,  α  < 1) at a high gate 
+voltage regime. Speciﬁ cally, the exponent  α 
+under vacuum decreases from  ≈ 1.03 to  ≈ 0.35 
+when the  V g –V th increases from 10 to 110 V, 
+and similar changes are also observed in air 
+(Figure  3 c). The sublinear response with the 
+optical power implies the route of the loss 
+of the photoexcited carrier by a recombina-
+tion, [ 32 , 33 ] which has been reported in other 
+nanomaterials, such as Si, [ 34 ] ZnO, [ 32 ] and 
+GaN nanowires, [ 33 ] and both the defects of 
+the MoS 2 and the charge impurities around the MoS 2 could be 
+recombination centers. The fact that the exponent  α in air is 
+smaller than that under vacuum (Figure S5, Supporting Infor-
+mation) indicates that the adsorbates could increase the recom-
+bination probability of the photoexcited carriers, leading to the 
+decrease of the responsivity and gain (Figure  3 e,f). 
+ Figure 4 a shows the time-resolved photocurrent meas-
+urements performed in ambient air and under vacuum. We 
+can ﬁ nd that the response time of the photocurrent decay 
+under vacuum is much longer than that in ambient air. Each 
+decay curve can be well ﬁ tted using a stretched exponential 
+function: [ 3 5,36 ]
+ I = Iph0e−(t/τ)β 
+(1) 
+ where  I ph0 and  τ are the photocurrent when switching off the 
+light and its relaxation time constant, respectively, and the 
+parameter  β , which reﬂ ects the relaxation mechanism, is an 
+mobility, and the current saturation in ambient air. It is noted 
+that the drain current of the monolayer MoS 2 transistor linearly 
+scales with the  V ds at  T  = 4.2 K (Figure S4, Supporting Informa-
+tion), indicating that the contact resistance between MoS 2 and 
+the source/drain electrodes is smaller than the channel resist-
+ance. Hence, the MoS 2 monolayer transistor is operated by the 
+modulation of the channel resistance. [ 29 , 30 ] 
+ The adsorbates on the MoS 2 surface or at the MoS 2 /sub-
+strate interface affect not only the carrier transport behaviors 
+but also the photoelectrical responses. [ 20 ] We measured the 
+ I d – V g curves with various illumination intensities in ambient 
+air and under vacuum after laser cleaning. The illumination 
+light power density ( P 0 ) was estimated from the total light 
+power divided by the size of the light spot (diameter  = 1 mm). 
+As shown in  Figure  3 a,b, the photocurrent ( I ph  =  I illumination – 
+ I dark ) of the MoS 2 monolayer phototransistor under vacuum 
+is higher than that in ambient air at the same  P 0 ,  V g , and  V ds . 
+ Figure  3 .  Light power dependence of the MoS 2 monolayer phototransistor in air and vacuum. 
+a,b) The transfer curves of the phototransistor measured at different illumination light powers 
+in air and vacuum, respectively. c–f) The power dependence of the photocurrent and photogain 
+in air and vacuum, respectively. All curves were measured at  V ds  = 1 V. A 532 nm laser was used 
+to excite the photocurrent, and the spot size is  ≈ 1 mm. 
+-50
+-25
+0
+25
+50
+10
+-10
+10
+-9
+10
+-8
+10
+-7
+10
+-6
+10
+-5
+10
+-4
+10
+-3
+Id (A)
+10751.6 W/m
+2
+dark
+1.3 W/m
+2
+13.1 W/m
+2
+104.5 W/m
+2
+824.2 W/m
+2
+3114.7 W/m
+2
+10751.6 W/m
+2
+Vg (V)
+dark
+in air
+(a)
+-50
+-25
+0
+25
+50
+10
+-10
+10
+-9
+10
+-8
+10
+-7
+10
+-6
+10
+-5
+10
+-4
+10
+-3
+dark
+1.3 W/m
+2
+13.1 W/m
+2
+104.5 W/m
+2
+824.2 W/m
+2
+3114.7 W/m
+2
+10751.6 W/m
+2
+Id (A)
+Vg (V)
+10751.6 W/m
+2
+dark
+in vacuum
+(b)
+10
+0
+10
+1
+10
+2
+10
+3
+10
+4
+10
+-10
+10
+-9
+10
+-8
+10
+-7
+10
+-6
+10
+-5
+10
+-4
+10
+-3
+60V
+Iph~ P
+0.30
+Iph~ P
+0.98
+30V
+0V
+Vg-Vth= 100V
+Photocurrent (A)
+in air
+Power density (W/m2)
+(c)
+10
+0
+10
+1
+10
+2
+10
+3
+10
+4
+10
+-10
+10
+-9
+10
+-8
+10
+-7
+10
+-6
+10
+-5
+10
+-4
+10
+-3
+in vacuum
+Photocurrent (A)
+Power density (W/m
+2)
+60V
+Iph~ P
+0.35
+Iph~ P
+1.03
+30V
+10V
+Vg-Vth= 110V
+(d)
+10
+0
+10
+1
+10
+2
+10
+3
+10
+4
+10
+-1
+10
+0
+10
+1
+10
+2
+10
+3
+10
+4
+Photogain
+60V
+30V
+0V
+Vg-Vth= 100V
+in air
+Power density (W/m
+2)
+(e)
+10
+0
+10
+1
+10
+2
+10
+3
+10
+4
+10
+-1
+10
+0
+10
+1
+10
+2
+10
+3
+10
+4
+60V
+30V
+10V
+Vg-Vth= 110V
+Photogain
+in vacuum
+Power density (W/m
+2)
+(f)
+Adv. Mater. 2013, 25, 3456–3461
+ 15214095, 2013, 25, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.201301244 by Zhongshan University, Wiley Online Library on [23/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+3459
+www.advmat.de
+www.MaterialsViews.com
+wileyonlinelibrary.com
+© 2013 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+COMMUNICATION
+induced by the photogenerated carriers from 
+defects or charge impurity states inside the 
+bandgap. [ 34 , 39–43 ] The PPC strongly affects the 
+performance of the device, causing a drastic 
+reduction of the device bandwidth. Hence it 
+is useful to obtain more insights of the trap 
+centers, and the temperature dependence of 
+the PPC provides more details for the proper-
+ties of the trap centers. [ 40–43 ] Using a 532 nm 
+CW laser as the excitation with a ﬁ xed light 
+intensity  P 0  = 1.08 W cm  − 2 at  V g –V th  ≈ 40 V 
+and  V ds  = 1 V, we measure the temperature 
+dependence of the time-resolved photocur-
+rents from 300 to 4.2 K. Figure  4 b shows 
+the time-resolved photocurrents measured 
+at 195, 66, and 4.2 K under vacuum. By ﬁ t-
+ting the decay curves with the stretched expo-
+nential function, we ﬁ nd that the PPCs are 
+very sensitive to the temperature. As shown 
+in Figure  4 c, the  τ promptly decreases from 
+ ≈ 500 to  ≈ 0.055 s when the temperature 
+decreases from 300 to 153 K, while the  τ 
+remains almost unchanged with the further 
+decrease in temperature. A similar tempera-
+ture-dependent PPC has also been observed 
+in a single ZnO nanowire. [ 44 ] At a tempera-
+ture lower than 150 K, it is anticipated that 
+the photocurrents may not be contributed 
+by the photoexcited carriers from trap states 
+since their thermal energy is much smaller 
+than the activation energy. When the temper-
+ature is higher, the PPC appears since the thermal energy of the 
+carriers is high enough to contribute to the photocurrent and 
+it takes a longer time for the trapped carriers to be thermally 
+exhausted. We separately measured the temperature depend-
+ence of the steady-state photocurrent. As shown in Figure  4 d, 
+the steady-state photocurrent decreases from 300 to 153 K, and 
+then becomes weakly dependent on the temperature, indicating 
+that the carriers from trap states are frozen and do not con-
+tribute to the photocurrent. It has been suggested that the long-
+range Coulomb potentials from trapped charges at the SiO 2 /
+MoS 2 interface dominate disorders of the MoS 2 monolayer. [ 45 ] 
+The long-range Coulomb trap centers are shallow, and weakly 
+dependent on the temperature at low temperature; however, 
+the short-range trap centers are deep, localized, and thermally 
+activated even at very low temperature. [ 40–43 ] Actually, the MoS 2 
+monolayer is a system with pronounced Coulomb interactions, 
+arising from reduced dielectric screening in gapped two-dimen-
+sional crystals and relatively heavy particle band masses. [ 46 ] 
+Thus, it is proposed that the trap centers of the PPC are domi-
+nated by the long-range Coulomb potentials at the SiO 2 /MoS 2 
+interface. 
+ In summary, the effects of ambient air adsorption on the 
+optoelectronic properties of a CVD MoS 2 monolayer pho-
+totransistor are systematically studied. Our results show that 
+the adsorbates in ambient air adsorb on the surface or at the 
+MoS 2 /substrate interface, acting as p-dopants and additional 
+Coulomb potentials. These adsorbates interact strongly with the 
+MoS 2 ﬁ lm, resulting in the carrier scattering increase, and the 
+exponent between 0 and 1. The time constant in ambient air, 
+ τ air , is  ≈ 3 s, much smaller than the time constant in vacuum, 
+ τ vacuum , of  ≈ 500 s, and the  β air in ambient air is  ≈ 0.25, larger 
+than that in vacuum,  β vacuum , of  ≈ 0.15, indicating the adsorb-
+ates in ambient air drastically affect the photocurrent relaxation 
+dynamics. In the dark, the p-dopant molecule (D) is adsorbed 
+on the MoS 2 monolayer surface and captures the free elec-
+tron from MoS 2 [D  + e  −  → D  −  ], forming D  −  and resulting in a 
+p-doping effect on the MoS 2 in ambient air. Upon illumination, 
+photogenerated holes discharge the adsorbed dopant ions (D  −  ) 
+through surface electron–hole recombination [D  −   + h  +   → D], 
+and consequently, the dopant molecule is photodesorbed from 
+the surface. When illumination is switched off, the dopant 
+adsorption/desorption process assists photocurrent relaxation, 
+thus the photocurrent relaxation is faster in the presence of 
+ambient air. Due to a much lower air pressure under vacuum, 
+the relaxation time is expected to be much longer than that 
+in air (Figure  4 a). It is well-known that the surface adsorbed 
+oxygen signiﬁ cantly affects the photoresponse of ZnO ﬁ lms 
+and nanowires. [ 32 , 37 ] As an n-type and high surface-to-volume 
+ratio semiconductor material, it is rational to observe similar 
+behaviors for the MoS 2 monolayer. 
+ Persistent photoconductance (PPC) is a light induced 
+change in the free carrier concentration which persists after 
+the excitation has been removed. In contrast to the fast band-
+to-band recombination of the electron–hole pairs, the recom-
+bination through the trap centers (defects or charge impuri-
+ties) takes a relatively longer time. [ 38 ] The PPC is normally 
+ Figure  4 .  a,b) Time-resolved photocurrent rise and decay after switching on and off the 
+532 nm laser illumination under various conditions. The excitation power density was 1.08 W cm  − 2 
+at  V g –V th  ≈ 40 V and  V ds  = 1 V. The decay curves were ﬁ tted with the stretched exponential 
+functions. c) The temperature dependence of the decay time constant  τ in vacuum. d) The 
+temperature dependence of the steady-state photocurrent at  V ds  = 1 V,  P 0  = 104.5 W m  − 2 . 
+20 40 60 80 100
+30
+35
+40
+45
+50
+55
+20 40 60 80 100
+0
+2
+4
+6
+8
+10
+T=300K(vacuum)
+ON
+OFF
+Time (s)
+Id (μA)
+(a)
+T=300K(air)
+20 30
+0.1
+0.2
+0.3
+0.4
+0.5
+0.6
+20 30
+0.2
+0.4
+0.6
+0.8
+20 30
+2.4
+2.5
+2.6
+2.7
+Id (μA)
+T=4.2K
+ON OFF
+T=66K
+Time (s)
+T=195K
+(b)
+0
+100
+200
+300
+10
+-2
+10
+-1
+10
+0
+10
+1
+10
+2
+10
+3
+Temperature (K)
+τ (s)
+(c)
+0
+100
+200
+300
+10
+-7
+10
+-6
+10
+-5
+10
+-4
+Temperature (K)
+Photocurrent
+20V
+40V
+60V
+Vg-Vth=80V
+(d)
+Adv. Mater. 2013, 25, 3456–3461
+ 15214095, 2013, 25, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.201301244 by Zhongshan University, Wiley Online Library on [23/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+3460
+www.advmat.de
+www.MaterialsViews.com
+wileyonlinelibrary.com
+© 2013 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+COMMUNICATION
+decrease of the electron mobility, photoresponsivity, and gain. 
+On the other hand, the adsorbates assist photocurrent relaxa-
+tion and decrease the photocurrent decay times. In our experi-
+ments, a low contact resistance was realized between MoS 2 and 
+the Ti/Au electrodes, promising the operation of the transistor 
+by modulation of
+
+# 补充材料（SI）
+
+Copyright WILEY-VCH Verlag GmbH & Co. KGaA, 69469 Weinheim, Germany, 2013. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Supporting Information 
+ 
+ 
+for Adv. Mater., DOI: 10.1002/adma.201301244 
+ 
+High-Gain Phototransistors Based on a CVD MoS2 Monolayer 
+ 
+Wenjing Zhang, Jing-Kai Huang, Chang-Hsiao Chen, Yung-
+Huang Chang, Yuh-Jen Cheng, and Lain-Jong Li* 
+
+Supporting Materials 
+High-Gain Phototransistors Based on CVD MoS2 Monolayer  
+ 
+Wenjing Zhang, Jing-Kai Huang, Chang‐Hsiao Chen, Yung-Huang Chang, Yuh-Jen 
+Cheng and Lain-Jong Li* 
+Institute of Atomic and Molecular Sciences, Academia Sinica, Taiwan 
+Research Center for Applied Sciences, Academia Sinica, Taipei, 11529, Taiwan 
+E-mail: lanceli@gate.sinica.edu.tw 
+ 
+             
+ 
+Figure S1. Characterizations of the CVD monolayer MoS2 film. (a) The AFM image of 
+CVD monolayer MoS2 on SiO2. (b) The cross-section height of trace shown as a dotted 
+red line in (a). The thickness of the film is about 0.75nm, indicating that it is 
+monolayer. (c), (d) The Raman mapping images of E1
+2g and A1g frequencies for a 
+30μm×30μm area. We can find that the film is very uniform, and average peak 
+separation between E1
+2g and A1g modes is 19 cm-1.  
+ 
+ 
+ 
+
+ 
+ 
+Figure S2. The hysteresis of the Vth, decreases from 28.5V (in air) to 4.0V (in vacuum), 
+where the Vth difference between the forward and reverse Vg scans. 
+          
+ 
+Figure S3. Schematic of the set-up for the Raman system in a sealed chamber. 
+             
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+Figure S4. The electrical properties of the MoS2 phototransistor at T=4.2K. (a) The 
+Id-Vg curve.(b) The Id-Vds curves at Vg=-30, -20, and -10V.  The Id linearly scales with 
+the Vds, suggesting that the contact resistance between MoS2 and the source drain 
+metals is smaller than the channel resistance.  
+ 
+ 
+Figure S5. The gate voltage dependence of the exponent α. The photocurrent 
+strongly sublinear dependence on the light power density at high gate voltages. 
+        
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+Figure S6. Fitting the rise curves of the time-resolved photocurrent by a 
+double-exponential 
+function 
+as 
+,  
+where I0 is the current when the illumination switching on, τ1 and τ2 are the time 
+constants of the fast and slow parts; A1 and A2 are the fraction factors of the fast and 
+slow parts, respectively. The temperature dependence of (a) the time constants and 
+(b) the fraction factors of the two components, respectively. If we attribute the fast 
+part to the band-to-band excitation, and the slow part to the excitation of the 
+Coulomb long-rang potentials, we can find that the photocurrent was dominated by 
+the excitation of Coulomb potentials at the room temperature. At a lower 
+temperature (T<150K), the excitation of the band-to-band dominates  the 
+photocurrent.  

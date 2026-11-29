@@ -1,0 +1,43 @@
+{
+  "model": "qwen2.5-7b-instruct",
+  "arm": "B6",
+  "key": "K15",
+  "data": {
+    "doi": "10.1021/acs.nanolett.5b02559",
+    "journal_year": {
+      "journal": "Nano Lett.",
+      "year": 2015
+    },
+    "material_thickness_nm": {
+      "material": "MoS2",
+      "thickness_nm": null
+    },
+    "layer_count": "单层 / 双层",
+    "channel_lw_um": {
+      "L": 3,
+      "W": 5
+    },
+    "electrode": {
+      "material": "未说明",
+      "thickness_nm": null
+    },
+    "best_responsivity_aw": 434,
+    "responsivity_conditions": {
+      "wavelength_nm": 690,
+      "optical_power": "25 μW/cm2",
+      "vds_v": 5,
+      "vg_v": -32
+    },
+    "zero_gate_responsivity_aw": null,
+    "response_time": {
+      "rise": "7 ms (41 mW/cm2)",
+      "fall": "未说明"
+    },
+    "device_count_and_attribution": {
+      "count": 4,
+      "note": "MoS2 _ 1, MoS2 _ 2, MoS2 _3, MoS2 _4"
+    }
+  },
+  "_raw": null,
+  "_nav_chars": 3384
+}

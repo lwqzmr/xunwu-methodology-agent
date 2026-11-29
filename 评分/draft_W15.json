@@ -1,0 +1,54 @@
+{
+  "doi": "10.1002/adfm.201500216",
+  "journal_year": {
+    "journal": "Adv. Funct. Mater.",
+    "year": 2015
+  },
+  "material_thickness_nm": {
+    "material": "MoS2",
+    "thickness_nm": 150
+  },
+  "layer_count": "多层(>10层)",
+  "channel_lw_um": {
+    "L": 3000,
+    "W": 3000
+  },
+  "electrode": {
+    "material": "Ag (top contact), Au (back contact)",
+    "thickness_nm": "50 nm (Ag), 50 nm (Au)"
+  },
+  "best_responsivity_aw": 0.3,
+  "responsivity_conditions": {
+    "wavelength_nm": 808,
+    "optical_power": "1 mW cm−2",
+    "vds_v": 0,
+    "vg_v": null
+  },
+  "zero_gate_responsivity_aw": 0.3,
+  "response_time": {
+    "rise": "3 µs",
+    "fall": "40 µs"
+  },
+  "device_count_and_attribution": {
+    "count": null,
+    "note": "未报告器件数量；文中未明确区分多个器件。"
+  },
+  "evidence": {
+    "doi": "DOI: 10.1002/adfm.201500216",
+    "material_thickness_nm": "with a thickness of approx. 150 nm",
+    "electrode": "A 50 nm Ag electrode was used as the top contact to MoS2",
+    "best_responsivity_aw": "≈300 mA W−1 under a light intensity of 1 mW cm−2",
+    "responsivity_conditions": "808 nm, V = 0 V",
+    "channel_lw_um": "window size (3 mm × 3 mm)",
+    "response_time": "a small rise time (t r ) and fall time (t f ) of 3 and 40 µs",
+    "layer_count": "consists of 12–20 MoS2 monolayers"
+  },
+  "confidence": {
+    "整体": "高"
+  },
+  "_flags": [
+    "doi=0.201500216",
+    "channel_lw_um=3000.0",
+    "channel_lw_um=3000.0"
+  ]
+}

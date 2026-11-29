@@ -1,0 +1,33 @@
+[A0] C00: 0.000  3.8s  pred=0 真值=6  finish=stop 96
+[A0] C01: 0.000  2.8s  pred=0 真值=7  finish=stop 39
+[A0] C02: 0.000  2.6s  pred=0 真值=5  finish=stop 28
+[A0] C03: 0.000  2.8s  pred=0 真值=3  finish=stop 39
+[A0] C04: 0.000  4.0s  pred=0 真值=6  finish=stop 96
+[A0] C05: 0.000  3.5s  pred=0 真值=10  finish=stop 73
+  → A0 平均 0.000
+
+[A1] C00: 0.182  21.8s  pred=5 真值=6  finish=stop 920tok/rows=30
+[A1] C01: 0.000  22.3s  pred=0 真值=7  finish=stop 1217tok/rows=40
+[A1] C02: 0.000  23.0s  pred=5 真值=5  finish=stop 1229tok/rows=40
+[A1] C03: 0.000  23.1s  pred=0 真值=3  finish=stop 1214tok/rows=40
+[A1] C04: 0.000  19.5s  pred=9 真值=6  finish=stop 944tok/rows=31
+[A1] C05: 0.000  22.9s  pred=0 真值=10  finish=stop 1210tok/rows=40
+  → A1 平均 0.030
+
+[A2] C00: 0.222  16.0s  pred=3 真值=6  finish=stop 920tok/rows=30
+[A2] C01: 1.000  20.7s  pred=7 真值=7  finish=stop 1217tok/rows=40
+[A2] C02: 1.000  20.9s  pred=5 真值=5  finish=stop 1229tok/rows=40
+[A2] C03: 1.000  20.6s  pred=3 真值=3  finish=stop 1214tok/rows=40
+[A2] C04: 0.000  16.3s  pred=2 真值=6  finish=stop 944tok/rows=31
+[A2] C05: 1.000  20.2s  pred=10 真值=10  finish=stop 1210tok/rows=40
+  → A2 平均 0.704
+
+[A3] C00: 0.000  18.2s  pred=0 真值=6  finish=stop 920tok/rows=30
+[A3] C01: 0.833  22.7s  pred=5 真值=7  finish=stop 1217tok/rows=40
+[A3] C02: 0.889  23.0s  pred=4 真值=5  finish=stop 1229tok/rows=40
+[A3] C03: 0.500  22.5s  pred=1 真值=3  finish=stop 1214tok/rows=40
+[A3] C04: 0.000  18.5s  pred=0 真值=6  finish=stop 944tok/rows=31
+[A3] C05: 0.706  22.8s  pred=7 真值=10  finish=stop 1210tok/rows=40
+  → A3 平均 0.488
+
+汇总： {'A0': 0.0, 'A1': 0.03, 'A2': 0.704, 'A3': 0.488}

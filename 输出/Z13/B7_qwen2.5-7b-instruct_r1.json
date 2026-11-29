@@ -1,0 +1,98 @@
+{
+  "model": "qwen2.5-7b-instruct",
+  "arm": "B7",
+  "key": "Z13",
+  "data": {
+    "doi": "10.1002/adma.201301244",
+    "journal_year": {
+      "journal": "Adv. Mater.",
+      "year": 2013
+    },
+    "material_thickness_nm": {
+      "material": "MoS2",
+      "thickness_nm": null
+    },
+    "layer_count": "单层",
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {
+      "material": "Ti/Au",
+      "thickness_nm": 90
+    },
+    "best_responsivity_aw": 2200,
+    "responsivity_conditions": {
+      "wavelength_nm": null,
+      "optical_power": "1.3 W m^-2",
+      "vds_v": 1,
+      "vg_v": 100
+    },
+    "zero_gate_responsivity_aw": null,
+    "response_time": {
+      "rise": "未说明",
+      "fall": "50"
+    },
+    "device_count_and_attribution": {
+      "count": null,
+      "note": "原文未明确指出具体器件数量，且性能归属不明确"
+    }
+  },
+  "_parts": {
+    "doi": {
+      "doi": "10.1002/adma.201301244"
+    },
+    "journal_year": {
+      "journal": "Adv. Mater.",
+      "year": 2013
+    },
+    "material_thickness_nm": {
+      "material": "MoS2",
+      "thickness_nm": null
+    },
+    "layer_count": {
+      "layer_count": "单层"
+    },
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {
+      "material": "Ti/Au",
+      "thickness_nm": 90
+    },
+    "best_responsivity_aw": {
+      "best_responsivity_aw": 2200
+    },
+    "responsivity_conditions": {
+      "wavelength_nm": null,
+      "optical_power": "1.3 W m^-2",
+      "vds_v": 1,
+      "vg_v": 100
+    },
+    "zero_gate_responsivity_aw": {
+      "zero_gate_responsivity_aw": null
+    },
+    "response_time": {
+      "rise": "未说明",
+      "fall": "50"
+    },
+    "device_count_and_attribution": {
+      "count": null,
+      "note": "原文未明确指出具体器件数量，且性能归属不明确"
+    }
+  },
+  "_quotes": {
+    "doi": "DOI: 10.1002/adma.201301244",
+    "journal_year": "Adv. Mater. 2013, 25, 3456–3461",
+    "material_thickness_nm": "",
+    "layer_count": "Figure  1 a displays a typical Raman spectrum taken for the CVD MoS2 monolayer, where the energy difference between the Raman A1g and E1 2g modes ( Δ  = A1g – E1 2g ) is 18.2 cm  − 1 , indicating that it is a monolayer.",
+    "channel_lw_um": "",
+    "electrode": "c) The schematic diagram of the phototransistor device structure based on a MoS2 monolayer. The source/drain electrodes were composed of 10 nm of Ti and 80 nm of Au.",
+    "best_responsivity_aw": "up to 2200 A W⁻¹ and 5000, respectively, for a CVD MoS−2 monolayer at room temperature in a high vacuum.",
+    "responsivity_conditions": "The R of a photo-transistor can be estimated by the equation R = Iph/P, where P is the absorbed laser power, we find that the R is higher than 2200 A W^-1 under vacuum at room temperature at P_0 = 1.3 W m^-2, Vg –Vth = 100 V, and Vds = 1 V; however, the R is decreased to ≈ 780 A W^-1 in ambient air under the same conditions.",
+    "zero_gate_responsivity_aw": "",
+    "response_time": "response time ( ≈ 50 ms).",
+    "device_count_and_attribution": ""
+  }
+}

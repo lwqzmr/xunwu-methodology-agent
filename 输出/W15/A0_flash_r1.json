@@ -1,0 +1,50 @@
+{
+  "key": "W15",
+  "arm": "A0",
+  "model": "flash",
+  "rep": 1,
+  "data": {
+    "doi": "10.1002/adfm.201500216",
+    "journal_year": {
+      "journal": "Advanced Functional Materials",
+      "year": 2015
+    },
+    "material_thickness_nm": {
+      "material": "MoS2",
+      "thickness_nm": 150
+    },
+    "layer_count": "体材料薄片",
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {
+      "material": "Ag（顶电极）/ Au（背电极）",
+      "thickness_nm": 50
+    },
+    "best_responsivity_aw": 0.3,
+    "responsivity_conditions": {
+      "wavelength_nm": 808,
+      "optical_power": "1 mW cm−2（光强）；零偏压",
+      "vds_v": 0,
+      "vg_v": null
+    },
+    "zero_gate_responsivity_aw": null,
+    "response_time": {
+      "rise": "3 µs",
+      "fall": "40 µs"
+    },
+    "device_count_and_attribution": {
+      "count": 1,
+      "note": "全文只报道了一个 MoS2/Si 异质结光电探测器（有效面积 3 mm × 3 mm = 9 mm²）；最高响应度 ≈300 mA W−1（808 nm，1 mW cm−2，零偏压）以及由上升时间 3 µs、下降时间 40 µs 所对应的性能都来自这一个器件；表 1 中的其他器件数据均引自文献，并非本文器件；在空气中放置一个月后，同一器件的 tr/tf 微变为 4 µs/42 µs。"
+    }
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 11539,
+  "completion_tokens": 1225,
+  "reasoning_tokens": 879,
+  "error": null,
+  "seconds": 6.6,
+  "artifact_sha": null,
+  "raw": "{\"doi\": \"10.1002/adfm.201500216\", \"journal_year\": {\"journal\": \"Advanced Functional Materials\", \"year\": 2015}, \"material_thickness_nm\": {\"material\": \"MoS2\", \"thickness_nm\": 150}, \"layer_count\": \"体材料薄片\", \"channel_lw_um\": {\"L\": null, \"W\": null}, \"electrode\": {\"material\": \"Ag（顶电极）/ Au（背电极）\", \"thickness_nm\": 50}, \"best_responsivity_aw\": 0.3, \"responsivity_conditions\": {\"wavelength_nm\": 808, \"optical_power\": \"1 mW cm−2（光强）；零偏压\", \"vds_v\": 0, \"vg_v\": null}, \"zero_gate_responsivity_aw\": null, \"response_time\": {\"rise\": \"3 µs\", \"fall\": \"40 µs\"}, \"device_count_and_attribution\": {\"count\": 1, \"note\": \"全文只报道了一个 MoS2/Si 异质结光电探测器（有效面积 3 mm × 3 mm = 9 mm²）；最高响应度 ≈300 mA W−1（808 nm，1 mW cm−2，零偏压）以及由上升时间 3 µs、下降时间 40 µs 所对应的性能都来自这一个器件；表 1 中的其他器件数据均引自文献，并非本文器件；在空气中放置一个月后，同一器件的 tr/tf 微变为 4 µs/42 µs。\"}}"
+}

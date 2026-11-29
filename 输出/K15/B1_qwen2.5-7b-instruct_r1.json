@@ -1,0 +1,85 @@
+{
+  "model": "qwen2.5-7b-instruct",
+  "arm": "B1",
+  "key": "K15",
+  "data": {
+    "doi": "10.1021/acs.nanolett.5b02559",
+    "journal_year": {
+      "journal": "Nano Lett.",
+      "year": 2015
+    },
+    "material_thickness_nm": {
+      "material": "MoS2",
+      "thickness_nm": null
+    },
+    "layer_count": "单层 / 双层",
+    "channel_lw_um": {
+      "L": 3,
+      "W": 5
+    },
+    "electrode": {
+      "material": "Ti/Au",
+      "thickness_nm": null
+    },
+    "best_responsivity_aw": 434,
+    "responsivity_conditions": {
+      "wavelength_nm": null,
+      "optical_power": null,
+      "vds_v": 41,
+      "vg_v": -32
+    },
+    "zero_gate_responsivity_aw": null,
+    "response_time": {
+      "rise": "未说明",
+      "fall": "7 ms"
+    },
+    "device_count_and_attribution": {
+      "count": 4,
+      "note": "论文中提到四个独立的MoS2器件，分别标记为MoS2 _1、MoS2 _2、MoS2 _3和MoS2 _4。性能数据归属于各自对应的器件。"
+    }
+  },
+  "_parts": {
+    "doi": {
+      "doi": "10.1021/acs.nanolett.5b02559"
+    },
+    "journal_year": {
+      "journal": "Nano Lett.",
+      "year": 2015
+    },
+    "material_thickness_nm": {
+      "material": "MoS2",
+      "thickness_nm": null
+    },
+    "layer_count": {
+      "layer_count": "单层 / 双层"
+    },
+    "channel_lw_um": {
+      "L": 3,
+      "W": 5
+    },
+    "electrode": {
+      "material": "Ti/Au",
+      "thickness_nm": null
+    },
+    "best_responsivity_aw": {
+      "best_responsivity_aw": 434
+    },
+    "responsivity_conditions": {
+      "wavelength_nm": null,
+      "optical_power": null,
+      "vds_v": 41,
+      "vg_v": -32
+    },
+    "zero_gate_responsivity_aw": {
+      "zero_gate_responsivity_aw": null
+    },
+    "response_time": {
+      "rise": "未说明",
+      "fall": "7 ms"
+    },
+    "device_count_and_attribution": {
+      "count": 4,
+      "note": "论文中提到四个独立的MoS2器件，分别标记为MoS2 _1、MoS2 _2、MoS2 _3和MoS2 _4。性能数据归属于各自对应的器件。"
+    }
+  }
+}

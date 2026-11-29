@@ -1,0 +1,50 @@
+{
+  "key": "C22",
+  "arm": "A1",
+  "model": "flash",
+  "rep": 1,
+  "data": {
+    "doi": "10.1007/s40843-021-1955-0",
+    "journal_year": {
+      "journal": "Sci China Mater",
+      "year": 2022
+    },
+    "material_thickness_nm": {
+      "material": "单层 MoS2",
+      "thickness_nm": 0.8
+    },
+    "layer_count": "单层",
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {
+      "material": "Au",
+      "thickness_nm": null
+    },
+    "best_responsivity_aw": 703,
+    "responsivity_conditions": {
+      "wavelength_nm": null,
+      "optical_power": null,
+      "vds_v": -15,
+      "vg_v": null
+    },
+    "zero_gate_responsivity_aw": 0.0084,
+    "response_time": {
+      "rise": "0.86 s",
+      "fall": "0.46 s"
+    },
+    "device_count_and_attribution": {
+      "count": null,
+      "note": "正文对比了两个独立器件：无 F-P 腔的 device-i 与含 75 nm NiO 非对称 F-P 腔的 device-ii，二者分别给出暗态与光照 I-V 曲线；此外还制备了一系列不同 NiO 厚度（25–125 nm）的 MoS2/NiO 器件，用于比较响应谱；SI 中 Fig. S3 是多层 MoS2/NiO/Au 对照器件，Fig. S2 是 Au-ZnO-Au 与 Au/Ti-MoS2-Ti/Au 接触对照样品。最高响应度 703 A W−1 属于 device-ii，即 75 nm NiO 优化 F-P 腔的单层 MoS2/NiO/Au 器件（-15 V 偏压），不属于无腔器件或多层 MoS2 器件。"
+    }
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 10617,
+  "completion_tokens": 1649,
+  "reasoning_tokens": 1286,
+  "error": null,
+  "seconds": 9.2,
+  "artifact_sha": "6f2a5fe8097f3e4d",
+  "raw": "{\"doi\":\"10.1007/s40843-021-1955-0\",\"journal_year\":{\"journal\":\"Sci China Mater\",\"year\":2022},\"material_thickness_nm\":{\"material\":\"单层 MoS2\",\"thickness_nm\":0.8},\"layer_count\":\"单层\",\"channel_lw_um\":{\"L\":null,\"W\":null},\"electrode\":{\"material\":\"Au\",\"thickness_nm\":null},\"best_responsivity_aw\":703,\"responsivity_conditions\":{\"wavelength_nm\":null,\"optical_power\":null,\"vds_v\":-15,\"vg_v\":null},\"zero_gate_responsivity_aw\":0.0084,\"response_time\":{\"rise\":\"0.86 s\",\"fall\":\"0.46 s\"},\"device_count_and_attribution\":{\"count\":null,\"note\":\"正文对比了两个独立器件：无 F-P 腔的 device-i 与含 75 nm NiO 非对称 F-P 腔的 device-ii，二者分别给出暗态与光照 I-V 曲线；此外还制备了一系列不同 NiO 厚度（25–125 nm）的 MoS2/NiO 器件，用于比较响应谱；SI 中 Fig. S3 是多层 MoS2/NiO/Au 对照器件，Fig. S2 是 Au-ZnO-Au 与 Au/Ti-MoS2-Ti/Au 接触对照样品。最高响应度 703 A W−1 属于 device-ii，即 75 nm NiO 优化 F-P 腔的单层 MoS2/NiO/Au 器件（-15 V 偏压），不属于无腔器件或多层 MoS2 器件。\"}}"
+}

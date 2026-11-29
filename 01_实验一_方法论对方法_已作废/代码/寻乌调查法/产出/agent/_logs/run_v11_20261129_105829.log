@@ -1,0 +1,57 @@
+==============================================================================
+[RUN START] 2026-11-29 10:58:29  version=v11
+[ARGV] run.py --version 11 --main ..\..\调查对象\调试样本_Yin2012\论文_正式版.pdf --si ..\..\调查对象\调试样本_Yin2012\补充材料_手稿与SI.pdf --out ..\03-Yin结果.xlsx
+[CWD] C:\Users\lwqzmr\Desktop\作业类\agent实践作业\寻乌调查\寻乌调查法\产出\agent
+==============================================================================
+模型：deepseek-flash（任务书称 deepseek-flash-1017）
+解析：主文 7 页 31262 字符 / SI 28 页 34243 字符（解析器 PyMuPDF Python）
+图注：主文 5 条 / SI 6 条；PDF 内嵌图 6 + 8 个（不会自动进上下文，需渲染）
+
+[STAGE] S3-doc：抽文献表（p1–p2 + SI 封面）
+[CALL] v11_doc                  start  model=deepseek-flash max_tokens=6000 images=0 chars=11146
+[CALL] v11_doc                  done   3.6s in=4064 out=787 finish=stop
+
+[STAGE] S3-enum：器件枚举（先枚举、后抽字段）
+[CALL] v11_enum                 start  model=deepseek-flash max_tokens=5000 images=0 chars=70007
+[CALL] v11_enum                 done   6.5s in=21050 out=1347 finish=stop
+器件枚举：3 个 -> ['D01', 'D02', 'D03']
+
+[STAGE] S3-device：逐器件抽字段（全量包 70007 字符）
+[CALL] v11_device               start  model=deepseek-flash max_tokens=10000 images=0 chars=70007
+[CALL] v11_device               done   12.4s in=22068 out=2762 finish=stop
+
+[STAGE] S3-perf：抽性能表（一条条件一行）
+[CALL] v11_perf                 start  model=deepseek-flash max_tokens=16000 images=0 chars=70007
+[CALL] v11_perf                 done   24.2s in=22028 out=6277 finish=stop
+
+[STAGE] S4-repair：按校验问题回修（禁止跨行复制）
+[CALL] v11_repair_perf_r1       start  model=deepseek-flash max_tokens=10000 images=0 chars=5235
+[CALL] v11_repair_perf_r1       done   16.1s in=3102 out=4484 finish=stop
+
+[STAGE] S5-image：渲染页读图实测（p4 Fig.3/4、p5 Fig.5）
+[CALL] v11_image_p4             start  model=deepseek-flash max_tokens=4000 images=1 chars=0
+[CALL] v11_image_p4             done   9.1s in=1377 out=1933 finish=stop
+读图 p4：[{"target": "Fig.4B 上升沿时间", "value": "50", "unit": "ms", "axis_note": "Fig.4B 横轴 Time (ms) 为线性坐标，纵轴 I_ds (nA) 为线性坐标；上升沿用红色标注 50 ms。", "confidence": "高"}, {"target": "Fig.4B 下降沿时间", "value": "50", "unit": "ms", "axis_note": "Fig.4B 横轴 Time (ms) 为线性坐标，纵轴 I_ds (nA) 为线性坐标；下降沿用红色标注 50 ms。", "confidence": "高"}, {"target": "Fig.4C 横轴总时长", "value": "2500", "unit": "sec", "axis_note": "Fig.4C 横轴 Time (sec) 为线性坐标，刻度从 0 到 2500；纵轴 I_ds (nA) 为线性坐标。", "confidence": "高"}, {"target": "Fig.4C 循环个数", "value": "约20", "unit": "个循环", "axis_note": "Fig.4C 横轴 Time (sec) 为线性坐标，纵轴 I_ds (nA) 为线性坐标；图中可见约 20 个明暗循环。", "co
+[CALL] v11_image_p5             start  model=deepseek-flash max_tokens=4000 images=1 chars=0
+[CALL] v11_image_p5             done   5.5s in=1384 out=1070 finish=stop
+读图 p5：[{"target": "Fig.5C 在 Vg=0 V 附近的 photoresponsivity", "value": "0.42", "unit": "mA/W", "axis_note": "纵轴为线性坐标（0–8 mA/W），横轴为线性坐标（Vg，V）", "confidence": "高"}, {"target": "Fig.5C 在 Vg=50 V 附近的 photoresponsivity", "value": "7.5", "unit": "mA/W", "axis_note": "纵轴为线性坐标（0–8 mA/W），横轴为线性坐标（Vg，V）", "confidence": "高"}, {"target": "Fig.5A 在 Vg=50 V 时 illuminated 的 Ids", "value": "约170", "unit": "nA", "axis_note": "纵轴为线性坐标（0–200 nA），横轴为线性坐标（Vg，V）", "confidence": "中"}, {"target": "Fig.5A 在 Vg=50 V 时 dark 的 Ids", "value": "约90", "unit": "nA", "axis_note": "纵轴为线性坐标（0–200 nA），横轴为线性坐标（Vg，V）", "confidence": "中"}]
+
+[STAGE] S6-write：写 xlsx 三表 -> C:\Users\lwqzmr\Desktop\作业类\agent实践作业\寻乌调查\寻乌调查法\产出\03-Yin结果.xlsx
+
+=== v11 结果 ===
+行数：文献 1 / 器件 3 / 性能 4；校验问题 0 条
+  DOI                10.1021/nn2024557
+  期刊                 ACS Nano
+  年份                 2012
+  第一作者               Zongyou Yin
+  层数                 单层
+  厚度_nm              0.8
+  沟道L_μm             2.1
+  沟道W_μm             2.6
+  响应度行               [('D01-P01', 0.00042, 0), ('D01-P02', 0.0075, 50)]
+  上升时间_μs            [50000]
+token：{"calls": 7, "prompt_tokens": 75073, "completion_tokens": 18660, "total_tokens": 93733}
+输出：C:\Users\lwqzmr\Desktop\作业类\agent实践作业\寻乌调查\寻乌调查法\产出\03-Yin结果.xlsx
+[LOG] C:\Users\lwqzmr\Desktop\作业类\agent实践作业\寻乌调查\寻乌调查法\产出\agent\_logs\run_v11_20261129_105829.log
+
+[RUN END] 2026-11-29 10:59:47

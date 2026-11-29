@@ -1,0 +1,50 @@
+{
+  "key": "Z13",
+  "arm": "A1",
+  "model": "flash",
+  "rep": 1,
+  "data": {
+    "doi": "10.1002/adma.201301244",
+    "journal_year": {
+      "journal": "Adv. Mater.",
+      "year": 2013
+    },
+    "material_thickness_nm": {
+      "material": "CVD MoS2 单层",
+      "thickness_nm": 0.75
+    },
+    "layer_count": "单层",
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {
+      "material": "Ti/Au（Ti 10 nm，Au 80 nm，叉指电极）",
+      "thickness_nm": null
+    },
+    "best_responsivity_aw": 2200,
+    "responsivity_conditions": {
+      "wavelength_nm": 532,
+      "optical_power": "P0 = 1.3 W m−2（光斑直径约 1 mm）",
+      "vds_v": 1,
+      "vg_v": null
+    },
+    "zero_gate_responsivity_aw": null,
+    "response_time": {
+      "rise": null,
+      "fall": "衰减用拉伸指数函数拟合：真空下时间常数 τ ≈ 500 s，空气中 τ ≈ 3 s（另：温度由300 K降至153 K时τ由约500 s降至约0.055 s）"
+    },
+    "device_count_and_attribution": {
+      "count": 1,
+      "note": "全文仅一个 CVD 单层 MoS2 背栅光晶体管（叉指 Ti/Au 电极，300 nm SiO2/Si 衬底）。最高响应度 2200 A/W 属于该器件在室温高真空、激光清洁后的测量；空气中同一器件在相同条件下响应度降至约 780 A/W。空气/真空、不同温度与不同栅压过驱动均为同一器件的不同状态，不是多个器件统计。"
+    }
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 9469,
+  "completion_tokens": 1301,
+  "reasoning_tokens": 921,
+  "error": null,
+  "seconds": 7.0,
+  "artifact_sha": "936ff208e74e84dd",
+  "raw": "{\"doi\": \"10.1002/adma.201301244\", \"journal_year\": {\"journal\": \"Adv. Mater.\", \"year\": 2013}, \"material_thickness_nm\": {\"material\": \"CVD MoS2 单层\", \"thickness_nm\": 0.75}, \"layer_count\": \"单层\", \"channel_lw_um\": {\"L\": null, \"W\": null}, \"electrode\": {\"material\": \"Ti/Au（Ti 10 nm，Au 80 nm，叉指电极）\", \"thickness_nm\": null}, \"best_responsivity_aw\": 2200, \"responsivity_conditions\": {\"wavelength_nm\": 532, \"optical_power\": \"P0 = 1.3 W m−2（光斑直径约 1 mm）\", \"vds_v\": 1, \"vg_v\": null}, \"zero_gate_responsivity_aw\": null, \"response_time\": {\"rise\": null, \"fall\": \"衰减用拉伸指数函数拟合：真空下时间常数 τ ≈ 500 s，空气中 τ ≈ 3 s（另：温度由300 K降至153 K时τ由约500 s降至约0.055 s）\"}, \"device_count_and_attribution\": {\"count\": 1, \"note\": \"全文仅一个 CVD 单层 MoS2 背栅光晶体管（叉指 Ti/Au 电极，300 nm SiO2/Si 衬底）。最高响应度 2200 A/W 属于该器件在室温高真空、激光清洁后的测量；空气中同一器件在相同条件下响应度降至约 780 A/W。空气/真空、不同温度与不同栅压过驱动均为同一器件的不同状态，不是多个器件统计。\"}}"
+}

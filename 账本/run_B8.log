@@ -1,0 +1,32 @@
+
+[Z13] 首轮 B0 载入
+  空值字段 1 个：channel_lw_um
+   channel_lw_um                3.4s  维持空  {"L": null, "W": null}
+  → 已写
+
+[C12] 首轮 B0 载入
+  空值字段 3 个：zero_gate_responsivity_aw, response_time, channel_lw_um
+   zero_gate_responsivity_aw    无相关行，跳过
+   response_time                2.8s  维持空  {"rise": null, "fall": null}
+   channel_lw_um                无相关行，跳过
+  → 已写
+
+[W15] 首轮 B0 载入
+  空值字段 1 个：channel_lw_um
+   channel_lw_um                无相关行，跳过
+  → 已写
+
+[C22] 首轮 B0 载入
+  空值字段 2 个：zero_gate_responsivity_aw, channel_lw_um
+   zero_gate_responsivity_aw    无相关行，跳过
+   channel_lw_um                2.3s  维持空  {"L": null, "W": null}
+  → 已写
+
+[K15] 首轮 B0 载入
+  空值字段 3 个：electrode, zero_gate_responsivity_aw, channel_lw_um
+   electrode                    无相关行，跳过
+   zero_gate_responsivity_aw    2.4s  维持空  {"zero_gate_responsivity_aw": null}
+   channel_lw_um                2.6s  采纳  {"L": 3, "W": 5}
+  → 已写
+
+完成。

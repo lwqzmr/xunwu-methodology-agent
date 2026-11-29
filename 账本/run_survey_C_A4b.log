@@ -1,0 +1,9 @@
+[A4] C00: 1.000  0.0s  pred=6 真值=6  覆盖=1.0  finish=chunked Nonetok/rows=40
+[A4] C01: 1.000  0.0s  pred=7 真值=7  覆盖=1.0  finish=chunked Nonetok/rows=40
+[A4] C02: 1.000  0.0s  pred=5 真值=5  覆盖=1.0  finish=chunked Nonetok/rows=40
+[A4] C03: 1.000  0.0s  pred=3 真值=3  覆盖=1.0  finish=chunked Nonetok/rows=40
+[A4] C04: 1.000  0.0s  pred=6 真值=6  覆盖=1.0  finish=chunked Nonetok/rows=40
+[A4] C05: 1.000  0.0s  pred=10 真值=10  覆盖=1.0  finish=chunked Nonetok/rows=40
+  → A4 平均 1.000（覆盖 1.000）
+
+汇总： {'A4': 1.0}

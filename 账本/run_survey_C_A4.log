@@ -1,0 +1,9 @@
+[A4] C00: 0.000  0.0s  pred=0 真值=6  覆盖=0.25  finish=chunked Nonetok/rows=10
+[A4] C01: 0.000  0.0s  pred=0 真值=7  覆盖=0.25  finish=chunked Nonetok/rows=10
+[A4] C02: 0.000  0.0s  pred=0 真值=5  覆盖=0.25  finish=chunked Nonetok/rows=10
+[A4] C03: 0.000  0.0s  pred=2 真值=3  覆盖=0.25  finish=chunked Nonetok/rows=10
+[A4] C04: 0.000  0.0s  pred=1 真值=6  覆盖=0.25  finish=chunked Nonetok/rows=10
+[A4] C05: 0.182  0.0s  pred=1 真值=10  覆盖=0.25  finish=chunked Nonetok/rows=10
+  → A4 平均 0.030（覆盖 0.250）
+
+汇总： {'A4': 0.03}

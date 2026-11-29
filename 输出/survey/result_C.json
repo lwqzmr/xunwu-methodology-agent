@@ -1,0 +1,204 @@
+{
+  "total": {
+    "A1": 0.048447712418300655,
+    "A3": 0.4361991766403531
+  },
+  "detail": {
+    "A1": [
+      {
+        "key": "C00",
+        "score": 0.2,
+        "note": "pred=4 真值=6",
+        "coverage": 0.75
+      },
+      {
+        "key": "C01",
+        "score": 0.0,
+        "note": "pred=0 真值=7",
+        "coverage": 1.0
+      },
+      {
+        "key": "C02",
+        "score": 0.0,
+        "note": "pred=5 真值=5",
+        "coverage": 1.0
+      },
+      {
+        "key": "C03",
+        "score": 0.0,
+        "note": "pred=7 真值=3",
+        "coverage": 1.0
+      },
+      {
+        "key": "C04",
+        "score": 0.0,
+        "note": "pred=8 真值=6",
+        "coverage": 0.775
+      },
+      {
+        "key": "C05",
+        "score": 0.3529411764705882,
+        "note": "pred=7 真值=10",
+        "coverage": 1.0
+      },
+      {
+        "key": "C06",
+        "score": 0.0,
+        "note": "pred=0 真值=3",
+        "coverage": 1.0
+      },
+      {
+        "key": "C07",
+        "score": 0.0,
+        "note": "pred=0 真值=7",
+        "coverage": 1.0
+      },
+      {
+        "key": "C08",
+        "score": 0.22222222222222224,
+        "note": "pred=4 真值=5",
+        "coverage": 1.0
+      },
+      {
+        "key": "C09",
+        "score": 0.0,
+        "note": "pred=0 真值=4",
+        "coverage": 1.0
+      },
+      {
+        "key": "C10",
+        "score": 0.0,
+        "note": "pred=7 真值=1",
+        "coverage": 1.0
+      },
+      {
+        "key": "C11",
+        "score": 0.0,
+        "note": "pred=0 真值=6",
+        "coverage": 0.975
+      },
+      {
+        "key": "C12",
+        "score": 0.0,
+        "note": "pred=0 真值=7",
+        "coverage": 1.0
+      },
+      {
+        "key": "C13",
+        "score": 0.0,
+        "note": "pred=0 真值=8",
+        "coverage": 1.0
+      },
+      {
+        "key": "C14",
+        "score": 0.0,
+        "note": "pred=4 真值=6",
+        "coverage": 1.0
+      },
+      {
+        "key": "C15",
+        "score": 0.0,
+        "note": "pred=0 真值=7",
+        "coverage": 1.0
+      }
+    ],
+    "A3": [
+      {
+        "key": "C00",
+        "score": 0.0,
+        "note": "pred=0 真值=6",
+        "coverage": 0.75
+      },
+      {
+        "key": "C01",
+        "score": 0.8333333333333333,
+        "note": "pred=5 真值=7",
+        "coverage": 1.0
+      },
+      {
+        "key": "C02",
+        "score": 0.888888888888889,
+        "note": "pred=4 真值=5",
+        "coverage": 1.0
+      },
+      {
+        "key": "C03",
+        "score": 0.5,
+        "note": "pred=1 真值=3",
+        "coverage": 1.0
+      },
+      {
+        "key": "C04",
+        "score": 0.0,
+        "note": "pred=0 真值=6",
+        "coverage": 0.775
+      },
+      {
+        "key": "C05",
+        "score": 0.7058823529411764,
+        "note": "pred=7 真值=10",
+        "coverage": 1.0
+      },
+      {
+        "key": "C06",
+        "score": 0.8,
+        "note": "pred=2 真值=3",
+        "coverage": 1.0
+      },
+      {
+        "key": "C07",
+        "score": 0.6,
+        "note": "pred=3 真值=7",
+        "coverage": 1.0
+      },
+      {
+        "key": "C08",
+        "score": 0.5714285714285715,
+        "note": "pred=2 真值=5",
+        "coverage": 1.0
+      },
+      {
+        "key": "C09",
+        "score": 0.4,
+        "note": "pred=1 真值=4",
+        "coverage": 1.0
+      },
+      {
+        "key": "C10",
+        "score": 0.0,
+        "note": "pred=1 真值=1",
+        "coverage": 1.0
+      },
+      {
+        "key": "C11",
+        "score": 0.2857142857142857,
+        "note": "pred=1 真值=6",
+        "coverage": 0.975
+      },
+      {
+        "key": "C12",
+        "score": 0.7272727272727273,
+        "note": "pred=4 真值=7",
+        "coverage": 1.0
+      },
+      {
+        "key": "C13",
+        "score": 0.2222222222222222,
+        "note": "pred=1 真值=8",
+        "coverage": 1.0
+      },
+      {
+        "key": "C14",
+        "score": 0.0,
+        "note": "pred=0 真值=6",
+        "coverage": 1.0
+      },
+      {
+        "key": "C15",
+        "score": 0.4444444444444445,
+        "note": "pred=2 真值=7",
+        "coverage": 1.0
+      }
+    ]
+  }
+}

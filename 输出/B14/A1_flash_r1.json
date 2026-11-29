@@ -1,0 +1,50 @@
+{
+  "key": "B14",
+  "arm": "A1",
+  "model": "flash",
+  "rep": 1,
+  "data": {
+    "doi": "10.1021/nl5008085",
+    "journal_year": {
+      "journal": "Nano Letters",
+      "year": 2014
+    },
+    "material_thickness_nm": {
+      "material": "少层黑磷（b-P）",
+      "thickness_nm": 8
+    },
+    "layer_count": "多层(>10层)",
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {
+      "material": "Ti/Au（Ti 5 nm / Au 50 nm）",
+      "thickness_nm": null
+    },
+    "best_responsivity_aw": 0.0048,
+    "responsivity_conditions": {
+      "wavelength_nm": 640,
+      "optical_power": null,
+      "vds_v": 0.2,
+      "vg_v": 0
+    },
+    "zero_gate_responsivity_aw": 0.0048,
+    "response_time": {
+      "rise": "1 ms（10%–90% 上升时间；图4a 条件 λ = 640 nm, Pd = 6.49 μW, Vds = 100 mV）",
+      "fall": "4 ms（10%–90% 下降时间；图4a 条件 λ = 640 nm, Pd = 6.49 μW, Vds = 100 mV）"
+    },
+    "device_count_and_attribution": {
+      "count": 6,
+      "note": "共研究 6 个独立 b-P FET（SI 图 S1、S5–S7 逐器件面板 a–f）。正文图 1–4 展示的均为同一器件，即 SI 中的 Device 6（厚度 8 nm、约 15 层）；最高响应度 4.8 mA/W（0.0048 A/W，640 nm，Vds = 200 mV，Vg = 0 V）属于该展示器件（Device 6，SI 图 S6f/S7f 为其对应面板）。SI 其余器件仅给类似定性趋势，不作主器件数据。另注：正文光响应段称 Vds = 200 mV，而图4a 图注为 Vds = 100 mV，两者存在偏压表述冲突。"
+    }
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 9910,
+  "completion_tokens": 1847,
+  "reasoning_tokens": 1361,
+  "error": null,
+  "seconds": 8.4,
+  "artifact_sha": "1a48804ce0ce267f",
+  "raw": "{\n  \"doi\": \"10.1021/nl5008085\",\n  \"journal_year\": {\"journal\": \"Nano Letters\", \"year\": 2014},\n  \"material_thickness_nm\": {\"material\": \"少层黑磷（b-P）\", \"thickness_nm\": 8},\n  \"layer_count\": \"多层(>10层)\",\n  \"channel_lw_um\": {\"L\": null, \"W\": null},\n  \"electrode\": {\"material\": \"Ti/Au（Ti 5 nm / Au 50 nm）\", \"thickness_nm\": null},\n  \"best_responsivity_aw\": 0.0048,\n  \"responsivity_conditions\": {\"wavelength_nm\": 640, \"optical_power\": null, \"vds_v\": 0.2, \"vg_v\": 0},\n  \"zero_gate_responsivity_aw\": 0.0048,\n  \"response_time\": {\"rise\": \"1 ms（10%–90% 上升时间；图4a 条件 λ = 640 nm, Pd = 6.49 μW, Vds = 100 mV）\", \"fall\": \"4 ms（10%–90% 下降时间；图4a 条件 λ = 640 nm, Pd = 6.49 μW, Vds = 100 mV）\"},\n  \"device_count_and_attribution\": {\"count\": 6, \"note\": \"共研究 6 个独立 b-P FET（SI 图 S1、S5–S7 逐器件面板 a–f）。正文图 1–4 展示的均为同一器件，即 SI 中的 Device 6（厚度 8 nm、约 15 层）；最高响应度 4.8 mA/W（0.0048 A/W，640 nm，Vds = 200 mV，Vg = 0 V）属于该展示器件（Device 6，SI 图 S6f/S7f 为其对应面板）。SI 其余器件仅给类似定性趋势，不作主器件数据。另注：正文光响应段称 Vds = 200 mV，而图4a 图注为 Vds = 100 mV，两者存在偏压表述冲突。\"}\n}"
+}

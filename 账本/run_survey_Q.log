@@ -1,0 +1,16 @@
+[A0] Q00: 1.000  5.1s  对 8/8  pred=['215件', '8小时', '4次', '3次']  覆盖=None  finish=stop 42
+[A0] Q01: 0.750  2.7s  对 6/8  pred=['412件', '5级', '386件', '36小时']  覆盖=None  finish=stop 44
+[A0] Q02: 0.750  2.8s  对 6/8  pred=['456件', '10年', '456件', '242件']  覆盖=None  finish=stop 44
+[A0] Q03: 1.000  2.7s  对 8/8  pred=['1级', '2年', '4级', '1年']  覆盖=None  finish=stop 38
+[A0] Q04: 1.000  2.8s  对 8/8  pred=['10小时', '4年', '244件', '5级']  覆盖=None  finish=stop 43
+[A0] Q05: 0.875  2.6s  对 7/8  pred=['32%', '2次', '45%', '1年']  覆盖=None  finish=stop 34
+  → A0 平均 0.8958333333333334
+
+Traceback (most recent call last):
+  File "C:\Users\lwqzmr\Desktop\作业类\agent实践作业\寻乌调查\验证实验_v2\tools\run_survey.py", line 429, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "C:\Users\lwqzmr\Desktop\作业类\agent实践作业\寻乌调查\验证实验_v2\tools\run_survey.py", line 383, in main
+    txt, dt1, _ = call(SYS, A3_PROMPT[fam].replace("@@BLOCKS@@", blocks),
+                            ~~~~~~~~~^^^^^
+KeyError: 'Q'

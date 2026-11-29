@@ -1,0 +1,82 @@
+{
+  "L13": {
+    "folder": "2013_LopezSanchez_NatNano",
+    "main_pages": 5,
+    "refs_cut": true,
+    "body_chars": 23629,
+    "si_pages": 0,
+    "si_chars": 0,
+    "total_chars": 23644,
+    "est_tokens": 6568
+  },
+  "B14": {
+    "folder": "2014_Buscema_NanoLett",
+    "main_pages": 6,
+    "refs_cut": false,
+    "body_chars": 20534,
+    "si_pages": 11,
+    "si_chars": 11291,
+    "total_chars": 31854,
+    "est_tokens": 8848
+  },
+  "D14": {
+    "folder": "2014_Deng_ACSNano",
+    "main_pages": 8,
+    "refs_cut": false,
+    "body_chars": 23239,
+    "si_pages": 11,
+    "si_chars": 13551,
+    "total_chars": 36819,
+    "est_tokens": 10228
+  },
+  "Z13": {
+    "folder": "02_2013_Zhang_AdvMater",
+    "main_pages": 6,
+    "refs_cut": false,
+    "body_chars": 24423,
+    "si_pages": 5,
+    "si_chars": 2762,
+    "total_chars": 27214,
+    "est_tokens": 7559
+  },
+  "C12": {
+    "folder": "03_2012_Choi_AdvMater",
+    "main_pages": 5,
+    "refs_cut": false,
+    "body_chars": 19406,
+    "si_pages": 2,
+    "si_chars": 823,
+    "total_chars": 20258,
+    "est_tokens": 5627
+  },
+  "W15": {
+    "folder": "04_2015_Wang_AFM",
+    "main_pages": 10,
+    "refs_cut": false,
+    "body_chars": 39021,
+    "si_pages": 4,
+    "si_chars": 1489,
+    "total_chars": 40539,
+    "est_tokens": 11261
+  },
+  "C22": {
+    "folder": "05_2022_Chen_SciChinaMater",
+    "main_pages": 8,
+    "refs_cut": false,
+    "body_chars": 29281,
+    "si_pages": 4,
+    "si_chars": 4309,
+    "total_chars": 33619,
+    "est_tokens": 9339
+  },
+  "K15": {
+    "folder": "06_2015_Kufer_NanoLett",
+    "main_pages": 7,
+    "refs_cut": false,
+    "body_chars": 26433,
+    "si_pages": 8,
+    "si_chars": 7190,
+    "total_chars": 33652,
+    "est_tokens": 9348
+  }
+}

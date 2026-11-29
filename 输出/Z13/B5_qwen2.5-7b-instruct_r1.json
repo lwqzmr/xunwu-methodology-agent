@@ -1,0 +1,96 @@
+{
+  "model": "qwen2.5-7b-instruct",
+  "arm": "B5",
+  "key": "Z13",
+  "data": {
+    "doi": "10.1002/adma.201301244",
+    "journal_year": {
+      "journal": "Adv. Mater.",
+      "year": 2013
+    },
+    "material_thickness_nm": {
+      "material": "MoS2",
+      "thickness_nm": null
+    },
+    "layer_count": "单层",
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {
+      "material": "Ti/Au",
+      "thickness_nm": null
+    },
+    "best_responsivity_aw": 2200,
+    "responsivity_conditions": {
+      "wavelength_nm": null,
+      "optical_power": null,
+      "vds_v": null,
+      "vg_v": "50"
+    },
+    "zero_gate_responsivity_aw": {},
+    "response_time": {
+      "rise": null,
+      "fall": "50"
+    },
+    "device_count_and_attribution": {
+      "count": null,
+      "note": "未说明"
+    }
+  },
+  "_parts": {
+    "doi": {
+      "doi": "10.1002/adma.201301244"
+    },
+    "journal_year": {
+      "journal": "Adv. Mater.",
+      "year": 2013
+    },
+    "material_thickness_nm": {
+      "material": "MoS2",
+      "thickness_nm": null
+    },
+    "layer_count": {
+      "layer_count": "单层"
+    },
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {
+      "material": "Ti/Au",
+      "thickness_nm": null
+    },
+    "best_responsivity_aw": {
+      "best_responsivity_aw": 2200
+    },
+    "responsivity_conditions": {
+      "wavelength_nm": null,
+      "optical_power": null,
+      "vds_v": null,
+      "vg_v": "50"
+    },
+    "zero_gate_responsivity_aw": {},
+    "response_time": {
+      "rise": null,
+      "fall": "50"
+    },
+    "device_count_and_attribution": {
+      "count": null,
+      "note": "未说明"
+    }
+  },
+  "_stat": {
+    "doi": 5,
+    "journal_year": 8,
+    "material_thickness_nm": 7,
+    "layer_count": 5,
+    "channel_lw_um": 1,
+    "electrode": 7,
+    "best_responsivity_aw": 8,
+    "responsivity_conditions": 15,
+    "zero_gate_responsivity_aw": 0,
+    "response_time": 9,
+    "device_count_and_attribution": 5
+  }
+}

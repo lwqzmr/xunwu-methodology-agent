@@ -1,0 +1,50 @@
+{
+  "key": "C22",
+  "arm": "A2",
+  "model": "flash",
+  "rep": 1,
+  "data": {
+    "doi": "10.1007/s40843-021-1955-0",
+    "journal_year": {
+      "journal": "Science China Materials",
+      "year": 2022
+    },
+    "material_thickness_nm": {
+      "material": "MoS2",
+      "thickness_nm": 0.8
+    },
+    "layer_count": "单层",
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {
+      "material": "Ti/Au",
+      "thickness_nm": null
+    },
+    "best_responsivity_aw": 703,
+    "responsivity_conditions": {
+      "wavelength_nm": 440,
+      "optical_power": null,
+      "vds_v": -15,
+      "vg_v": null
+    },
+    "zero_gate_responsivity_aw": null,
+    "response_time": {
+      "rise": "0.86 s",
+      "fall": "0.46 s"
+    },
+    "device_count_and_attribution": {
+      "count": null,
+      "note": "论文未报告器件总数；文中制备了不同NiO厚度系列PD，并对比无腔device-i与有腔device-ii；最高响应度703 A W−1属于75 nm NiO非对称F-P腔的MoS2/NiO/Au器件（device-ii）。"
+    }
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 10247,
+  "completion_tokens": 1706,
+  "reasoning_tokens": 1386,
+  "error": null,
+  "seconds": 8.4,
+  "artifact_sha": "24145652e8eba024",
+  "raw": "{\n  \"doi\": \"10.1007/s40843-021-1955-0\",\n  \"journal_year\": {\n    \"journal\": \"Science China Materials\",\n    \"year\": 2022\n  },\n  \"material_thickness_nm\": {\n    \"material\": \"MoS2\",\n    \"thickness_nm\": 0.8\n  },\n  \"layer_count\": \"单层\",\n  \"channel_lw_um\": {\n    \"L\": null,\n    \"W\": null\n  },\n  \"electrode\": {\n    \"material\": \"Ti/Au\",\n    \"thickness_nm\": null\n  },\n  \"best_responsivity_aw\": 703,\n  \"responsivity_conditions\": {\n    \"wavelength_nm\": 440,\n    \"optical_power\": null,\n    \"vds_v\": -15,\n    \"vg_v\": null\n  },\n  \"zero_gate_responsivity_aw\": null,\n  \"response_time\": {\n    \"rise\": \"0.86 s\",\n    \"fall\": \"0.46 s\"\n  },\n  \"device_count_and_attribution\": {\n    \"count\": null,\n    \"note\": \"论文未报告器件总数；文中制备了不同NiO厚度系列PD，并对比无腔device-i与有腔device-ii；最高响应度703 A W−1属于75 nm NiO非对称F-P腔的MoS2/NiO/Au器件（device-ii）。\"\n  }\n}"
+}

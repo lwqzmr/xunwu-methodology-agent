@@ -1,0 +1,91 @@
+{
+  "model": "qwen2.5-7b-instruct",
+  "arm": "B7",
+  "key": "W15",
+  "data": {
+    "doi": "10.1002/adfm.201500216",
+    "journal_year": {
+      "journal": "Adv. Funct. Mater.",
+      "year": 2015
+    },
+    "material_thickness_nm": {},
+    "layer_count": "多层(>10层)",
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {
+      "material": "Ag",
+      "thickness_nm": 50
+    },
+    "best_responsivity_aw": 300,
+    "responsivity_conditions": {
+      "wavelength_nm": 808,
+      "optical_power": "30 mW cm −2 ",
+      "vds_v": null,
+      "vg_v": null
+    },
+    "zero_gate_responsivity_aw": 300,
+    "response_time": {
+      "rise": "3",
+      "fall": "40"
+    },
+    "device_count_and_attribution": {
+      "count": 1,
+      "note": "论文中只提到一个独立器件，即MoS2/Si异质结光电探测器。"
+    }
+  },
+  "_parts": {
+    "doi": {
+      "doi": "10.1002/adfm.201500216"
+    },
+    "journal_year": {
+      "journal": "Adv. Funct. Mater.",
+      "year": 2015
+    },
+    "material_thickness_nm": {},
+    "layer_count": {
+      "layer_count": "多层(>10层)"
+    },
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {
+      "material": "Ag",
+      "thickness_nm": 50
+    },
+    "best_responsivity_aw": {
+      "best_responsivity_aw": 300
+    },
+    "responsivity_conditions": {
+      "wavelength_nm": 808,
+      "optical_power": "30 mW cm −2 ",
+      "vds_v": null,
+      "vg_v": null
+    },
+    "zero_gate_responsivity_aw": {
+      "zero_gate_responsivity_aw": 300
+    },
+    "response_time": {
+      "rise": "3",
+      "fall": "40"
+    },
+    "device_count_and_attribution": {
+      "count": 1,
+      "note": "论文中只提到一个独立器件，即MoS2/Si异质结光电探测器。"
+    }
+  },
+  "_quotes": {
+    "doi": "DOI: 10.1002/adfm.201500216",
+    "journal_year": "Adv. Funct. Mater. 2015, 25, 2910–2919",
+    "layer_count": "",
+    "channel_lw_um": "",
+    "electrode": "A 50 nm Ag electrode was used as the top contact to MoS2, whereas 50 nm Au served as the back contact to p-Si.",
+    "best_responsivity_aw": "responsivity of the MoS2/Si heterojunction is estimated to be ≈300 mA W −1 under a light intensity of 1 mW cm −2 , which is comparable to most of the reported values for MoS2-based photodetectors.",
+    "responsivity_conditions": "Figure 4 a) I – V characteristics of the MoS 2 /Si heterojunction measured in the dark and under an NIR 808 nm laser (30 mW cm −2 ) illumination, respectively.",
+    "zero_gate_responsivity_aw": "R\nR\nI\nP\nh\ni\nn\n=\n1\nm\nW\nc\nm\n−\n2\n，\n哪\n个\n光\n照\n强\n度\n下\n测\n得\n的\n约\n3\n0\n0\n m\nA\n W\n−\n1\n。",
+    "response_time": "a small rise time ( t r ) and fall time ( t f ) of 3 and 40 µs,",
+    "device_count_and_attribution": ""
+  }
+}

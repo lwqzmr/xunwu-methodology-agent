@@ -1,0 +1,37 @@
+[A1] C00: 0.200  20.5s  pred=4 真值=6  覆盖=0.75  finish=stop 920tok/rows=30
+[A1] C01: 0.000  22.7s  pred=0 真值=7  覆盖=1.0  finish=stop 1217tok/rows=40
+[A1] C02: 0.000  23.1s  pred=5 真值=5  覆盖=1.0  finish=stop 1229tok/rows=40
+[A1] C03: 0.000  23.2s  pred=7 真值=3  覆盖=1.0  finish=stop 1214tok/rows=40
+[A1] C04: 0.000  19.2s  pred=8 真值=6  覆盖=0.775  finish=stop 944tok/rows=31
+[A1] C05: 0.353  23.1s  pred=7 真值=10  覆盖=1.0  finish=stop 1210tok/rows=40
+[A1] C06: 0.000  23.1s  pred=0 真值=3  覆盖=1.0  finish=stop 1210tok/rows=40
+[A1] C07: 0.000  23.5s  pred=0 真值=7  覆盖=1.0  finish=stop 1214tok/rows=40
+[A1] C08: 0.222  23.2s  pred=4 真值=5  覆盖=1.0  finish=stop 1215tok/rows=40
+[A1] C09: 0.000  23.2s  pred=0 真值=4  覆盖=1.0  finish=stop 1218tok/rows=40
+[A1] C10: 0.000  23.3s  pred=7 真值=1  覆盖=1.0  finish=stop 1197tok/rows=40
+[A1] C11: 0.000  23.0s  pred=0 真值=6  覆盖=0.975  finish=stop 1185tok/rows=39
+[A1] C12: 0.000  23.6s  pred=0 真值=7  覆盖=1.0  finish=stop 1225tok/rows=40
+[A1] C13: 0.000  23.3s  pred=0 真值=8  覆盖=1.0  finish=stop 1223tok/rows=40
+[A1] C14: 0.000  23.0s  pred=4 真值=6  覆盖=1.0  finish=stop 1199tok/rows=40
+[A1] C15: 0.000  24.0s  pred=0 真值=7  覆盖=1.0  finish=stop 1220tok/rows=40
+  → A1 平均 0.048（覆盖 0.969）
+
+[A3] C00: 0.000  18.3s  pred=0 真值=6  覆盖=0.75  finish=stop 920tok/rows=30
+[A3] C01: 0.833  23.2s  pred=5 真值=7  覆盖=1.0  finish=stop 1217tok/rows=40
+[A3] C02: 0.889  23.4s  pred=4 真值=5  覆盖=1.0  finish=stop 1229tok/rows=40
+[A3] C03: 0.500  22.9s  pred=1 真值=3  覆盖=1.0  finish=stop 1214tok/rows=40
+[A3] C04: 0.000  18.7s  pred=0 真值=6  覆盖=0.775  finish=stop 944tok/rows=31
+[A3] C05: 0.706  22.9s  pred=7 真值=10  覆盖=1.0  finish=stop 1210tok/rows=40
+[A3] C06: 0.800  22.8s  pred=2 真值=3  覆盖=1.0  finish=stop 1210tok/rows=40
+[A3] C07: 0.600  22.9s  pred=3 真值=7  覆盖=1.0  finish=stop 1214tok/rows=40
+[A3] C08: 0.571  22.9s  pred=2 真值=5  覆盖=1.0  finish=stop 1215tok/rows=40
+[A3] C09: 0.400  22.9s  pred=1 真值=4  覆盖=1.0  finish=stop 1218tok/rows=40
+[A3] C10: 0.000  22.7s  pred=1 真值=1  覆盖=1.0  finish=stop 1197tok/rows=40
+[A3] C11: 0.286  22.3s  pred=1 真值=6  覆盖=0.975  finish=stop 1185tok/rows=39
+[A3] C12: 0.727  23.1s  pred=4 真值=7  覆盖=1.0  finish=stop 1225tok/rows=40
+[A3] C13: 0.222  23.0s  pred=1 真值=8  覆盖=1.0  finish=stop 1223tok/rows=40
+[A3] C14: 0.000  22.6s  pred=0 真值=6  覆盖=1.0  finish=stop 1199tok/rows=40
+[A3] C15: 0.444  22.9s  pred=2 真值=7  覆盖=1.0  finish=stop 1220tok/rows=40
+  → A3 平均 0.436（覆盖 0.969）
+
+汇总： {'A1': 0.048, 'A3': 0.436}

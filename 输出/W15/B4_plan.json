@@ -1,0 +1,41 @@
+{
+  "doi": [
+    "DOI"
+  ],
+  "journal_year": [
+    "WILEY-VCH Verlag GmbH & Co. KGaA",
+    "2015"
+  ],
+  "material_thickness_nm": [
+    "MoS2",
+    "thickness"
+  ],
+  "layer_count": [
+    "monolayer"
+  ],
+  "channel_lw_um": [
+    "length",
+    "width"
+  ],
+  "electrode": [
+    "Ti/Au"
+  ],
+  "best_responsivity_aw": [
+    "responsivity",
+    "A/W"
+  ],
+  "responsivity_conditions": [
+    "measurement",
+    "conditions"
+  ],
+  "zero_gate_responsivity_aw": [
+    "zero gate",
+    "responsivity"
+  ],
+  "response_time": [
+    "response time"
+  ],
+  "device_count_and_attribution": [
+    "device count"
+  ]
+}

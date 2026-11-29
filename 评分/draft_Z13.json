@@ -1,0 +1,52 @@
+{
+  "doi": "10.1002/adma.201301244",
+  "journal_year": {
+    "journal": "Adv. Mater.",
+    "year": 2013
+  },
+  "material_thickness_nm": {
+    "material": "MoS2",
+    "thickness_nm": 0.75
+  },
+  "layer_count": "单层",
+  "channel_lw_um": {
+    "L": null,
+    "W": null
+  },
+  "electrode": {
+    "material": "Ti/Au",
+    "thickness_nm": "10 nm Ti, 80 nm Au"
+  },
+  "best_responsivity_aw": 2200,
+  "responsivity_conditions": {
+    "wavelength_nm": 532,
+    "optical_power": "P0 = 1.3 W m−2",
+    "vds_v": 1,
+    "vg_v": "Vg–Vth = 100 V"
+  },
+  "zero_gate_responsivity_aw": null,
+  "response_time": {
+    "rise": "未报告",
+    "fall": "τair ≈ 3 s (air); τvacuum ≈ 500 s (vacuum)"
+  },
+  "device_count_and_attribution": {
+    "count": null,
+    "note": "未报告"
+  },
+  "evidence": {
+    "doi": "DOI: 10.1002/adma.201301244",
+    "material_thickness_nm": "The thickness of the film is about 0.75nm, indicating that it is monolayer.",
+    "electrode": "The source/drain electrodes were composed of 10 nm of Ti and 80 nm of Au.",
+    "best_responsivity_aw": "R is higher than 2200 A W−1 under vacuum at room temperature",
+    "responsivity_conditions": "P0 = 1.3 W m−2, Vg–Vth = 100 V, and Vds = 1 V",
+    "channel_lw_um": null,
+    "response_time": "τair, is ≈ 3 s, much smaller than the time constant in vacuum, τvacuum, of ≈ 500 s",
+    "layer_count": "The thickness of the film is about 0.75nm, indicating that it is monolayer."
+  },
+  "confidence": {
+    "整体": "中"
+  },
+  "_flags": [
+    "doi=0.201301244"
+  ]
+}

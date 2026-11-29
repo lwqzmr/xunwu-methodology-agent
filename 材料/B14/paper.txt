@@ -1,0 +1,561 @@
+# 正文（已剥离参考文献）
+
+Fast and Broadband Photoresponse of Few-Layer Black Phosphorus
+Field-Eﬀect Transistors
+Michele Buscema,* Dirk J. Groenendijk, Sofya I. Blanter, Gary A. Steele, Herre S. J. van der Zant,
+and Andres Castellanos-Gomez*
+Kavli Institute of Nanoscience, Delft University of Technology, Lorentzweg 1, 2628 CJ Delft, The Netherlands
+*
+S Supporting Information
+ABSTRACT: Few-layer black phosphorus, a new elemental two-
+dimensional (2D) material recently isolated by mechanical
+exfoliation, is a high-mobility layered semiconductor with a direct
+bandgap that is predicted to strongly depend on the number of layers,
+from 0.35 eV (bulk) to 2.0 eV (single layer). Therefore, black
+phosphorus is an appealing candidate for tunable photodetection
+from the visible to the infrared part of the spectrum. We study the
+photoresponse of ﬁeld-eﬀect transistors (FETs) made of few-layer
+black phosphorus (3−8 nm thick), as a function of excitation
+wavelength, power, and frequency. In the dark state, the black
+phosphorus FETs can be tuned both in hole and electron doping regimes allowing for ambipolar operation. We measure
+mobilities in the order of 100 cm2/V s and a current ON/OFF ratio larger than 103. Upon illumination, the black phosphorus
+transistors show a response to excitation wavelengths from the visible region up to 940 nm and a rise time of about 1 ms,
+demonstrating broadband and fast detection. The responsivity reaches 4.8 mA/W, and it could be drastically enhanced by
+engineering a detector based on a PN junction. The ambipolar behavior coupled to the fast and broadband photodetection make
+few-layer black phosphorus a promising 2D material for photodetection across the visible and near-infrared part of the
+electromagnetic spectrum.
+KEYWORDS: Few-layer black phosphorus, photodetector, near-infrared, fast response
+S
+ince the discovery of graphene,1,2 the research eﬀort on
+two-dimensional (2D) materials has rapidly increased,
+driven by their extraordinary electrical and mechanical
+properties.3,4 In fact, graphene, a single layer of carbon atoms
+arranged in a honeycomb lattice, has shown extremely high
+mobilities and an impressively high breaking strength.5,6
+However, the absence of a bandgap in graphene reduces its
+applicability in semiconducting and optoelectronic devices.
+This has triggered the research interest in other 2D materials
+with an intrinsic bandgap.3 Silicene, a 2D layer of silicon atoms,
+has been considered as semiconducting counterpart of
+graphene, but its environmental stability represents a key
+issue for further studies and its applicability.7 Among the
+studied 2D semiconductors, the transition metal dichalcoge-
+nides (TMDCs) show promising properties for optoelectronic
+applications due to their direct bandgap and strong
+absorption.8−12 However, these materials have demonstrated
+a relatively slow photoresponse, and because of the large
+bandgap of Mo- and W-based compounds, they are suited for
+applications in only part of the visible range of the
+electromagnetic spectrum. A material with a direct and small
+bandgap together with fast photoresponse is needed to extend
+the detection range accessible with 2D materials.
+Recently, a new elemental 2D material has been isolated by
+mechanical cleavage of black phosphorus crystals, a layered
+allotrope of the element phosphorus.13−16 In bulk, black
+phosphorus is a semiconductor with a direct bandgap of 0.35
+eV and mobilities in the order of 10 000 cm2/(V s).17
+Exfoliated black phosphorus ﬂakes have been recently used as
+channel material in ﬁeld-eﬀect transistors (FETs) showing
+mobility values up to 1000 cm2/V s.13 Moreover, the small and
+direct bandgap opens the door to application of black
+phosphorus for broadband photodetection where TMDCs are
+limited because of their large bandgap.
+In this Letter, we fabricate few-layer black phosphorus (b-P)
+ﬁeld-eﬀect transistors and study their optoelectronic properties
+as photodetectors. In the dark state, the b-P FETs present
+ambipolar behavior with mobilities in the order of 100 cm2/(V
+s) and current ON/OFF ratios larger than 103 for holes and 0.5
+cm2/(V s) and ON/OFF ratios of 10 for electrons. Upon
+illumination, the b-P FETs show a photoresponse reaching 4.8
+mA/W in the visible region and extending up to wavelengths in
+the near-infrared region (940 nm). Furthermore, the b-P
+photodetector shows a time response of 1 ms (rise) and 4 ms
+(fall). These properties make few-layer black phosphorus a
+promising active 2D material in broadband and fast photo-
+detectors across the visible and near-infrared regions.
+Received:
+March 3, 2014
+Revised:
+May 8, 2014
+Published: May 12, 2014
+Letter
+pubs.acs.org/NanoLett
+© 2014 American Chemical Society
+3347
+dx.doi.org/10.1021/nl5008085 | Nano Lett. 2014, 14, 3347−3352
+Downloaded from pubs.​acs.​org/​nalefd/​article-pdf/​14/​6/​3347/​14581634/​nl5008085.​pdf by SUN YAT SEN (ZHONGSHAN) UNIV user on 16 November 2026
+
+We isolate few-layer b-P on a SiO2 (285 nm)/Si substrate via
+a modiﬁed version of the mechanical exfoliation method.18 We
+fabricate b-P based FETs by standard e-beam lithography, metal
+deposition (Ti/Au 5/50 nm), and lift-oﬀ. In Figure 1a we show
+an optical micrograph of the fabricated b-P FET. The metallic
+leads were patterned after selection of thin regions in the ﬂake
+by optical contrast.19 The topography of the fabricated devices
+is studied by atomic force microscopy (Figure 1b). The
+measured height of the ﬂake shown in Figure 1b is 8 nm,
+corresponding to 15 layers of b-P. Figure 1c shows a Raman
+spectrum of the ﬂake in which the three peaks characteristic for
+pristine black phosphorus can clearly be identiﬁed.20 We
+performed electrical characterization in dark and under light
+excitation in a probe station at room temperature and in
+vacuum (10−5 mbar). Figure 1d shows a schematic of the b-P
+FET and the measurement circuit.
+In Figure 2 we present the electrical characterization in dark
+state of the device shown in Figure 1. The six studied devices
+display similar behavior (we refer the reader to the Supporting
+Information). The two-terminal transfer characteristics (Ids−Vg
+at diﬀerent ﬁxed Vds) in Figure 2a show large currents at
+negative gate values that decrease to a minimum value at small
+positive gate voltages followed by a shallow increase as the gate
+is swept toward more positive voltages. The inset of Figure 2a
+shows the transfer characteristics in a linear scale. The
+measured transfer characteristics describe the typical behavior
+of an ambipolar transistor and demonstrate that b-P FETs can
+operate in both holes and electron doping regimes by simply
+controlling the gate electric ﬁeld, unlike MoS2-based
+transistors.21,22 The current minimum (ﬂatband condition,
+VFB) is reached at Vg ∼+10 V, indicating that the natural
+doping of this b-P device is p-type and that the bands at Vg = 0
+V are curved upward at the contacts, facilitating hole
+conduction. In the hole doping regime, the current levels can
+be tuned by more than 3 orders of magnitude, displaying OFF
+currents around hundreds of pA and ON currents of a few
+hundreds of nA. Lower values of ON currents are achieved for
+electron injection.
+The diﬀerence in current levels between p- and n-type
+operations can be explained by the band alignment imposed by
+the work function of the contacts that generates a small (large)
+Schottky barrier for hole (electron) injection (Figure 2d). From
+the measured transconductance, by employing the formula μFE
+= (dIds/dVg)(L/W)(1/Cox × Vds), where L and W are the
+channel length and width, respectively, and Cox is the
+capacitance of the gate oxide,23 we extract mobilities (μFE) in
+the order of 100 cm2/V s for hole transport and 0.5 cm2/V s for
+electron transport without performing any cleaning or
+annealing process after fabrication. We note that these values
+represent a lower bound as the measurements were performed
+in two-terminal conﬁguration, thus including the contact
+resistance. The mobility values compare well with recent
+measurements on thin b-P samples.13−16,24
+Figure 2b and c displays the measured output characteristics
+(Ids−Vds at ﬁxed Vg) for hole and electron doping, respectively.
+The Ids−Vds curves are linear and symmetric in both cases,
+indicating that the Ti/Au electrodes make ohmic contact to the
+b-P ﬂake. In the p-doped region (Vg < VFB), a large current
+ﬂows when applying a small bias voltage. This can be explained
+by having a small and thin Schottky barrier at the metal/b-P
+interface (Figure 2e). For electron doping (Vg > VFB), only a
+small current ﬂows through the device under bias, indicating a
+larger contact resistance (Figure 2f). We note that the transfer
+characteristics are shifted toward more positive Vg values by
+either performing consecutive gate sweeps (Figure S2a) or
+applying a constant gate voltage in time (Figure S2b).
+Moreover, the devices relax toward their pristine behavior if
+the gate is grounded for a long time (Figure S2b). These
+signatures suggest that the gate electric ﬁeld is also promoting a
+slowly decaying charge transfer from either the SiO2/b-P
+interface or adsorbates on the b-P ﬂake, as also observed in
+other nanodevices.25−28 In the remainder of this Letter, we will
+discuss measurements performed at Vg = 0 V so that the gate-
+induced stress will not aﬀect the measured data.
+Figure 1. (a) Optical image of the black-phosphorus (b-P) based FET.
+The ﬂake is located on a SiO2/Si substrate and is contacted by Au
+electrodes with Ti adhesion layer. (b) Topography of the b-P based
+FET presented in panel (a) measured with AFM. (c) Raman spectrum
+of the few-layer b-P taken at the position of the red dot in panel (a).
+(d) Schematics of the b-P based FET and the circuit used to perform
+the two terminal electrical measurements.
+Nano Letters
+Letter
+dx.doi.org/10.1021/nl5008085 | Nano Lett. 2014, 14, 3347−3352
+3348
+Downloaded from pubs.​acs.​org/​nalefd/​article-pdf/​14/​6/​3347/​14581634/​nl5008085.​pdf by SUN YAT SEN (ZHONGSHAN) UNIV user on 16 November 2026
+
+We now turn our attention to the photoresponse of the
+fabricated b-P FETs. The measurements are carried out by
+mechanically modulating the intensity of the incoming light and
+recording the current under constant Vds = 200 mV and zero
+gate bias. The laser spot waist is 230 ± 8 μm for all wavelengths
+and covers the whole device area. Figure 3a shows the
+measured current for 940 nm, 885 nm, and 640 nm excitation.
+The photocurrent is in phase with the excitation modulation
+and decreases with increasing wavelength. The clear response
+to excitation wavelengths up to 940 nm shows that it is still
+possible to photoexcite carriers over the b-P bandgap with low
+energy photons (1.34 eV) and extract them with a small bias
+voltage. Moreover, this demonstrates that b-P based devices can
+be operated in the near-infrared (NIR) part of the spectrum,
+unlike photodetectors based on other layered materials that are
+usually operated in the visible or ultraviolet due to their larger
+bandgap.8,10,29−33
+The responsivity (R) is calculated by dividing the photo-
+current (Iph = Ilaser,ON −Ilaser,OFF) by the power incident on the
+device area (Pd = Pin(Adevice/Aspot)), where Pin is the total optical
+power, Adevice is the area of the device, and Aspot is the area of
+the laser spot). Figure 3b shows that the responsivity increases
+as the excitation wavelength is decreased. The other measured
+devices show similar behavior (Figure S6). Since the measure-
+ments were conducted at the same incident power for all of the
+diﬀerent wavelengths, the increase in responsivity could be due
+to an increase in the optical absorption of the material at
+shorter wavelengths. By linearly ﬁtting the data, we can estimate
+the wavelength where the responsivity is zero; we ﬁnd this
+cutoﬀwavelength (λcutoff) to be around 997 nm (1.24 eV). The
+λcutoff value is larger than previously reported photodetectors
+based on MoS2,8,29,34 WS2,35 GaSe,36 and GaS,32 indicating that
+b-P can be used as active material for broadband photo-
+detection. Moreover, the bandgap predicted by DFT
+calculations (from 0.33 to 0.81 eV)14,37 for this thickness of
+b-P is much smaller than our estimate of the cutoﬀwavelength.
+Further studies with excitation by lower energy photons should
+be carried out to measure the photoresponse up to the b-P
+optical absorption edge.
+We further characterize the b-P based phototransistor by
+varying the excitation power at a ﬁxed excitation wavelength
+(640 nm). The photocurrent increases sublinearly with
+increasing intensity, and it reaches a few nA at high excitation
+powers (Figure S7). We measure responsivities (R) up to 4.8
+mA/W with small source−drain bias (Vds = 200 mV). The
+measured responsivity decreases with increasing excitation
+power (Figure 3d). The responsivity vs incident optical power
+relationship can be modeled by a power law of the following
+type R ∝Pd
+α−1 (1). By ﬁtting the data with expression (1), we
+extract α ∼0.7, indicating that the recombination kinetics of
+photocarriers involves both trap states and interactions between
+the photogenerated carriers.38,39 The decrease in responsivity
+with incident optical power is commonly observed in
+photodetectors based on other nanostructured materials, such
+as MoS2
+10,29 and colloidal quantum dots.40,41 This eﬀect can be
+associated with a reduction of the number of photogenerated
+carriers available for extraction under high photon ﬂux due to
+Figure 2. (a) Semilog plot of the source−drain current (Ids) versus gate voltage (Vg) characteristics of the b-P based FET measured at the indicated
+source−drain voltages. The inset shows the same measurements on a linear scale. (b) Source−drain current (Ids) versus source−drain voltage (Vds)
+characteristics measured at gate voltages below the ﬂatband condition (VFB ∼10 V) in steps of 5 V. (c) Source−drain current versus source−drain
+voltage characteristics measured above the ﬂatband condition (Vg ∼5 V) in steps of 5 V. (d) Band diagram at zero source−drain bias showing a
+cartoon of the Schottky barriers at the contacts for gate voltages below and above the ﬂatband condition. EF denotes the Fermi energy. The bands are
+drawn for Vg < VFB (green lines) and for Vg > VFB (red line). (e) Band diagram at Vg < VFB for negative (top) and positive (bottom) source−drain
+voltage. (f) Band diagram at positive Vg > VFB for negative (top) and positive (bottom) source−drain voltage.
+Nano Letters
+Letter
+dx.doi.org/10.1021/nl5008085 | Nano Lett. 2014, 14, 3347−3352
+3349
+Downloaded from pubs.​acs.​org/​nalefd/​article-pdf/​14/​6/​3347/​14581634/​nl5008085.​pdf by SUN YAT SEN (ZHONGSHAN) UNIV user on 16 November 2026
+
+Auger processes or the saturation of recombination/trap states
+that inﬂuence the lifetime of the generated carriers.39
+By mechanically modulating the light intensity, we measure
+the speed of the device response to the incoming excitation.
+The b-P FETs show a remarkably fast response: from one
+period of light excitation (Figure 4a), we measure the 10−90%
+rise and fall time to be 1 ms and 4 ms, respectively. From the
+rise time we can estimate an f 3 dB of 6.2 kHz. We measure the
+amplitude of the photocurrent as a function of modulation
+frequency and power (Figure 4b). For the highest incident
+power (Pd = 6.49 μW), the photocurrent amplitude decreases
+with increasing modulation frequency and reaches the −3 dB
+point at 3 kHz (experimental limit), in fair agreement with the
+estimated f 3 dB from the rise time. Furthermore, as the incident
+power is reduced, the photocurrent decreases more slowly with
+the modulation frequency, indicating that the f 3 dB of the device
+is larger for lower excitation power. The reduction of f 3 dB at
+higher incident photon ﬂux could be related to an increase in
+the rate of the recombination processes between photo-
+generated charge carriers, which is also consistent with the
+measured sublinear increase of the photocurrent with power.
+To assess the performance of the fabricated b-P photo-
+detector, we summarize in Table 1 the relevant ﬁgures-of-merit
+reported in literature for other devices based on semi-
+conducting layered materials. The experimental conditions are
+also listed for ease of comparison. The measured small-bias
+responsivity of the fabricated b-P transistors is much larger than
+detector based on multilayer WS2. Other materials show higher
+responsivity values but much slower response times and
+limitation in the detection range. The combination of sizable
+Figure 3. (a) Photocurrent as a function of time under modulated light excitation (∼20 Hz) with diﬀerent wavelengths. The shaded areas indicate
+the time when the light beam is blanketed by the mechanical chopper. Measurements are taken at the experimental conditions indicated in the panel.
+(b) Responsivity vs excitation wavelength at constant power (red squares). The dashed red line is a linear ﬁt to the data. (c) Photocurrent as a
+function of time under modulated light excitation (∼20 Hz) of diﬀerent powers. (d) Responsivity vs scaled power. The red squares represent the
+measured values, while the dashed red line is a power law ﬁt to the data.
+Figure 4. (a) Photocurrent measured in one period of modulation of
+the light intensity (λ = 640 nm, Pd = 6.49 μW, Vds = 100 mV). We can
+estimate a rise (fall) time of 1 ms (4 ms). (b) Photocurrent as a
+function of the modulation frequency for diﬀerent incident power
+levels.
+Nano Letters
+Letter
+dx.doi.org/10.1021/nl5008085 | Nano Lett. 2014, 14, 3347−3352
+3350
+Downloaded from pubs.​acs.​org/​nalefd/​article-pdf/​14/​6/​3347/​14581634/​nl5008085.​pdf by SUN YAT SEN (ZHONGSHAN) UNIV user on 16 November 2026
+
+(R = 4.8 mW/A), broadband (λcutoff ∼997 nm), and fast (τrise
+∼1 ms) photoresponse makes b-P a very promising material
+for photodetection with room for improvement through further
+device engineering.
+In conclusion, we have characterized the optoelectronic
+properties of b-P based FETs. In the dark state, the b-P FETs
+show ambipolar behavior and good mobility values in the hole
+doping regime. The ambipolarity opens the door to the
+realization of electrostatically deﬁned PN junctions with great
+promise for both electronics and optoelectronics. We measure a
+broadband response to light excitation from the visible up to
+the NIR region, in contrast to photodetectors based on
+TMDCs and other semiconducting layered materials that are
+limited to the visible part of the spectrum. Our results show the
+potential of black phosphorus as active material for high-speed
+NIR detectors.
+Methods. b-P FETs were fabricated by means of an all-dry
+transfer technique for the b-P nanosheets, described in refs 18
+and 42 and subsequent e-beam lithography, metal deposition,
+and lift-oﬀ. We micromechanically exfoliate b-P from a
+synthetic bulk crystal (99.998%, Smart Elements) onto a
+viscoelastic stamp (GelFilm by GelPak) with blue Nitto tape
+(Nitto Denko Co., SPV 224P). Thin b-P ﬂakes are then
+identiﬁed by optical transmission and transferred onto a SiO2
+(285 nm)/Si substrate by pressing the viscoelastic stamp
+surface against the SiO2/Si substrate and then slowly releasing
+it. Both these operations are performed with a micro-
+manipulator. Note that contact pads and optical markers are
+present on the surface of the SiO2/Si substrate to accurately
+design contacts to the transferred ﬂakes. The leads (Ti−5 nm/
+Au−50 nm) are then patterned with standard e-beam
+lithography (Vistec, EBPG5000PLUS HR 100), metal deposi-
+tion (AJA International), and lift-oﬀ(warm acetone).
+Atomic force microscopy (AFM) is used to determine the
+number of b-P layers. The AFM (Digital Instruments D3100
+AFM) is operated in amplitude modulation mode with silicon
+cantilevers (spring constant 40 N m−1 and tip curvature <10
+nm) to measure the topography and to determine the number
+of b-P layers.
+Raman measurements are performed in a Renishaw in via
+system in a backscattering conﬁguration. The excitation is
+provided by visible laser light (λ = 514 nm) through a 100×
+objective (NA = 0.95). To avoid laser-induced modiﬁcation or
+ablation of the samples, all spectra were recorded at low power
+levels (Pin ∼250 μW) and after the electrical measurements.
+All the optoelectronic characterization is performed in a
+Lakeshore Cryogenics probestation at room temperature under
+vacuum (∼10−5 mbar). The light excitation is provided by
+diode pumped solid state lasers operated in continuous wave
+mode (CNI Lasers). The light is coupled into a multimode
+optical ﬁber (NA = 0.23) through a parabolic mirror (f reflected =
+25.4 mm). At the end of the optical ﬁber, an identical 
+
+# 补充材料（SI）
+
+ 
+1
+Supporting Information 
+Fast and Broadband Photoresponse of Few-Layer 
+Black Phosphorus Field-Effect Transistors 
+Michele Buscema*, Dirk J. Groenendijk, Sofya I. Blanter, Gary A. Steele, Herre S.J. van der 
+Zant and Andres Castellanos-Gomez*. 
+Kavli Institute of Nanoscience, Delft University of Technology, Lorentzweg 1, 2628 CJ Delft 
+(The Netherlands). 
+ 
+Table of contents: 
+1) AFM micrographs of the studied devices 
+2) Effect of gate stress 
+3) Hysteresis of the gate traces 
+4) Effect of illumination on the output characteristics of a typical few-layer bP transistor 
+5) Effect of illumination of different wavelengths to transfer curves for the studied devices 
+a. Responsivity as a function of wavelength for the studied devices 
+b. Responsivity as a function of power for the studied devices 
+6) Effect of illumination with 405 nm light  
+ 
+ 
+ 
+Downloaded from pubs.​acs.​org/​nalefd/​article-supplement/​1390663/​pdf/​nl5008085_si_001/​ by SUN YAT SEN (ZHONGSHAN) UNIV user on 16 November 2026
+
+ 
+2
+AFM characterization of devices. 
+In this section, we present the AFM chacterization of the studied devices. The measured height 
+of the flakes ranges from 3 to 8 nm, corresponding to 6 to 15 layers of black phosphorus. Thinner 
+devices tend to degrade very fast, reducing considerably the yield of working devices, and show 
+reduced mobility compared with devices based on thicker flakes.1,2 On the other hand, thicker 
+flakes screen the gate electric field and show poor ON/OFF ratio. The device showcased in the 
+main text is represented in panel f. 
+ 
+Figure S1. a to f) AFM characterization of the measured b-P devices. The scale bar is 3 μm in all 
+panels. 
+Downloaded from pubs.​acs.​org/​nalefd/​article-supplement/​1390663/​pdf/​nl5008085_si_001/​ by SUN YAT SEN (ZHONGSHAN) UNIV user on 16 November 2026
+
+ 
+3
+Effect of gate stress 
+In this section we present the effect of the gate stress on the device performance. Figure S2(a) 
+plots 50 consecutive transfer curves (Vds = 100 mV) and the inset shows a zoom in close to the 
+threshold gate voltage. The effects of the consecutive gate cycles are evident: both the measured 
+current and threshold voltage increase as more transfer curves are measured. This is a typical 
+result of stress induced in the device by gate voltage cycles.3, 4. As further proof, we measure 
+transfer curves before and after applying a constant gate voltage (Figure S2b). After 30 minutes 
+of constant gate stress (Vg = 30 V), the transfer characteristic (solid yellow line) of the device is 
+shifted by ~ 10 V towards higher gate voltage values as compared to the starting point (solid blue 
+line). The curve is rigidly shifted, so we measure more current in the p-type configuration and a 
+positive shift in the flatband condition. After letting the device relax (Vg = 0 V) for 30 minutes, 
+part of the induced shift is recovered (solid red line). This shift could be due to the filling of 
+long-lived trap states induced by the gate or to charged species that are attracted and absorb at 
+the surface of the b-P flake.5 
+Downloaded from pubs.​acs.​org/​nalefd/​article-supplement/​1390663/​pdf/​nl5008085_si_001/​ by SUN YAT SEN (ZHONGSHAN) UNIV user on 16 November 2026
+
+ 
+4
+ 
+Figure S2. a) Series of consecutive transfer 
+curves showing an increase in current from 
+the first sweep to the last. The inset shows a 
+zoom in close the flatband condition. b) 
+Transfer curves showing the effect of gate 
+bias stress. The reference measurement is 
+plotted as blue solid line. The transfer curve 
+measured after 30 minutes of constant gate 
+stress (Vg = 30 V) is plotted as solid yellow 
+line, and after 30 minutes of relaxation (Vg = 
+0 V) is plotted as solid red line. 
+ 
+ 
+Downloaded from pubs.​acs.​org/​nalefd/​article-supplement/​1390663/​pdf/​nl5008085_si_001/​ by SUN YAT SEN (ZHONGSHAN) UNIV user on 16 November 2026
+
+ 
+5
+Hysteresis of gate traces 
+In this section we present the hysteresis in the transfer characteristics of a typical device. Figure 
+S3(a) plots the Ids vs Vg traces measured sweeping the gate from negative to positive values (red 
+curve) and from positive to negative values (blue curve) at Vds = 100 mV. The hysteresis in the 
+current values is small compared with other 2D semiconductors, as MoS2.  The change in the 
+flatband voltage is also small, as highlighted in Figure S3(b). The magnitude of the shift is 
+comparable with the shift induced by gate stress (Figure S2). This small shift could be due to 
+gate-induced charging or discharging of trap states in the dielectric.6
+ 
+Figure S3. Transfer curves from bidirectional 
+gate sweeps in linear (a) and logarithmic (b) 
+scale. 
+ 
+ 
+Downloaded from pubs.​acs.​org/​nalefd/​article-supplement/​1390663/​pdf/​nl5008085_si_001/​ by SUN YAT SEN (ZHONGSHAN) UNIV user on 16 November 2026
+
+ 
+6
+Effect of illumination on the output characteristics of a typical few-layer bP 
+transistor 
+In this section we present the effect of illumination on the Ids vs Vds curves of a typical device. 
+Figure S4 plots the Ids vs Vb curve at Vg = 0 V in dark (black curve) and under illumination with λ 
+= 640 nm, P = 460 μW (red curve). The IVs are linear and, under illumination, the device 
+displays a lower resistance. The qualitative behavior is consistent for all the measured devices. 
+ 
+Figure S4. Output characteristic of a typical few-layer bP field effect transistor in dark (black 
+curve) and under λ = 640 nm, P = 460 μW (red curve). 
+ 
+ 
+ 
+ 
+Downloaded from pubs.​acs.​org/​nalefd/​article-supplement/​1390663/​pdf/​nl5008085_si_001/​ by SUN YAT SEN (ZHONGSHAN) UNIV user on 16 November 2026
+
+ 
+7
+Effect of illumination with different wavelengths on the transfer curves for the 
+studied devices 
+In this section, we present the transfer characteristics in dark and under illumination for all the 
+studied devices. Note that the indicated power is the total incident power not rescaled for the 
+device area. All the devices show the same qualitative behavior: an increase of current under 
+illumination. The shift in the flatband condition could be due to a combination of gate stress and 
+charging under light illumination (photonic gating). Device 6 is the device showcased in the 
+main text. 
+ 
+Figure S5. (a) to (f) Transfer curves of 6 different devices measured under illumination with 
+different wavelengths, showing the same qualitative behavior. The indicated power is the total 
+incident power, not rescaled for the device area.  
+ 
+Downloaded from pubs.​acs.​org/​nalefd/​article-supplement/​1390663/​pdf/​nl5008085_si_001/​ by SUN YAT SEN (ZHONGSHAN) UNIV user on 16 November 2026
+
+ 
+8
+Responsivity as a function of wavelength for the studied devices 
+The current level decreases for lower energy photons (i.e. increasing the photon wavelength), as 
+can be seen from the extracted responsivity as a function of wavelength for all the measured 
+devices (Figure S6). This could be explained by a reduced absorption of photons by the b-P flake 
+as the excitation wavelength is increased.  
+ 
+Figure S6. (a) to (f) Responsivity as a function of wavelength for 6 different devices. The 
+responsivity is calculated from the photocurrent at flatband condition of the reference dark 
+measurement, except in panel f where it is calculated from measurements performed at Vg = 0 V 
+under modulated light intesity. Device 6 is the device showcased in the main text . 
+ 
+ 
+ 
+Downloaded from pubs.​acs.​org/​nalefd/​article-supplement/​1390663/​pdf/​nl5008085_si_001/​ by SUN YAT SEN (ZHONGSHAN) UNIV user on 16 November 2026
+
+ 
+9
+Responsivity as a function of power for the studied devices 
+By varying the excitation power at a fixed wavelength, the photocurrent increases sublinearly 
+(Figure S7). This could be related to either filling of the trap states responsible for the 
+photogeneration of carriers or increased recombination of (photogenerated) charge carriers while 
+increasing the flux of incident photons. The photocurrent and the incident optical power are 
+related by a power law relationship (
+P
+ph
+I
+α
+∝
+). The power law fits (dashed lines) to the 
+experimental data (solid squares) have an exponent between 0.5 and 0.1, indicating that the 
+saturation is due to a kinetics of the photogenerated carriers that involves both recombination-
+states and carrier-carrier interactions. 
+ 
+Figure S7. (a) to (f) Responsivity as a function of the total incident laser power fitted by a power 
+law for the studied devices (panel a, λ = 532 nm, panel b-f  λ = 640 nm). The fitting exponent is 
+in between 0.5 and 1 for all the plots. Device 6 is the device showcased in the main text. 
+ 
+Downloaded from pubs.​acs.​org/​nalefd/​article-supplement/​1390663/​pdf/​nl5008085_si_001/​ by SUN YAT SEN (ZHONGSHAN) UNIV user on 16 November 2026
+
+ 
+10
+Effect of illumination with λ = 405 nm. 
+In this section we present the data measured under illumination with λ = 405 nm. 
+Under constant illumination with λ = 405 nm we measure a slow decrease of the average current 
+level (Figure S8). Once the illumination is switched on, the current is seen to instantaneously 
+increase and then drastically decrease until the illumination is removed. At that point, the current 
+instantaneously decreases and then starts to slowly increase. This qualitative behavior is repeated 
+in the following cycle of illumination. The instantaneous change in current upon illumination 
+could be due to the fast extraction of photogenerated free carriers, which stops when illumination 
+is turned OFF. The slow decrease (increase) of the current under continuous illumination (in 
+dark) could be associated with photonic gating. The incident photons generate carriers that 
+occupy long-lived trap states, acting as a local gate. Once the illumination is switched OFF, the 
+filled trap states begin to empty, either by extraction or recombination with other carriers, and 
+the local gating effect reduces, slowly increasing the current.  
+ 
+Figure S8. Measured current as a function of time under illumination with 405 nm laser and in 
+dark (gray shaded areas).  
+Downloaded from pubs.​acs.​org/​nalefd/​article-supplement/​1390663/​pdf/​nl5008085_si_001/​ by SUN YAT SEN (ZHONGSHAN) UNIV user on 16 November 2026
+
+ 
+11
+Supplementary REFERENCES 
+(1) 
+Castellanos-Gomez, A.; Vicarelli, L.; Prada, E.; Island, J. O.; Narasimha-Acharya, K. L.; 
+Blanter, S. I.; Groenendijk, D. J.; Buscema, M.; Steele, G. A.; Alvarez, J. V.; Zandbergen, H. 
+W.; Palacios, J. J.; Zant, H. S. J. v. d. arXiv:1403.0499 2014. 
+(2) 
+Li, L.; Yu, Y.; Ye, G. J.; Ge, Q.; Ou, X.; Wu, H.; Feng, D.; Chen, X. H.; Zhang, Y. Nat. 
+Nanotechnol. 2014, 9, (5), 372-377. 
+(3) 
+Suresh, A.; Muth, J. F. App. Phys. Lett. 2008, 92, (3), -. 
+(4) 
+Gomes, H. L.; Stallinga, P.; Dinelli, F.; Murgia, M.; Biscarini, F.; de Leeuw, D. M.; 
+Muck, T.; Geurts, J.; Molenkamp, L. W.; Wagner, V. App. Phys. Lett. 2004, 84, (16), 3184-3186. 
+(5) 
+Koenig, S. P.; Doganov, R. A.; Schmidt, H.; Castro Neto, A. H.; Özyilmaz, B. App. Phys. 
+Lett.  2014, 104, (10), 103106. 
+(6) 
+Liu, H.; Neal, A. T.; Zhu, Z.; Luo, Z.; Xu, X.; Tománek, D.; Ye, P. D. ACS Nano 2014, 
+8, (4), 4033-4041.. 
+ 
+ 
+ 
+ 
+ 
+Downloaded from pubs.​acs.​org/​nalefd/​article-supplement/​1390663/​pdf/​nl5008085_si_001/​ by SUN YAT SEN (ZHONGSHAN) UNIV user on 16 November 2026

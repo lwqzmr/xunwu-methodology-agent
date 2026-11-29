@@ -1,0 +1,53 @@
+{
+  "doi": "https://doi.org/10.1007/s40843-021-1955-0",
+  "journal_year": {
+    "journal": "Sci China Mater",
+    "year": 2022
+  },
+  "material_thickness_nm": {
+    "material": "MoS2",
+    "thickness_nm": 0.8
+  },
+  "layer_count": "单层",
+  "channel_lw_um": {
+    "L": null,
+    "W": null
+  },
+  "electrode": {
+    "material": "Au/Ti",
+    "thickness_nm": "未报告"
+  },
+  "best_responsivity_aw": 703,
+  "responsivity_conditions": {
+    "wavelength_nm": 440,
+    "optical_power": "未报告",
+    "vds_v": -15,
+    "vg_v": null
+  },
+  "zero_gate_responsivity_aw": 0.0084,
+  "response_time": {
+    "rise": "0.86 s",
+    "fall": "0.46 s"
+  },
+  "device_count_and_attribution": {
+    "count": null,
+    "note": "原文未报告器件总数；最佳响应度、零偏响应度和响应时间来自75 nm NiO的MoS2/NiO异质结PD（含F-P腔，device-ii），另有不同NiO厚度系列PD及无F-P腔device-i用于对比。"
+  },
+  "evidence": {
+    "doi": "https://doi.org/10.1007/s40843-021-1955-0",
+    "material_thickness_nm": "a thickness of ≈ 0.8 nm of MoS2, confirming that the MoS2 is monolayer",
+    "electrode": "Au/Ti-MoS2-Ti/Au",
+    "best_responsivity_aw": "The responsivity increases with the applied bias and reaches 703 A W−1 at −15 V.",
+    "responsivity_conditions": "responsivity at 440 nm as a function of bias",
+    "channel_lw_um": null,
+    "response_time": "of 0.86 and 0.46 s can be obtained",
+    "layer_count": "confirming that the MoS2 is monolayer"
+  },
+  "confidence": {
+    "整体": "中"
+  },
+  "_flags": [
+    "doi=-21.0",
+    "zero_gate_responsivity_aw=0.0084"
+  ]
+}

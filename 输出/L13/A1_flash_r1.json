@@ -1,0 +1,50 @@
+{
+  "key": "L13",
+  "arm": "A1",
+  "model": "flash",
+  "rep": 1,
+  "data": {
+    "doi": "10.1038/NNANO.2013.100",
+    "journal_year": {
+      "journal": "Nature Nanotechnology",
+      "year": 2013
+    },
+    "material_thickness_nm": {
+      "material": "单层 MoS2",
+      "thickness_nm": 0.65
+    },
+    "layer_count": "单层",
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {
+      "material": "Au（金）",
+      "thickness_nm": 90
+    },
+    "best_responsivity_aw": 880,
+    "responsivity_conditions": {
+      "wavelength_nm": 561,
+      "optical_power": "150 pW（≈24 mW cm−2）",
+      "vds_v": 8,
+      "vg_v": -70
+    },
+    "zero_gate_responsivity_aw": null,
+    "response_time": {
+      "rise": "4 s（trise，Vds = 8 V，Vg = −70 V，单指数拟合）",
+      "fall": "9 s（tdecay，Vds = 8 V，Vg = −70 V）；加栅脉冲重置后衰减时间小于 0.6 s（受限于测量时间分辨率）"
+    },
+    "device_count_and_attribution": {
+      "count": 2,
+      "note": "论文包含两个独立器件：(1) 主器件（图1a–b 光学照片所示，用于图2a–c、图3、图4 的测量），最高响应度 880 A W−1 属于该主器件，条件为 λ = 561 nm、入射功率 150 pW、Vds = 8 V、Vg = −70 V；(2) 图2d 光谱响应曲线来自作者所述“a similar monolayer MoS2 device”，为另一器件，且该图纵轴为任意单位（a.u.），并非绝对响应度定标。响应时间（4 s / 9 s）与 NEP（1.8 × 10−15 W Hz−1/2）也来自主器件在 Vds = 8 V、Vg = −70 V 下的测量。"
+    }
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 7719,
+  "completion_tokens": 1235,
+  "reasoning_tokens": 774,
+  "error": null,
+  "seconds": 5.9,
+  "artifact_sha": "1bab8f890af35f67",
+  "raw": "{\"doi\": \"10.1038/NNANO.2013.100\", \"journal_year\": {\"journal\": \"Nature Nanotechnology\", \"year\": 2013}, \"material_thickness_nm\": {\"material\": \"单层 MoS2\", \"thickness_nm\": 0.65}, \"layer_count\": \"单层\", \"channel_lw_um\": {\"L\": null, \"W\": null}, \"electrode\": {\"material\": \"Au（金）\", \"thickness_nm\": 90}, \"best_responsivity_aw\": 880, \"responsivity_conditions\": {\"wavelength_nm\": 561, \"optical_power\": \"150 pW（≈24 mW cm−2）\", \"vds_v\": 8, \"vg_v\": -70}, \"zero_gate_responsivity_aw\": null, \"response_time\": {\"rise\": \"4 s（trise，Vds = 8 V，Vg = −70 V，单指数拟合）\", \"fall\": \"9 s（tdecay，Vds = 8 V，Vg = −70 V）；加栅脉冲重置后衰减时间小于 0.6 s（受限于测量时间分辨率）\"}, \"device_count_and_attribution\": {\"count\": 2, \"note\": \"论文包含两个独立器件：(1) 主器件（图1a–b 光学照片所示，用于图2a–c、图3、图4 的测量），最高响应度 880 A W−1 属于该主器件，条件为 λ = 561 nm、入射功率 150 pW、Vds = 8 V、Vg = −70 V；(2) 图2d 光谱响应曲线来自作者所述“a similar monolayer MoS2 device”，为另一器件，且该图纵轴为任意单位（a.u.），并非绝对响应度定标。响应时间（4 s / 9 s）与 NEP（1.8 × 10−15 W Hz−1/2）也来自主器件在 Vds = 8 V、Vg = −70 V 下的测量。\"}}"
+}

@@ -1,0 +1,595 @@
+# 正文（已剥离参考文献）
+
+Ultrasensitive photodetectors based on
+monolayer MoS2
+Oriol Lopez-Sanchez1, Dominik Lembke1, Metin Kayci2, Aleksandra Radenovic2* and Andras Kis1*
+Two-dimensional materials are an emerging class of new
+materials with a wide range of electrical properties and potential
+practical applications. Although graphene1 is the most well-
+studied
+two-dimensional
+material,
+single
+layers
+of
+other
+materials, such as insulating BN (ref. 2) and semiconducting
+MoS2 (refs 3,4) or WSe2 (refs 5,6), are gaining increasing atten-
+tion as promising gate insulators and channel materials for ﬁeld-
+effect transistors. Because monolayer MoS2 is a direct-bandgap
+semiconductor7,8 due to quantum-mechanical conﬁnement7,9,10,
+it could be suitable for applications in optoelectronic devices
+where the direct bandgap would allow a high absorption coefﬁ-
+cient and efﬁcient electron–hole pair generation under photo-
+excitation. Here, we demonstrate ultrasensitive monolayer
+MoS2 phototransistors with improved device mobility and ON
+current. Our devices show a maximum external photoresponsiv-
+ity of 880 AW21 at a wavelength of 561 nm and a photoresponse
+in the 400–680 nm range. With recent developments in large-
+scale production techniques such as liquid-scale exfoliation11–13
+and chemical vapour deposition-like growth14,15, MoS2 shows
+important potential for applications in MoS2-based integrated
+optoelectronic circuits, light sensing, biomedical imaging, video
+recording and spectroscopy.
+Molybdenum disulphide (MoS2) is a typical semiconductor from
+the family of transition-metal dichalcogenide (TMD) materials with
+the common formula MX2, where M indicates a transition metal
+(M ¼ Mo, W, Nb, Ta, Ti, Re) and X represents Se, S or Te. Bulk crys-
+tals of TMD materials are formed by vertically stacking two-dimen-
+sional layers with thicknesses of ≏6.5 Å. Neighbouring layers are
+weakly bound by van der Waals interactions, facilitating cleavage
+of bulk crystals either using the micromechanical cleavage tech-
+nique1,3 commonly used for the production of graphene, or
+liquid-phase exfoliation11–13. Large-area MoS2 can also be grown
+using
+chemical vapour
+deposition (CVD)-like growth
+tech-
+niques14,15. Within the layers, chalcogenide and metal atoms are
+strongly bound via covalent bonds, resulting in MoS2 membranes16
+with mechanical strengths 30 times higher than that of steel17 and
+stability up to 1,100 8C in an inert atmosphere. The bandgap of
+MoS2 can be tuned by varying the number of layers in the crystal.
+Bulk MoS2 is an indirect-gap semiconductor with a bandgap of
+1.2 eV (ref. 18), whereas single-layer MoS2 is a direct-gap semicon-
+ductor7–10 with a bandgap of 1.8 eV (ref. 8), as a result of quantum
+conﬁnement10. Because monolayer MoS2 has a bandgap, ﬁeld-effect
+transistors based on this material can be turned off4. These transis-
+tors demonstrate a current ON/OFF ratio of ≏1 × 108, low sub-
+threshold swing (74 mV dec21) and negligible OFF current
+(25 fA mm21)4. Logic circuits19 and ampliﬁers20 based on mono-
+layer MoS2 have also been demonstrated recently, as well as satur-
+ation and high breakdown currents21.
+The direct bandgap7,8 of monolayer MoS2 suggests that it could
+be a promising material for optoelectronic applications. Its most
+basic application would be as a semiconducting channel in photo-
+transistors, where light would be directly converted into current.
+However,
+the
+photoresponsivity
+of
+previously
+demonstrated
+mono- and multilayer transistors is relatively low, with the ﬁrst
+monolayer MoS2 phototransistors exhibiting a photoresponsivity
+of 7.5 mA W21 (ref. 22), which is comparable to graphene-based
+devices with a similar geometry (6.1 mA W21)23. Recently reported
+multilayer MoS2 devices24,25 show higher photoresponsivities, on
+the order of ≏100 mA W21, which is comparable to silicon-based
+photodetectors. The relatively low mobility (0.1 cm2 V21 s21)
+and device currents (1–100 nA) in these ﬁrst monolayer devices
+could offset the inherent advantage of using a material with a
+direct bandgap.
+Here, we demonstrate an ultrasensitive monolayer MoS2 photo-
+detector with a photoresponsivity reaching 880 A W21, which is a
+100,000-fold improvement over previous reports for monolayer
+MoS2 phototransistors22. This is a consequence of its improved
+mobility, as well as the contact quality and positioning technique.
+Because of the direct bandgap, our ultrasensitive MoS2 photodetec-
+tors have a photoresponsivity that is ≏106 better than the ﬁrst gra-
+phene photodetectors (≏0.5 mA W21)26. The direct nature of the
+bandgap in monolayer MoS2 in contrast to the indirect bandgap
+in bulk MoS2 also results in an ≏9,000-fold higher photoresponsiv-
+ity in monolayer MoS2 compared to that in multilayer devices25.
+We began the fabrication of our devices by using the scotch-tape
+based micromechanical cleavage method to exfoliate monolayer
+MoS2 (refs 3,27). As a substrate, we used degenerately doped
+silicon onto which a 270-nm-thick layer of SiO2 had been grown
+(Fig. 1a). We tested various surface treatments and their effects on
+the photoresponse and the rise and fall times (see Supplementary
+Fig. S2 for more information and a comparison between different
+substrate treatments). Unless otherwise noted, we used a 30 min
+soak in 30 vol% KOH to remove a ,5 nm thin surface layer of
+SiO2, followed by oxygen plasma cleaning to further clean and
+activate the surface. After exfoliation, we located monolayer MoS2
+ﬂakes based on their optical contrast with respect to the underlying
+SiO2 layer28. We have previously established the correlation between
+contrast and thickness as measured by atomic force microscopy28.
+Electron-beam lithography and metal evaporation were used for
+the fabrication of 90-nm-thick gold electrodes (Fig. 1b). This was
+followed by a 2 h annealing step at 200 8C in an argon atmosphere29,
+after which the devices were wire-bonded and loaded in the
+measurement setup.
+We probed the devices and their time-dependent photoresponse
+to laser excitation using a focused laser beam (l ¼ 561 nm) and an
+illumination power of 15 mW (Fig. 1c). A microscope objective and
+a micromechanical stage were used to localize the device, and a
+nanopositioning stage was used for photocurrent map generation.
+The spot size had a diameter of 2.8 mm, resulting in an estimated
+maximum illumination intensity of ≏238 W cm22. Before any
+1Electrical Engineering Institute, Ecole Polytechnique Federale de Lausanne (EPFL), CH-1015 Lausanne, Switzerland,
+2Institute of Biotechnology,
+Ecole Polytechnique Federale de Lausanne (EPFL), CH-1015 Lausanne, Switzerland. *e-mail: aleksandra.radenovic@epﬂ.ch; andras.kis@epﬂ.ch
+LETTERS
+PUBLISHED ONLINE: 9 JUNE 2013 | DOI: 10.1038/NNANO.2013.100
+NATURE NANOTECHNOLOGY | VOL 8 | JULY 2013 | www.nature.com/naturenanotechnology
+497
+© 2013 Macmillan Publishers Limited. All rights reserved
+
+device characterization we generated a photocurrent map to estab-
+lish optimal x, y and z locations for the focused laser beam spot.
+In addition to an optimized surface treatment and improved
+contacts, localization of the highest photocurrent response on the
+device results in the ultrasensitive response of our device.
+The device was electrically characterized by applying a constant
+drain–source voltage Vds and a backgate voltage Vg in the conﬁgur-
+ation shown in Fig. 1d. From the backgate voltage sweep, we
+estimate an effective ﬁeld-effect mobility m of ≏4 cm2 V21 s21,
+typical for monolayer MoS2 devices3,4.
+We now explore the spatial extent of the photosensitive region in
+our device. Figure 2a shows the spatially resolved photocurrent map
+acquired by scanning the focused laser beam (l ¼ 561 nm) across
+the sample. The beam was modulated at 571 Hz using a mechanical
+chopper. The map clearly shows that photocurrent generation
+occurs in the area centred on the MoS2 ﬂake. All subsequent
+measurements were performed by locating the laser beam in the
+region with the highest photoresponse.
+Electrical characterization was repeated under different illumina-
+tion intensities in the 150 pW to 15 mW range with a green laser
+(l ¼ 561 nm; Fig. 2b). The Ids–Vds curves shown in Fig. 2b are
+linear and symmetric for small bias voltages, indicating an ohmic-
+like contact, and show an increase of drain current by several
+orders of magnitude as the device is illuminated. As a consequence,
+the photocurrent Iph (Iph ¼ Iilluminated 2 Idark) also increases with
+bias voltage Vds due to the increase in carrier drift velocity
+and related reduction of the carrier transit time Tt (deﬁned as
+Tt ¼ l2/mVds, where l is the device length, m is the carrier mobility
+and Vds is the bias voltage).
+We recorded the dependence of photocurrent generation on
+backgate voltage, reported in Fig. 2c for an incident illumination
+power (Pinc) of 0.15 mW. In the dark state, our device shows behav-
+iour typical of MoS2-based ﬁeld-effect transistors with an n-type
+channel and a threshold voltage of Vt ¼ 22 V. When we illuminated
+the device biased at Vds ¼ 8 V using a focused laser beam, the OFF
+current increased into the ≏4 mA range, with the device current
+increasing for both the ON and OFF states for all values of gate
+voltage. This indicates that the photocurrent dominates over ther-
+mionic and tunnelling currents in the entire operating range of
+the device.
+We then explored the spectral response of our device, expressed
+through its external photoresponsivity R, deﬁned as the ratio of the
+photocurrent and the incident illumination power (that is, Iph/Pinc).
+The dependence of the photoresponsivity on illumination wave-
+length for a similar monolayer MoS2 device is plotted in Fig. 2d.
+The
+photoresponsivity
+is
+negligible
+for
+wavelengths
+above
+≏680 nm, corresponding to a photon energy ≏1.8 eV, which corre-
+sponds to the bandgap of monolayer MoS2 (ref. 8). Decreasing the
+excitation wavelength to ,680 nm results in the excitation of elec-
+trons from the valence to the conduction band and the generation
+of photocurrent. The transition probability increases for higher
+photon energies, which is reﬂected in the monotonous increase of
+the photocurrent down to a 400 nm excitation wavelength.
+The observed behaviour of our photodetector can be explained
+by a simple energy band diagram (Fig. 2e). With no illumination
+and without applying gate or drain bias, the device is in its equili-
+brium state, characterized by small Schottky barriers at the con-
+tacts30. Illuminating the device in its OFF state (Vg , Vt), with
+light characterized by wavelengths ,680 nm, results in light absorp-
+tion and excitation of electron–hole pairs, which can be extracted by
+applying a drain–source bias. The photocurrent increases linearly
+with applied bias Vds due to the reduction of the carrier transit
+time. In the ON state (Vg . Vt), in addition to the photogenerated
+current, thermionic and tunnelling currents also contribute to the
+device currents. Increasing the gate voltage lowers the barriers at
+the contacts, resulting in a more efﬁcient photocurrent extraction
+and increased photoresponse. Operating the device in the OFF
+state brings the advantage of a reduced dark current.
+One of the most important ﬁgures of merit for a photodetector is
+its external photoresponsivity R. Figure 3 shows the photocurrent
+Iph and photoresponsivity R acquired at a bias voltage of Vds ¼ 8 V
+and a backgate voltage of Vg ¼ 270 V. At low illumination
+intensities (150 pW), the device reaches a photoresponsivity of
+880 A W21, ≏106 times higher than the ﬁrst graphene photodetec-
+tors26 and 100,000 times higher than previous reports for monolayer
+MoS2 phototransistors22. To determine the sensitivity of our photo-
+detector, we measured the noise in the dark current, giving a noise-
+equivalent power (NEP) of 1.8 × 10215 W Hz21/2 for Vds ¼ 8 V
+and a backgate voltage of Vg ¼ 270 V (see Supplementary Fig. S3
+for more details). For comparison, commercial state-of-the-art
+silicon avalanche photodiodes based on p–n junctions have an
+NEP of 3 × 10214 W Hz21/2 (ref. 31), limited by the shot noise of
+the dark current. Photodiodes based on p–n junctions are in
+general more sensitive than phototransistors based on just one
+SiO2
+a
+c
+d
+b
+Monolayer
+MoS2
+Monolayer MoS2
+SiO2
+Contact
+Laser beam
+Si substrate
+SiO2
+Au
+Au
+270 nm
+90 nm
+Si
+Vds
+Vg
+0.65 nm
+Ids
+Au contacts
+Figure 1 | Monolayer MoS2 phototransistor layout. a, Optical image of
+the single-layer MoS2 ﬂake serving as the conductive channel in our
+photodetector. Scale bar, 10 mm. b, Optical image of the device based on the
+ﬂake shown on a. Scale bar, 10 mm. The device consists of a ﬁeld-effect
+transistor with two gold contacts and gated using a degenerately doped
+silicon substrate. c, Three-dimensional schematic view of the single-layer
+MoS2 photodetector and the focused laser beam used to probe the device.
+d, Cross-sectional view of the structure of the single-layer MoS2
+photodetector together with electrical connections used to characterize the
+device. A single layer of MoS2 (6.5 Å thick) is deposited on a degenerately
+doped silicon substrate with a 270-nm-thick SiO2 layer. The substrate acts
+as a backgate. One of the gold electrodes acts as drain while the other, the
+source electrode, is grounded.
+LETTERS
+NATURE NANOTECHNOLOGY DOI: 10.1038/NNANO.2013.100
+NATURE NANOTECHNOLOGY | VOL 8 | JULY 2013 | www.nature.com/naturenanotechnology
+498
+© 2013 Macmillan Publishers Limited. All rights reserved
+
+type of semiconductor. In contrast to silicon photodiodes, our
+device consists of a simple n-type channel, which is easier to man-
+ufacture than a p–n junction and could therefore lead to reduced
+production costs. The high sensitivity arises from the low OFF-
+state current due to the 1.8 eV bandgap and also the high degree
+of electrostatic control over the atomically thick channel, as well
+as highly efﬁcient carrier excitation, also due to the direct
+bandgap. In the case of our device, the equivalent dark current
+shot noise,
+
+2eIdark
+
+, is 8 × 10216 A Hz21/2 for Idark ¼ 2 pA
+(the OFF-state current in our device), indicating that there is
+room for further improvement and that single-layer MoS2 could
+have great potential for high-sensitivity applications.
+I (nA)
+1.4
+1.2
+1.0
+0.8
+0.6
+0.4
+0.2
+0.0
+Photoresponsivity (a.u.)
+800
+700
+600
+500
+400
+Illumination wavelength (nm)
+680 nm
+1.8 eV
+Intrinsic
+hν
+Photogenerated
+carriers
+EF
+EF
+EC
+EV
+ФB
+Source
+MoS2
+Drain
+No illumination
+equilibrium
+Device under bias
+and illumination
+OFF state (Vg < Vt)
+Device under bias
+and illumination
+ON state (Vg > Vt)
++
++
++
++
++
++
+−
+−
+−
+−
+−
+−
+−
+−−−
+−
+2.0
+a
+b
+c
+e
+d
+1.5
+1.0
+0.5
+0.0
+−0.5
+−1.0
+−1.5
+Drain current Ids (µA)
+Drain current Ids (µA)
+Drain voltage Vds (V)
+Gate voltage Vg (V)
+−1.0
+−0.5
+0.0
+0.5
+1.0
+λ = 561 nm
+No illumination
+0.015 µW
+0.15 µW
+1.5 µW
+3.75 µW
+12.5 µW
+15 µW
+Vg = 0 V
+Vds = 8 V
+7.5
+7.0
+6.5
+6.0
+40
+30
+20
+10
+0
+−60
+−40
+−20
+0
+20
+40
+Laser ON
+Dark state
+Figure 2 | Photoinduced response of the single-layer MoS2 photodetector. a, Spatial map of the photocurrent recorded as a focused laser beam is raster-
+scanned over the surface of the photodetector using a nanopositioning stage. Scale bar, 5 mm. Vds ¼ 1 V, Vg ¼ 0 V, Pinc ¼ 0.425 mW. The spatial proﬁle shows
+that light detection is conﬁned to a small area centred on the MoS2 ﬂake. b, Drain–source (Ids–Vds) characteristic of the device in the dark and under different
+illumination intensities. The device operates as an enhancement-mode transistor. Increasing illumination levels result in enhanced current due to electron–
+hole pair generation by light absorption in the direct bandgap of monolayer MoS2. c, Gating response (Ids–Vg) of the MoS2 photodetector in dark and
+illuminated states, acquired for a backgate voltage Vg between 270 V and þ40 V . Illumination power is 0.15 mW. d, Photoresponsivity of a similar monolayer
+MoS2 device as a function of illumination wavelength. The device shows a uniformly increasing response as the illumination wavelength is reduced from
+680 nm to 400 nm and indicates that monolayer MoS2 photodetectors can be used for a broad range of wavelengths. e, Band diagram of the monolayer
+MoS2 photodetector taking into consideration small Schottky barriers at the contacts. EF is the Fermi level energy, EC the minimum conduction band energy,
+EV the maximum valence band energy and FB the Schottky barrier height. There is no electrical current ﬂowing under equilibrium conditions and no
+illumination. Photocurrent is generated under illumination and is the dominant channel current in the OFF state, with thermionic and tunnelling currents being
+negligible. Thermionic and tunnelling currents contribute in the ON-state of the device.
+NATURE NANOTECHNOLOGY DOI: 10.1038/NNANO.2013.100
+LETTERS
+NATURE NANOTECHNOLOGY | VOL 8 | JULY 2013 | www.nature.com/naturenanotechnology
+499
+© 2013 Macmillan Publishers Limited. All rights reserved
+
+As the light intensity is increased, the photocurrent demonstrates
+a sublinear dependence on it. This reduction in photoresponsivity
+can be explained in terms of trap states present either in MoS2 or
+at the interface between the MoS2 and the underlying SiO2 layer32.
+This is exacerbated by the high surface-to-volume ratio of the
+MoS2. Under high illumination intensities the density of available
+states is reduced, resulting in saturation of the photoresponse. The
+presence of trap states can dramatically inﬂuence the dynamics of
+the MoS2 photodetector, which can be studied using time-resolved
+measurements. In Fig. 4a we plot, for four different bias voltages, the
+rise in photocurrent upon turning on the laser light (l ¼ 561 nm)
+and its decay after removing the incident light. The response is
+characterized by a typical rise time of trise ¼ 4 s and tdecay ¼ 9 s
+for Vds ¼ 8 V and Vg ¼ 270 V, where the rising and falling parts
+of the curve can be ﬁtted using a single exponential function. The
+slow components of the photocurrent rise (trise) and decay (tdecay)
+times reported in this study are similar to the corresponding
+values
+observed
+in
+hybrid
+graphene–quantum
+dot
+phototransistors33. They are also orders of magnitude shorter than
+values reported for phototransistors based on amorphous oxide
+semiconductors34. The surroundings of the MoS2 play an important
+role in photocurrent dynamics, with various surface treatments able
+to modify the decay time in the 0.3–4,000 s range, possibly due to
+differences in surface hydrophobicity35,36 (Supplementary Fig. S2).
+We can also improve the response time by applying a short gate
+pulse (Fig. 4b) consisting of a brief increase in gate voltage from
+270 V to 0 V. This causes a discharge of trapped charge carriers33,34
+and results in a decrease in the photocurrent decay time for this
+device to less than 0.6 s, which is the temporal resolution of our
+measurement. Further studies and device optimization will be per-
+formed to improve the photocurrent dynamics of monolayer MoS2
+devices. Important enhancements could be realized using encapsu-
+lation and surface trap state passivation.
+To summarize, we have fabricated phototransistors based on
+monolayer MoS2. Because of the direct bandgap of monolayer
+MoS2, devices based on it exhibit a very high photoresponsivity,
+reaching 880 A W21 and surpassing previous reports for monolayer
+MoS2 by a factor of 100,000 and for ﬁrst graphene photodetectors by
+2
+4
+8
+16
+32
+Iilluminated/Idark
+Incident power (W)
+10−7
+10−6
+10−5
+Photocurrent Iph (A)
+10−10
+10−10
+10−9
+10−8
+10−8
+10−7
+10−6
+10−6
+Incident power (W)
+10−10
+10−9
+10−8
+10−7
+10−6
+Incident power (W)
+Vds = 8 V, Vg = −70 V
+a
+b
+Vds = 8 V, Vg = −70 V
+8
+10
+2
+4
+6
+8
+100
+2
+4
+6
+8
+1,000
+Photoresponsivity (A W−1)
+Figure 3 | Dependence of photoresponse on illumination intensity.
+a, Photocurrent of the monolayer MoS2 phototransistor for bias voltage
+Vds ¼ 8 V and gate voltage Vg ¼ 270 V, corresponding to the OFF state of
+the transistor. Inset: ratio of device currents in illuminated and dark
+states for different illumination powers. b, Photoresponsivity of the MoS2
+phototransistor, showing high sensitivity. The device exhibits a
+photoresponsivity of 880 AW21 for an illumination power of 150 pW
+(≏24 mW cm22) and shows a monotonous decrease with increasing
+illumination intensity due to the saturation of trap states present either in
+MoS2 or at the MoS2/substrate interface.
+Laser ON
+Laser ON
+Laser OFF
+Laser OFF
+60
+a
+b
+50
+40
+30
+20
+10
+0
+Drain current Ids (µA)
+Drain current Ids (µA)
+400
+300
+200
+100
+0
+Time (s)
+Time (s)
+Vds = 8 V
+Vds = 5 V
+Vds = 3 V
+Vds = 1 V
+Vg = −70 V
+Laser pulse
+Gate pulse
+−70 V
+0 V
+70
+60
+50
+40
+30
+20
+10
+0
+300
+250
+200
+150
+100
+50
+0
+Vds = 8 V, Vg = −70 V
+Figure 4 | Photocurrent dynamics. a, Time-resolved photoresponse of the
+device, recorded for different values of bias voltage Vds and Pinc ¼ 4.25 mW.
+The laser light is ﬁrst turned on for a period of 100 s, then turned off for
+100 s. Both the rise and fall in photocurrent can be ﬁtted using single
+exponential functions, resulting in trise ¼ 4 s and tdecay ¼ 9 s for Vds ¼ 8 V.
+b, Time-resolved photoresponse of the device (red curve) to an incident
+power of 0.425 mW, with application of a reset voltage pulse to the gate
+electrode. The fall time is reduced to less than 0.6 s.
+LETTERS
+NATURE NANOTECHNOLOGY DOI: 10.1038/NNANO.2013.100
+NATURE NANOTECHNOLOGY | VOL 8 | JULY 2013 | www.nature.com/naturenanotechnology
+500
+© 2013 Macmillan Publishers Limited. All rights reserved
+
+a factor of ≏106. The photodetector has a broad spectral range, with
+photocurrent monotonously increasing as the wavelength of the
+incident light is decreased from 680 nm to 400 nm. Furthermore,
+the presence of a bandgap and the high degree of electrostatic
+control due to the atomic-scale thickness allows the phototransistor
+to be turned off, resulting in low dark currents and NEP lower than
+in commercial state-of-the-art silicon avalanche photodiodes31. This
+makes monolayer MoS2 a promising semiconducting material for
+applications in optoelectronics. Rather than an intrinsic limitation
+slow photoresponse dynamics is the most important limiting
+factor, but this could be overcome by MoS2/substrate engineering
+to reduce charge trap density and is a technical challenge rather
+than an intrinsic limitation. Another important technological step
+would be to integrate MoS2 phototransistors with conventional
+complementary metal–oxide–semiconductor (CMOS) imaging cir-
+cuitry. Possible ﬁelds of applications could include consumer
+imaging sensors suitable for low-light photography, for example
+in cell-phone cameras, which currently suffer from poor low-light
+performance, or in sensors for ﬂuorescence imaging. Combining
+our results with large-area material preparation methods such as
+liquid scale exfoliation11,12 or CVD growth14,15, together with the
+simplicity of the device presented here, could also result in the fab-
+rication
+of
+inexpensive,
+high-sensitivity
+and
+ﬂexible
+MoS2
+optoelectronic devices.
+Materials and methods
+All measurements were performed under ambient conditions. Single layers of MoS2
+were exfoliated from commercially available crystals of molybdenite (SPI Supplies
+Brand Moly Disulﬁde) using the scotch-tape micromechanical cleavage technique
+pioneered for the production of graphene1. Electrical measurements (d.c.) were
+carried out using a National Instruments DAQ card and Stanford Research SR560
+current preampliﬁer. Photocurrent maps were acquired by modulating the laser
+beam with a mechanical chopper (571 Hz) and detecting the photocurrent with a
+current preampliﬁer and a lock-in ampliﬁer. A monochromator was used for
+wavelength-dependent measurements of the photocurrent.
+Received 24 September 2012; accepted 26 April 2013;
+published online 9 June 2013

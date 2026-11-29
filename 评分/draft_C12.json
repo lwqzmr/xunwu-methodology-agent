@@ -1,0 +1,52 @@
+{
+  "doi": "10.1002/adma.201201909",
+  "journal_year": {
+    "journal": "Adv. Mater.",
+    "year": 2012
+  },
+  "material_thickness_nm": {
+    "material": "MoS2",
+    "thickness_nm": 20
+  },
+  "layer_count": "多层(>10层)",
+  "channel_lw_um": {
+    "L": 3,
+    "W": 7
+  },
+  "electrode": {
+    "material": "Au",
+    "thickness_nm": "300"
+  },
+  "best_responsivity_aw": 0.1,
+  "responsivity_conditions": {
+    "wavelength_nm": 633,
+    "optical_power": "from 4 mWcm−2 to 50 mWcm−2",
+    "vds_v": 1,
+    "vg_v": -3
+  },
+  "zero_gate_responsivity_aw": null,
+  "response_time": {
+    "rise": "未报告",
+    "fall": "未报告"
+  },
+  "device_count_and_attribution": {
+    "count": null,
+    "note": "正文未报告器件总数。厚度/沟道长宽取自图2代表性多层MoS2 TFT（沟长≈3 μm、宽≈7 μm、MoS2厚≈20 nm）；电极Au(300 nm)取自图2(a)。最佳响应度取文中总述的>100 mAW−1（折合0.1 A/W）；12 mAW−1的具体测试条件为633 nm、4–50 mWcm−2、Vds=1 V、Vgs=–3 V。"
+  },
+  "evidence": {
+    "doi": "DOI: 10.1002/adma.201201909",
+    "material_thickness_nm": "thickness of MoS2 channel ∼ 20 nm",
+    "electrode": "patterned Au electrodes (300 nm)",
+    "best_responsivity_aw": "higher photoresponsivity ( > 100 mAW−1 )",
+    "responsivity_conditions": "the inset of Figure 5(c) at Vds = 1 V and Vgs = –3 V",
+    "channel_lw_um": "gate length ∼ 3 μm, width ∼ 7 μm",
+    "response_time": "an accurate response time is not measurable within our experimental setup",
+    "layer_count": "multilayer MoS2 phototransistors"
+  },
+  "confidence": {
+    "整体": "中"
+  },
+  "_flags": [
+    "doi=0.201201909"
+  ]
+}

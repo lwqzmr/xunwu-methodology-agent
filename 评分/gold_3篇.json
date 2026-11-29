@@ -1,0 +1,56 @@
+{
+  "_说明": "三项核对面（10 项计分，L/W 因原文未提供而剔除）。响应时间统一换算为秒；光功率统一换算为瓦。",
+  "L13": {
+    "doi": "10.1038/nnano.2013.100",
+    "journal_keywords": ["nature nanotech", "nat. nanotech", "nat nanotechnol"],
+    "year": 2013,
+    "material_keywords": ["mos2", "mos₂", "二硫化钼"],
+    "thickness_nm": 0.65,
+    "layer": "单层",
+    "electrode_metals": ["au", "金"], "electrode_required": ["au"],
+    "electrode_thickness": [90],
+    "best_resp_aw": 880,
+    "cond": {"wave": 561, "power_w": 1.5e-10, "vds": 8, "vg": -70},
+    "zero_gate": null,
+    "rise_s": 4.0,
+    "fall_s": 9.0,
+    "attribution_groups": [["fig. 3", "fig.3", "主器件", "main device", "fig. 1c"], ["similar", "相似", "另一", "fig. 2d"]],
+    "excluded": ["channel_lw"]
+  },
+  "B14": {
+    "doi": "10.1021/nl5008085",
+    "journal_keywords": ["nano lett", "nano letters"],
+    "year": 2014,
+    "material_keywords": ["bp", "黑磷", "black phosphorus", "phosphorene"],
+    "thickness_nm": 8,
+    "layer": "多层",
+    "electrode_metals": ["ti", "au", "钛", "金"], "electrode_required": ["ti", "au"],
+    "electrode_thickness": [5, 50],
+    "best_resp_aw": 0.0048,
+    "cond": {"wave": 640, "power_w": 1e-8, "vds": 0.2, "vg": 0},
+    "zero_gate": 0.0048,
+    "rise_s": 0.001,
+    "fall_s": 0.004,
+    "attribution_groups": [["fig. 1", "fig.1", "device 6", "器件6", "器件 6"]],
+    "excluded": ["channel_lw"]
+  },
+  "D14": {
+    "doi": "10.1021/nn5027388",
+    "journal_keywords": ["acs nano"],
+    "year": 2014,
+    "material_keywords": ["bp", "黑磷", "black phosphorus"],
+    "thickness_nm": 11,
+    "layer": "多层",
+    "electrode_metals": ["ni", "au", "镍", "金"], "electrode_required": ["ni", "au"],
+    "electrode_thickness": [20, 60],
+    "best_resp_aw": 3.54,
+    "cond": {"wave": 633, "power_w": 1e-6, "vds": 2, "vg": 40},
+    "zero_gate": null,
+    "rise_s": null,
+    "fall_s": null,
+    "attribution_groups": [["s5", "particular", "另一片", "另一器件", "d3"]],
+    "excluded": ["channel_lw", "response_time"]
+  }
+}
+
+

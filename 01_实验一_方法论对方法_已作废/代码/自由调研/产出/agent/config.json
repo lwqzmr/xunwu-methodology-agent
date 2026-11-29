@@ -1,0 +1,28 @@
+{
+  "api": {
+    "base_url": "https://api.deepseek.com/v1/chat/completions",
+    "model": "deepseek-flash",
+    "model_label": "deepseek-flash-1017",
+    "api_key": "",
+    "timeout": 300,
+    "max_retries": 3,
+    "_note": "密钥已删除；运行时请设置环境变量 DEEPSEEK_API_KEY"
+  },
+  "run": {
+    "owner": "冉心定",
+    "literature_source": "种子清单",
+    "temperature": 0.0
+  },
+  "budgets": {
+    "doc": 4200,
+    "device": 6200,
+    "perf": 4200,
+    "caption": 1200
+  },
+  "guards": {
+    "max_devices": 12,
+    "max_perf_rows_per_device": 24,
+    "responsivity_suspect_above": 10000.0,
+    "eqe_suspect_above": 100.0
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "model": "qwen2.5-7b-instruct",
+  "arm": "B7",
+  "key": "K15",
+  "data": {
+    "doi": "10.1021/acs.nanolett.5b02559",
+    "journal_year": {
+      "journal": "Nano Lett.",
+      "year": 2015
+    },
+    "material_thickness_nm": {
+      "material": "MoS2",
+      "thickness_nm": null
+    },
+    "layer_count": "单层 / 双层",
+    "channel_lw_um": {
+      "L": 3,
+      "W": 5
+    },
+    "electrode": {
+      "material": "未说明",
+      "thickness_nm": null
+    },
+    "best_responsivity_aw": 434,
+    "responsivity_conditions": {
+      "wavelength_nm": null,
+      "optical_power": null,
+      "vds_v": 5,
+      "vg_v": -32
+    },
+    "zero_gate_responsivity_aw": null,
+    "response_time": {
+      "rise": "7 ms",
+      "fall": "7 ms"
+    },
+    "device_count_and_attribution": {
+      "count": 4,
+      "note": "根据补充材料中的表格T1，共有四个MoS2器件被测试。"
+    }
+  },
+  "_parts": {
+    "doi": {
+      "doi": "10.1021/acs.nanolett.5b02559"
+    },
+    "journal_year": {
+      "journal": "Nano Lett.",
+      "year": 2015
+    },
+    "material_thickness_nm": {
+      "material": "MoS2",
+      "thickness_nm": null
+    },
+    "layer_count": {
+      "layer_count": "单层 / 双层"
+    },
+    "channel_lw_um": {
+      "L": 3,
+      "W": 5
+    },
+    "electrode": {
+      "material": "未说明",
+      "thickness_nm": null
+    },
+    "best_responsivity_aw": {
+      "best_responsivity_aw": 434
+    },
+    "responsivity_conditions": {
+      "wavelength_nm": null,
+      "optical_power": null,
+      "vds_v": 5,
+      "vg_v": -32
+    },
+    "zero_gate_responsivity_aw": {
+      "zero_gate_responsivity_aw": null
+    },
+    "response_time": {
+      "rise": "7 ms",
+      "fall": "7 ms"
+    },
+    "device_count_and_attribution": {
+      "count": 4,
+      "note": "根据补充材料中的表格T1，共有四个MoS2器件被测试。"
+    }
+  },
+  "_quotes": {
+    "doi": "DOI: 10.1021/acs.nanolett.5b02559",
+    "journal_year": "Nano Lett. 2015, 15, 7307−7313",
+    "material_thickness_nm": "",
+    "layer_count": "Here, we report on highly stable and high-performance monolayer and bilayer MoS2 photodetectors encapsulated with atomic layer deposited hafnium oxide.",
+    "channel_lw_um": "Channel dimensions: W = 5 um, L = 3 um.",
+    "electrode": "",
+    "best_responsivity_aw": "R ∼104 A/W and t ∼10 ms to 10 s. At strong negative gate voltage, the detector is operated at higher speed and simultaneously exhibits a low-bound, record sensitivity of D* ≥7.7 × 1011 Jones.",
+    "responsivity_conditions": "The spectral responsivity was measured at VG = −32 V over the incident wavelength range of 550−800 nm with a constant illumination power for all wavelength (Figure 2a).",
+    "zero_gate_responsivity_aw": "",
+    "response_time": "The larger amount of unoccupied recombination channels at strong gate voltage effectively shorten the majority carrier lifetime, resulting in much faster temporal response down to 7 ms.",
+    "device_count_and_attribution": ""
+  }
+}

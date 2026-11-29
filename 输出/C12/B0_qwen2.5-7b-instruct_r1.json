@@ -1,0 +1,42 @@
+{
+  "model": "qwen2.5-7b-instruct",
+  "arm": "B0",
+  "key": "C12",
+  "data": {
+    "doi": "10.1002/adma.201201909",
+    "journal_year": {
+      "journal": "Advances in Materials",
+      "year": 2012
+    },
+    "material_thickness_nm": {
+      "material": "MoS2",
+      "thickness_nm": null
+    },
+    "layer_count": "多层(>10层)",
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {
+      "material": "Ti/Au",
+      "thickness_nm": null
+    },
+    "best_responsivity_aw": 12,
+    "responsivity_conditions": {
+      "wavelength_nm": 633,
+      "optical_power": "50 mWcm^-2",
+      "vds_v": 1,
+      "vg_v": -3
+    },
+    "zero_gate_responsivity_aw": null,
+    "response_time": {
+      "rise": null,
+      "fall": null
+    },
+    "device_count_and_attribution": {
+      "count": 1,
+      "note": "文中只描述了一个器件"
+    }
+  },
+  "_raw": null
+}

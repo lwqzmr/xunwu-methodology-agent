@@ -1,0 +1,20 @@
+{
+  "model": "qwen2.5-7b-instruct",
+  "arm": "C0",
+  "result": {
+    "Z13": {
+      "best_responsivity_aw": 2200,
+      "wavelength_nm": null,
+      "layer_count": "单层"
+    },
+    "C12": {
+      "best_responsivity_aw": 120,
+      "wavelength_nm": null,
+      "layer_count": "多层"
+    },
+    "_covered": [
+      "Z13",
+      "C12"
+    ]
+  }
+}

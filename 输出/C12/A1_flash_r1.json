@@ -1,0 +1,50 @@
+{
+  "key": "C12",
+  "arm": "A1",
+  "model": "flash",
+  "rep": 1,
+  "data": {
+    "doi": "10.1002/adma.201201909",
+    "journal_year": {
+      "journal": "Advanced Materials",
+      "year": 2012
+    },
+    "material_thickness_nm": {
+      "material": "多层MoS2",
+      "thickness_nm": 20
+    },
+    "layer_count": "多层(>10层)",
+    "channel_lw_um": {
+      "L": 3,
+      "W": 7
+    },
+    "electrode": {
+      "material": "Ti/Au",
+      "thickness_nm": 300
+    },
+    "best_responsivity_aw": 0.012,
+    "responsivity_conditions": {
+      "wavelength_nm": 633,
+      "optical_power": "4 mWcm-2 至 50 mWcm-2（图5(c)插图拟合所用的光强范围）",
+      "vds_v": 1,
+      "vg_v": -3
+    },
+    "zero_gate_responsivity_aw": null,
+    "response_time": {
+      "rise": null,
+      "fall": null
+    },
+    "device_count_and_attribution": {
+      "count": null,
+      "note": "论文未给出器件总数，正文与图注中出现多个MoS2 TFT，其中均未说明是否为同一器件：图2(a)截面/AFM对应沟道厚度约60 nm的器件（50 nm ALD Al2O3栅绝缘层、300 nm Au电极）；图2(b)为沟道厚度约35 nm、栅长3.2 μm、沟道宽度11 μm的器件；正文电学特性段落描述的“代表性”器件为栅长约3 μm、宽约7 μm、MoS2沟道约20 nm。12 mAW-1的响应度由强度依赖子图（图5(c)）插图中光电流-光强线性拟合斜率得到（Vds = 1 V、Vgs = -3 V、633 nm、光强4–50 mWcm-2），属于图5光电测试所用的光晶体管，原文未明确该器件的沟道厚度与尺寸。摘要与结论中“>100 mAW-1”为宣称值，正文可见部分未给出该值的测量条件（原文相关段落在“responsivity (R) and”处截断）。"
+    }
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 7059,
+  "completion_tokens": 2626,
+  "reasoning_tokens": 2138,
+  "error": null,
+  "seconds": 14.1,
+  "artifact_sha": "8b0a09056f651000",
+  "raw": "{\n  \"doi\": \"10.1002/adma.201201909\",\n  \"journal_year\": {\"journal\": \"Advanced Materials\", \"year\": 2012},\n  \"material_thickness_nm\": {\"material\": \"多层MoS2\", \"thickness_nm\": 20},\n  \"layer_count\": \"多层(>10层)\",\n  \"channel_lw_um\": {\"L\": 3, \"W\": 7},\n  \"electrode\": {\"material\": \"Ti/Au\", \"thickness_nm\": 300},\n  \"best_responsivity_aw\": 0.012,\n  \"responsivity_conditions\": {\"wavelength_nm\": 633, \"optical_power\": \"4 mWcm-2 至 50 mWcm-2（图5(c)插图拟合所用的光强范围）\", \"vds_v\": 1, \"vg_v\": -3},\n  \"zero_gate_responsivity_aw\": null,\n  \"response_time\": {\"rise\": null, \"fall\": null},\n  \"device_count_and_attribution\": {\n    \"count\": null,\n    \"note\": \"论文未给出器件总数，正文与图注中出现多个MoS2 TFT，其中均未说明是否为同一器件：图2(a)截面/AFM对应沟道厚度约60 nm的器件（50 nm ALD Al2O3栅绝缘层、300 nm Au电极）；图2(b)为沟道厚度约35 nm、栅长3.2 μm、沟道宽度11 μm的器件；正文电学特性段落描述的“代表性”器件为栅长约3 μm、宽约7 μm、MoS2沟道约20 nm。12 mAW-1的响应度由强度依赖子图（图5(c)）插图中光电流-光强线性拟合斜率得到（Vds = 1 V、Vgs = -3 V、633 nm、光强4–50 mWcm-2），属于图5光电测试所用的光晶体管，原文未明确该器件的沟道厚度与尺寸。摘要与结论中“>100 mAW-1”为宣称值，正文可见部分未给出该值的测量条件（原文相关段落在“responsivity (R) and”处截断）。\"\n  }\n}"
+}

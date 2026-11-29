@@ -1,0 +1,83 @@
+[A] R00: 2/6  4.0s
+     O rop       gold=h_06 pred=h_06
+     X tier      gold=h_07 pred=h_17
+     O refund    gold=h_10 pred=h_10
+     X split     gold=h_25 pred=h_09
+     X cycle     gold=h_30 pred=h_28
+     X aging     gold=h_04 pred=h_34
+[A] R01: 2/6  3.8s
+     X promo     gold=h_10 pred=h_34
+     O reserve   gold=h_20 pred=h_20
+     X release   gold=h_09 pred=h_07
+     X unbundle  gold=h_08 pred=h_18
+     X merge     gold=h_26 pred=h_03
+     O taxsplit  gold=h_19 pred=h_19
+[A] R02: 2/6  3.8s
+     X fx        gold=h_12 pred=h_26
+     O credit    gold=h_05 pred=h_05
+     X fifo      gold=h_16 pred=h_10
+     O wac       gold=h_21 pred=h_21
+     X rop       gold=h_28 pred=h_07
+     X tier      gold=h_01 pred=h_33
+[A] R03: 4/6  3.8s
+     O split     gold=h_08 pred=h_08
+     O cycle     gold=h_05 pred=h_05
+     O aging     gold=h_26 pred=h_26
+     O freight   gold=h_24 pred=h_24
+     X promo     gold=h_20 pred=h_34
+     X reserve   gold=h_33 pred=h_31
+[A] R04: 5/6  3.8s
+     O unbundle  gold=h_02 pred=h_02
+     O merge     gold=h_12 pred=h_12
+     O taxsplit  gold=h_11 pred=h_11
+     O round     gold=h_10 pred=h_10
+     X fx        gold=h_19 pred=h_32
+     O credit    gold=h_36 pred=h_36
+[A] R05: 2/6  3.8s
+     O wac       gold=h_18 pred=h_18
+     X rop       gold=h_12 pred=h_13
+     O tier      gold=h_26 pred=h_26
+     X refund    gold=h_29 pred=h_35
+     X split     gold=h_33 pred=h_29
+     X cycle     gold=h_22 pred=h_19
+
+[B] 洞察提炼 4.5s, 190 字
+- 规则中涉及库存变化的通常包含加减操作，注意检查逻辑是否正确处理了增减情况。
+- 计算类规则往往需要考虑边界条件和区间判断，注意这些细节。
+- 按批次处理的规则常使用列表或队列来模拟库存状态的变化。
+- 预售锁库与释放预占涉及锁定数量管理，可抽象为一个独立模块。
+- 出入库单拆分逻辑通常从最早批次开始，考虑用循环实现。
+- 计算差异时要注意正负号的处理，确保正确反映盈亏情况。
+[C] E0 R06: 2/6  示例0条  3.8s
+[C] E0 R07: 4/6  示例0条  3.8s
+[C] E0 R08: 3/6  示例0条  3.8s
+[C] E0 R09: 5/6  示例0条  3.8s
+[C] E0 R10: 3/6  示例0条  3.8s
+[C] E0 R11: 3/6  示例0条  3.8s
+  → E0 合计 20/36
+
+[C] E1 R06: 3/6  示例0条  3.8s
+[C] E1 R07: 4/6  示例0条  3.9s
+[C] E1 R08: 4/6  示例0条  3.8s
+[C] E1 R09: 4/6  示例0条  3.9s
+[C] E1 R10: 3/6  示例0条  3.9s
+[C] E1 R11: 4/6  示例0条  3.9s
+  → E1 合计 22/36
+
+[C] E2 R06: 2/6  示例6条  4.1s
+[C] E2 R07: 4/6  示例6条  4.1s
+[C] E2 R08: 2/6  示例6条  4.1s
+[C] E2 R09: 2/6  示例6条  4.1s
+[C] E2 R10: 2/6  示例6条  4.1s
+[C] E2 R11: 2/6  示例6条  4.1s
+  → E2 合计 14/36
+
+[C] E3 R06: 0/6  示例0条  3.1s
+[C] E3 R07: 1/6  示例0条  3.0s
+[C] E3 R08: 0/6  示例0条  3.1s
+[C] E3 R09: 0/6  示例0条  3.1s
+[C] E3 R10: 0/6  示例0条  3.0s
+[C] E3 R11: 0/6  示例0条  3.1s
+  → E3 合计 1/36
+
+完成。

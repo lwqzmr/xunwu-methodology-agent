@@ -1,0 +1,130 @@
+{
+  "L13": {
+    "A1": {
+      "file": "A1_证据地图.md",
+      "sha256_16": "1bab8f890af35f67",
+      "chars": 1305,
+      "model": "deepseek-flash",
+      "completion_tokens": 2034
+    },
+    "A2": {
+      "file": "A2_事实清单.md",
+      "sha256_16": "5bccd21171adaf45",
+      "chars": 902,
+      "model": "deepseek-flash",
+      "completion_tokens": 2575
+    }
+  },
+  "B14": {
+    "A1": {
+      "file": "A1_证据地图.md",
+      "sha256_16": "1a48804ce0ce267f",
+      "chars": 1599,
+      "model": "deepseek-flash",
+      "completion_tokens": 3105
+    },
+    "A2": {
+      "file": "A2_事实清单.md",
+      "sha256_16": "7cb0f7a63e8cd530",
+      "chars": 739,
+      "model": "deepseek-flash",
+      "completion_tokens": 3013
+    }
+  },
+  "D14": {
+    "A1": {
+      "file": "A1_证据地图.md",
+      "sha256_16": "bfca0bf8254db8a4",
+      "chars": 1270,
+      "model": "deepseek-flash",
+      "completion_tokens": 3319
+    },
+    "A2": {
+      "file": "A2_事实清单.md",
+      "sha256_16": "2d6d45318ae03901",
+      "chars": 820,
+      "model": "deepseek-flash",
+      "completion_tokens": 3177
+    }
+  },
+  "Z13": {
+    "A1": {
+      "file": "A1_证据地图.md",
+      "sha256_16": "936ff208e74e84dd",
+      "chars": 1157,
+      "model": "deepseek-flash",
+      "completion_tokens": 4392
+    },
+    "A2": {
+      "file": "A2_事实清单.md",
+      "sha256_16": "bd03026790c29bf8",
+      "chars": 665,
+      "model": "deepseek-flash",
+      "completion_tokens": 3780
+    }
+  },
+  "C12": {
+    "A1": {
+      "file": "A1_证据地图.md",
+      "sha256_16": "8b0a09056f651000",
+      "chars": 1557,
+      "model": "deepseek-flash",
+      "completion_tokens": 4787
+    },
+    "A2": {
+      "file": "A2_事实清单.md",
+      "sha256_16": "77042690e39016c6",
+      "chars": 1015,
+      "model": "deepseek-flash",
+      "completion_tokens": 3826
+    }
+  },
+  "W15": {
+    "A1": {
+      "file": "A1_证据地图.md",
+      "sha256_16": "4ecb7b9880c99783",
+      "chars": 1329,
+      "model": "deepseek-flash",
+      "completion_tokens": 6593
+    },
+    "A2": {
+      "file": "A2_事实清单.md",
+      "sha256_16": "05522e5cec220456",
+      "chars": 711,
+      "model": "deepseek-flash",
+      "completion_tokens": 3933
+    }
+  },
+  "C22": {
+    "A1": {
+      "file": "A1_证据地图.md",
+      "sha256_16": "6f2a5fe8097f3e4d",
+      "chars": 1355,
+      "model": "deepseek-flash",
+      "completion_tokens": 4772
+    },
+    "A2": {
+      "file": "A2_事实清单.md",
+      "sha256_16": "24145652e8eba024",
+      "chars": 808,
+      "model": "deepseek-flash",
+      "completion_tokens": 6214
+    }
+  },
+  "K15": {
+    "A1": {
+      "file": "A1_证据地图.md",
+      "sha256_16": "5062069fc7c9b15d",
+      "chars": 1218,
+      "model": "deepseek-flash",
+      "completion_tokens": 5936
+    },
+    "A2": {
+      "file": "A2_事实清单.md",
+      "sha256_16": "3843075a938c1076",
+      "chars": 1031,
+      "model": "deepseek-flash",
+      "completion_tokens": 6233
+    }
+  }
+}

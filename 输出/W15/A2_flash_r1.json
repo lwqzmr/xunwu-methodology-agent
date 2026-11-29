@@ -1,0 +1,50 @@
+{
+  "key": "W15",
+  "arm": "A2",
+  "model": "flash",
+  "rep": 1,
+  "data": {
+    "doi": "10.1002/adfm.201500216",
+    "journal_year": {
+      "journal": "Advanced Functional Materials",
+      "year": 2015
+    },
+    "material_thickness_nm": {
+      "material": "MoS2",
+      "thickness_nm": 150
+    },
+    "layer_count": "多层(>10层)",
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {
+      "material": "Ag（顶电极）/Au（背电极）",
+      "thickness_nm": 50
+    },
+    "best_responsivity_aw": 0.3,
+    "responsivity_conditions": {
+      "wavelength_nm": 808,
+      "optical_power": "1 mW cm−2",
+      "vds_v": 0,
+      "vg_v": null
+    },
+    "zero_gate_responsivity_aw": null,
+    "response_time": {
+      "rise": "3 µs",
+      "fall": "40 µs"
+    },
+    "device_count_and_attribution": {
+      "count": 1,
+      "note": "正文始终以单数“the device”指代一个MoS2/Si异质结自驱动光电探测器（有效受光区3 mm×3 mm）；最高响应度≈300 mA W−1（即0.3 A W−1，808 nm、1 mW cm−2、0 V偏压，图5d）以及响应时间3/40 µs（零偏压、808 nm脉冲光）均属于该器件；表1中其余性能数据来自对比文献，不属本文器件；SI图S1的Ag/MoS2/Ag叠层为验证欧姆接触的对照结构。器件总数论文未报告。"
+    }
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 12021,
+  "completion_tokens": 1300,
+  "reasoning_tokens": 940,
+  "error": null,
+  "seconds": 6.9,
+  "artifact_sha": "05522e5cec220456",
+  "raw": "{\"doi\": \"10.1002/adfm.201500216\", \"journal_year\": {\"journal\": \"Advanced Functional Materials\", \"year\": 2015}, \"material_thickness_nm\": {\"material\": \"MoS2\", \"thickness_nm\": 150}, \"layer_count\": \"多层(>10层)\", \"channel_lw_um\": {\"L\": null, \"W\": null}, \"electrode\": {\"material\": \"Ag（顶电极）/Au（背电极）\", \"thickness_nm\": 50}, \"best_responsivity_aw\": 0.3, \"responsivity_conditions\": {\"wavelength_nm\": 808, \"optical_power\": \"1 mW cm−2\", \"vds_v\": 0, \"vg_v\": null}, \"zero_gate_responsivity_aw\": null, \"response_time\": {\"rise\": \"3 µs\", \"fall\": \"40 µs\"}, \"device_count_and_attribution\": {\"count\": 1, \"note\": \"正文始终以单数“the device”指代一个MoS2/Si异质结自驱动光电探测器（有效受光区3 mm×3 mm）；最高响应度≈300 mA W−1（即0.3 A W−1，808 nm、1 mW cm−2、0 V偏压，图5d）以及响应时间3/40 µs（零偏压、808 nm脉冲光）均属于该器件；表1中其余性能数据来自对比文献，不属本文器件；SI图S1的Ag/MoS2/Ag叠层为验证欧姆接触的对照结构。器件总数论文未报告。\"}}"
+}

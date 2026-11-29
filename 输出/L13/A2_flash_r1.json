@@ -1,0 +1,50 @@
+{
+  "key": "L13",
+  "arm": "A2",
+  "model": "flash",
+  "rep": 1,
+  "data": {
+    "doi": "10.1038/NNANO.2013.100",
+    "journal_year": {
+      "journal": "Nature Nanotechnology",
+      "year": 2013
+    },
+    "material_thickness_nm": {
+      "material": "单层MoS2",
+      "thickness_nm": 0.65
+    },
+    "layer_count": "单层",
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {
+      "material": "金（Au）",
+      "thickness_nm": 90
+    },
+    "best_responsivity_aw": 880,
+    "responsivity_conditions": {
+      "wavelength_nm": 561,
+      "optical_power": "150 pW（≈24 µW cm−2）",
+      "vds_v": 8,
+      "vg_v": -70
+    },
+    "zero_gate_responsivity_aw": null,
+    "response_time": {
+      "rise": "trise = 4 s（Vds = 8 V、Vg = −70 V）",
+      "fall": "tdecay = 9 s（Vds = 8 V、Vg = −70 V）；施加栅脉冲复位后下降时间小于0.6 s"
+    },
+    "device_count_and_attribution": {
+      "count": null,
+      "note": "器件总数未报告；文中出现主器件与“similar monolayer MoS2 device”（图2d）。880 A W−1的最高响应度及trise = 4 s、tdecay = 9 s的响应时间都归属于主器件（图1、3、4）；波长依赖的光谱响应（400–680 nm）归属于“相似单层MoS2器件”（图2d）"
+    }
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 7471,
+  "completion_tokens": 517,
+  "reasoning_tokens": 195,
+  "error": null,
+  "seconds": 2.4,
+  "artifact_sha": "5bccd21171adaf45",
+  "raw": "{\"doi\":\"10.1038/NNANO.2013.100\",\"journal_year\":{\"journal\":\"Nature Nanotechnology\",\"year\":2013},\"material_thickness_nm\":{\"material\":\"单层MoS2\",\"thickness_nm\":0.65},\"layer_count\":\"单层\",\"channel_lw_um\":{\"L\":null,\"W\":null},\"electrode\":{\"material\":\"金（Au）\",\"thickness_nm\":90},\"best_responsivity_aw\":880,\"responsivity_conditions\":{\"wavelength_nm\":561,\"optical_power\":\"150 pW（≈24 µW cm−2）\",\"vds_v\":8,\"vg_v\":-70},\"zero_gate_responsivity_aw\":null,\"response_time\":{\"rise\":\"trise = 4 s（Vds = 8 V、Vg = −70 V）\",\"fall\":\"tdecay = 9 s（Vds = 8 V、Vg = −70 V）；施加栅脉冲复位后下降时间小于0.6 s\"},\"device_count_and_attribution\":{\"count\":null,\"note\":\"器件总数未报告；文中出现主器件与“similar monolayer MoS2 device”（图2d）。880 A W−1的最高响应度及trise = 4 s、tdecay = 9 s的响应时间都归属于主器件（图1、3、4）；波长依赖的光谱响应（400–680 nm）归属于“相似单层MoS2器件”（图2d）\"}}"
+}

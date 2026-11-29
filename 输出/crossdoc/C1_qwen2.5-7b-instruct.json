@@ -1,0 +1,47 @@
+{
+  "model": "qwen2.5-7b-instruct",
+  "arm": "C1",
+  "result": {
+    "Z13": {
+      "best_responsivity_aw": 2200,
+      "wavelength_nm": null,
+      "layer_count": "单层"
+    },
+    "C12": {
+      "best_responsivity_aw": 12000,
+      "wavelength_nm": 630,
+      "layer_count": "多层"
+    },
+    "W15": {
+      "best_responsivity_aw": 300000,
+      "wavelength_nm": 808,
+      "layer_count": "少层/未说明"
+    },
+    "C22": {
+      "best_responsivity_aw": 703,
+      "wavelength_nm": 660,
+      "layer_count": "单层"
+    },
+    "K15": {
+      "best_responsivity_aw": 434,
+      "wavelength_nm": null,
+      "layer_count": "单层"
+    },
+    "L13": {
+      "best_responsivity_aw": 880,
+      "wavelength_nm": 561,
+      "layer_count": "单层"
+    },
+    "B14": {
+      "best_responsivity_aw": 4.8,
+      "wavelength_nm": 640,
+      "layer_count": "3到8层"
+    },
+    "D14": {
+      "best_responsivity_aw": 41800,
+      "wavelength_nm": 633,
+      "layer_count": "单层"
+    },
+    "_records": "【Z13】笔记：\n- 论文声称的最高光响应度是2200 A/W；\n- 这个数值是在真空条件下于室温下测得的；\n- 材料是一层（monolayer）。\n【C12】论文声称的最高光响应度是 12 mAW\\(^{-1}\\)；这个数值是在 630 nm 波长下测得的；材料是多层。\n【W15】最高光响应度是300 mA/W；波长为808 nm；材料层数约为150 nm。\n【C22】笔记：\n1. 论文声称的最高光响应度是 703 A/W；\n2. 这个数值是在 660 nm 波长下测得的；\n3. 材料是一层（monolayer）。\n【K15】笔记：\n- 论文声称的最高光响应度是 434 A/W；\n- 这个数值是在 -32 V 的背栅电压下测得的；\n- 材料是单层。\n【L13】最高光响应度是880 A/W；波长为561 nm；材料是一层。\n【B14】笔记：\n- 论文声称的最高光响应度是4.8 mA/W；\n- 这个数值是在640 nm波长下测得的；\n- 材料是3到8层。\n【D14】笔记：\n- 论文声称的最高光响应度是 418 mA/W；\n- 这个数值是在 633 nm 波长下测得的；\n- 材料是单层。"
+  }
+}

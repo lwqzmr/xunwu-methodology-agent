@@ -1,0 +1,43 @@
+{
+  "doi": [
+    "10.1002/adma.201301244"
+  ],
+  "journal_year": [
+    "admat",
+    "2013"
+  ],
+  "material_thickness_nm": [
+    "monolayer"
+  ],
+  "layer_count": [
+    "monolayer"
+  ],
+  "channel_lw_um": [
+    "length",
+    "width"
+  ],
+  "electrode": [
+    "Ti/Au"
+  ],
+  "best_responsivity_aw": [
+    "responsivity",
+    "A/W"
+  ],
+  "responsivity_conditions": [
+    "response",
+    "conditions"
+  ],
+  "zero_gate_responsivity_aw": [
+    "zero",
+    "gate",
+    "responsivity"
+  ],
+  "response_time": [
+    "response",
+    "time"
+  ],
+  "device_count_and_attribution": [
+    "device",
+    "count"
+  ]
+}

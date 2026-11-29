@@ -1,0 +1,30 @@
+{
+  "api": {
+    "base_url": "https://api.deepseek.com/v1/chat/completions",
+    "model": "deepseek-flash",
+    "model_alias_in_task": "deepseek-flash-1017",
+    "api_key": "",
+    "timeout": 180,
+    "max_retries": 3,
+    "_note": "密钥已删除；运行时请设置环境变量 DEEPSEEK_API_KEY"
+  },
+  "run": {
+    "temperature": 0.0,
+    "max_tokens_doc": 6000,
+    "max_tokens_enum": 5000,
+    "max_tokens_device": 10000,
+    "max_tokens_perf": 16000,
+    "max_tokens_repair": 10000,
+    "image_dpi": 200
+  },
+  "run_meta": {
+    "owner": "冉心定",
+    "literature_source": "种子清单",
+    "group": "G1 MoS₂",
+    "doc_short": "Yin2012_MoS2"
+  },
+  "paths": {
+    "ledger": "..\\05-token流水.csv",
+    "work": "_work"
+  }
+}

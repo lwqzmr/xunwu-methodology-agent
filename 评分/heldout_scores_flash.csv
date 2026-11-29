@@ -1,0 +1,115 @@
+﻿篇,臂,模型,项,结果,说明
+Z13,A0,flash,doi,PASS,gold=10.1002/adma.201301244 out=10.1002/adma.201301244
+Z13,A0,flash,journal_year,PASS,gold=adv. mater/2013 out=Adv. Mater./2013
+Z13,A0,flash,material_thickness,PASS,gold=0.75 out=CVD MoS2/0.75
+Z13,A0,flash,layer,PASS,gold=单层 out=单层
+Z13,A0,flash,electrode,FAIL,"gold=['ti', 'au']/[10, 80] out={'material': 'Ti/Au', 'thickness_nm': None}"
+Z13,A0,flash,best_responsivity,PASS,gold=2200 out=2200
+Z13,A0,flash,conditions,PASS,"gold={'wave': 532, 'power_w': None, 'vds': 1, 'vg': 100} out={'wavelength_nm': 532, 'optical_power': 'P0 = 1.3 W m−2', 'vds_v': 1, 'vg_v': None} | 波长True 偏压True"
+Z13,A0,flash,zero_gate,PASS,gold=None out=None
+Z13,A1,flash,doi,PASS,gold=10.1002/adma.201301244 out=10.1002/adma.201301244
+Z13,A1,flash,journal_year,PASS,gold=adv. mater/2013 out=Adv. Mater./2013
+Z13,A1,flash,material_thickness,PASS,gold=0.75 out=CVD MoS2 单层/0.75
+Z13,A1,flash,layer,PASS,gold=单层 out=单层
+Z13,A1,flash,electrode,PASS,"gold=['ti', 'au']/[10, 80] out={'material': 'Ti/Au（Ti 10 nm，Au 80 nm，叉指电极）', 'thickness_nm': [10.0, 80.0]}"
+Z13,A1,flash,best_responsivity,PASS,gold=2200 out=2200
+Z13,A1,flash,conditions,PASS,"gold={'wave': 532, 'power_w': None, 'vds': 1, 'vg': 100} out={'wavelength_nm': 532, 'optical_power': 'P0 = 1.3 W m−2（光斑直径约 1 mm）', 'vds_v': 1, 'vg_v': None} | 波长True 偏压True"
+Z13,A1,flash,zero_gate,PASS,gold=None out=None
+Z13,A2,flash,doi,PASS,gold=10.1002/adma.201301244 out=10.1002/adma.201301244
+Z13,A2,flash,journal_year,PASS,gold=adv. mater/2013 out=Advanced Materials/2013
+Z13,A2,flash,material_thickness,PASS,gold=0.75 out=CVD MoS2/0.75
+Z13,A2,flash,layer,PASS,gold=单层 out=单层
+Z13,A2,flash,electrode,PASS,"gold=['ti', 'au']/[10, 80] out={'material': 'Ti/Au（叉指电极，Ti 10 nm / Au 80 nm）', 'thickness_nm': [10.0, 80.0]}"
+Z13,A2,flash,best_responsivity,PASS,gold=2200 out=2200
+Z13,A2,flash,conditions,PASS,"gold={'wave': 532, 'power_w': None, 'vds': 1, 'vg': 100} out={'wavelength_nm': 532, 'optical_power': 'P0 = 1.3 W m−2（真空、室温）', 'vds_v': 1, 'vg_v': None} | 波长True 偏压True"
+Z13,A2,flash,zero_gate,PASS,gold=None out=None
+C12,A0,flash,doi,PASS,gold=10.1002/adma.201201909 out=10.1002/adma.201201909
+C12,A0,flash,journal_year,PASS,gold=adv. mater/2012 out=Advanced Materials/2012
+C12,A0,flash,material_thickness,PASS,gold=20 out=MoS2/20
+C12,A0,flash,layer,PASS,gold=多层 out=多层(>10层)
+C12,A0,flash,electrode,PASS,"gold=['au']/[300] out={'material': 'Ti/Au', 'thickness_nm': 300}"
+C12,A0,flash,conditions,FAIL,"gold={'wave': 633, 'power_w': None, 'vds': 1, 'vg': -3} out={'wavelength_nm': None, 'optical_power': None, 'vds_v': None, 'vg_v': None} | 波长False 偏压False 栅压False"
+C12,A0,flash,zero_gate,PASS,gold=None out=None
+C12,A0,flash,attribution,PASS,out=正文展示3个不同厚度器件（约60 nm、35 nm、20 nm）；最高响应度 >100 mA/W 未明确归属到具体器件；12 mA/W 的测量条件为633 nm、4–50 mW/cm2、Vds=1 V、Vgs=-3 V，但未明确其对应器件厚度。
+C12,A1,flash,doi,PASS,gold=10.1002/adma.201201909 out=10.1002/adma.201201909
+C12,A1,flash,journal_year,PASS,gold=adv. mater/2012 out=Advanced Materials/2012
+C12,A1,flash,material_thickness,PASS,gold=20 out=多层MoS2/20
+C12,A1,flash,layer,PASS,gold=多层 out=多层(>10层)
+C12,A1,flash,electrode,PASS,"gold=['au']/[300] out={'material': 'Ti/Au', 'thickness_nm': 300}"
+C12,A1,flash,conditions,PASS,"gold={'wave': 633, 'power_w': None, 'vds': 1, 'vg': -3} out={'wavelength_nm': 633, 'optical_power': '4 mWcm-2 至 50 mWcm-2（图5(c)插图拟合所用的光强范围）', 'vds_v': 1, 'vg_v': -3} | 波长True 偏压True 栅压True"
+C12,A1,flash,zero_gate,PASS,gold=None out=None
+C12,A1,flash,attribution,PASS,out=论文未给出器件总数，正文与图注中出现多个MoS2 TFT，其中均未说明是否为同一器件：图2(a)截面/AFM对应沟道厚度约60 nm的器件（50 nm ALD Al2O3栅绝缘层、300 nm Au电极）；图2(b)为沟道厚度约35 nm、栅长3.2 μm、沟道宽度11 μm的器件；正文电学特性段落描述的“代表性”器件为栅长约3 μm、宽约7 μm、MoS2沟道约20 nm。12 mAW-1的响应度由强度依赖子图（图5(c)）插图中光电流-光强线性拟合斜率得到（Vds = 1 V、Vgs = -3 V、633 nm、光强4–50 mWcm-2），属于图5光电测试所用的光晶体管，原文未明确该器件的沟道厚度与尺寸。摘要与结论中“>100 mAW-1”为宣称值，正文可见部分未给出该值的测量条件（原文相关段落在“responsivity (R) and”处截断）。
+C12,A2,flash,doi,PASS,gold=10.1002/adma.201201909 out=10.1002/adma.201201909
+C12,A2,flash,journal_year,PASS,gold=adv. mater/2012 out=Advanced Materials/2012
+C12,A2,flash,material_thickness,PASS,gold=20 out=多层MoS2/20
+C12,A2,flash,layer,PASS,gold=多层 out=多层(>10层)
+C12,A2,flash,electrode,PASS,"gold=['au']/[300] out={'material': 'Au', 'thickness_nm': 300}"
+C12,A2,flash,conditions,FAIL,"gold={'wave': 633, 'power_w': None, 'vds': 1, 'vg': -3} out={'wavelength_nm': None, 'optical_power': None, 'vds_v': None, 'vg_v': None} | 波长False 偏压False 栅压False"
+C12,A2,flash,zero_gate,PASS,gold=None out=None
+C12,A2,flash,attribution,PASS,out=论文未报告器件总数，只涉及多个厚度或尺寸不同的多层MoS2 TFT/光晶体管：包括栅长约3 μm、宽约7 μm、MoS2厚约20 nm的代表性器件（图2(c)-(d)）；栅长3.2 μm、MoS2宽11 μm、厚约35 nm的器件（图2(b)）；以及厚约60 nm的器件（图2(a)）。最高响应度>100 mA W−1归属于多层MoS2光晶体管总体，未指明具体器件，也未给出测量条件；约12 mA W−1归属于图5(c)插图线性拟合所用的器件（633 nm、4–50 mW cm−2、Vds=1 V、Vgs=−3 V），该器件编号未报告。
+W15,A0,flash,doi,PASS,gold=10.1002/adfm.201500216 out=10.1002/adfm.201500216
+W15,A0,flash,journal_year,PASS,gold=adv. funct. mater/2015 out=Advanced Functional Materials/2015
+W15,A0,flash,material_thickness,PASS,gold=150 out=MoS2/150
+W15,A0,flash,electrode,PASS,"gold=['ag', 'au']/[50, 50] out={'material': 'Ag（顶电极）/ Au（背电极）', 'thickness_nm': 50}"
+W15,A0,flash,best_responsivity,PASS,gold=0.3 out=0.3
+W15,A0,flash,conditions,PASS,"gold={'wave': 808, 'power_w': None, 'vds': 0, 'vg': None} out={'wavelength_nm': 808, 'optical_power': '1 mW cm−2（光强）；零偏压', 'vds_v': 0, 'vg_v': None} | 波长True 偏压True"
+W15,A0,flash,zero_gate,FAIL,gold=0.3 out=None
+W15,A0,flash,response_time,PASS,"gold=3e-06/4e-05s out={'rise': '3 µs', 'fall': '40 µs'}"
+W15,A1,flash,doi,PASS,gold=10.1002/adfm.201500216 out=10.1002/adfm.201500216
+W15,A1,flash,journal_year,PASS,gold=adv. funct. mater/2015 out=Advanced Functional Materials/2015
+W15,A1,flash,material_thickness,PASS,"gold=150 out=MoS2 (sputter-deposited, vertically standing layered film)/150"
+W15,A1,flash,electrode,PASS,"gold=['ag', 'au']/[50, 50] out={'material': 'Ag top contact / Au back contact', 'thickness_nm': 50}"
+W15,A1,flash,best_responsivity,PASS,gold=0.3 out=0.3
+W15,A1,flash,conditions,PASS,"gold={'wave': 808, 'power_w': None, 'vds': 0, 'vg': None} out={'wavelength_nm': 808, 'optical_power': '1 mW cm−2', 'vds_v': 0, 'vg_v': None} | 波长True 偏压True"
+W15,A1,flash,zero_gate,PASS,gold=0.3 out=0.3
+W15,A1,flash,response_time,PASS,"gold=3e-06/4e-05s out={'rise': '3 µs', 'fall': '40 µs'}"
+W15,A2,flash,doi,PASS,gold=10.1002/adfm.201500216 out=10.1002/adfm.201500216
+W15,A2,flash,journal_year,PASS,gold=adv. funct. mater/2015 out=Advanced Functional Materials/2015
+W15,A2,flash,material_thickness,PASS,gold=150 out=MoS2/150
+W15,A2,flash,electrode,PASS,"gold=['ag', 'au']/[50, 50] out={'material': 'Ag（顶电极）/Au（背电极）', 'thickness_nm': 50}"
+W15,A2,flash,best_responsivity,PASS,gold=0.3 out=0.3
+W15,A2,flash,conditions,PASS,"gold={'wave': 808, 'power_w': None, 'vds': 0, 'vg': None} out={'wavelength_nm': 808, 'optical_power': '1 mW cm−2', 'vds_v': 0, 'vg_v': None} | 波长True 偏压True"
+W15,A2,flash,zero_gate,FAIL,gold=0.3 out=None
+W15,A2,flash,response_time,PASS,"gold=3e-06/4e-05s out={'rise': '3 µs', 'fall': '40 µs'}"
+C22,A0,flash,doi,PASS,gold=10.1007/s40843-021-1955-0 out=10.1007/s40843-021-1955-0
+C22,A0,flash,journal_year,PASS,gold=sci china mater/2022 out=Science China Materials/2022
+C22,A0,flash,material_thickness,PASS,gold=0.8 out=MoS2/0.8
+C22,A0,flash,layer,PASS,gold=单层 out=单层
+C22,A0,flash,best_responsivity,PASS,gold=703 out=703
+C22,A0,flash,conditions,PASS,"gold={'wave': 440, 'power_w': None, 'vds': -15, 'vg': None} out={'wavelength_nm': 440, 'optical_power': None, 'vds_v': -15, 'vg_v': None} | 波长True 偏压True"
+C22,A0,flash,zero_gate,FAIL,gold=0.0084 out=None
+C22,A0,flash,response_time,PASS,"gold=0.86/0.46s out={'rise': '0.86 s', 'fall': '0.46 s'}"
+C22,A1,flash,doi,PASS,gold=10.1007/s40843-021-1955-0 out=10.1007/s40843-021-1955-0
+C22,A1,flash,journal_year,PASS,gold=sci china mater/2022 out=Sci China Mater/2022
+C22,A1,flash,material_thickness,PASS,gold=0.8 out=单层 MoS2/0.8
+C22,A1,flash,layer,PASS,gold=单层 out=单层
+C22,A1,flash,best_responsivity,PASS,gold=703 out=703
+C22,A1,flash,conditions,FAIL,"gold={'wave': 440, 'power_w': None, 'vds': -15, 'vg': None} out={'wavelength_nm': None, 'optical_power': None, 'vds_v': -15, 'vg_v': None} | 波长False 偏压True"
+C22,A1,flash,zero_gate,PASS,gold=0.0084 out=0.0084
+C22,A1,flash,response_time,PASS,"gold=0.86/0.46s out={'rise': '0.86 s', 'fall': '0.46 s'}"
+C22,A2,flash,doi,PASS,gold=10.1007/s40843-021-1955-0 out=10.1007/s40843-021-1955-0
+C22,A2,flash,journal_year,PASS,gold=sci china mater/2022 out=Science China Materials/2022
+C22,A2,flash,material_thickness,PASS,gold=0.8 out=MoS2/0.8
+C22,A2,flash,layer,PASS,gold=单层 out=单层
+C22,A2,flash,best_responsivity,PASS,gold=703 out=703
+C22,A2,flash,conditions,PASS,"gold={'wave': 440, 'power_w': None, 'vds': -15, 'vg': None} out={'wavelength_nm': 440, 'optical_power': None, 'vds_v': -15, 'vg_v': None} | 波长True 偏压True"
+C22,A2,flash,zero_gate,FAIL,gold=0.0084 out=None
+C22,A2,flash,response_time,PASS,"gold=0.86/0.46s out={'rise': '0.86 s', 'fall': '0.46 s'}"
+K15,A0,flash,doi,PASS,gold=10.1021/acs.nanolett.5b02559 out=10.1021/acs.nanolett.5b02559
+K15,A0,flash,journal_year,PASS,gold=nano lett/2015 out=Nano Letters/2015
+K15,A0,flash,layer,PASS,gold=单层 out=单层
+K15,A0,flash,best_responsivity,PASS,gold=50000 out=50000
+K15,A0,flash,conditions,FAIL,"gold={'wave': 635, 'power_w': None, 'vds': 5, 'vg': 0} out={'wavelength_nm': 635, 'optical_power': 'lowest powers（脉冲激光 1 Hz 重复频率，功率依赖曲线中的最低光强端）', 'vds_v': 5, 'vg_v': None} | 波长True 偏压True 栅压False"
+K15,A0,flash,zero_gate,PASS,gold=10000 out=10000
+K15,A1,flash,doi,PASS,gold=10.1021/acs.nanolett.5b02559 out=10.1021/acs.nanolett.5b02559
+K15,A1,flash,journal_year,PASS,gold=nano lett/2015 out=Nano Letters/2015
+K15,A1,flash,layer,PASS,gold=单层 out=单层
+K15,A1,flash,best_responsivity,PASS,gold=50000 out=50000
+K15,A1,flash,conditions,FAIL,"gold={'wave': 635, 'power_w': None, 'vds': 5, 'vg': 0} out={'wavelength_nm': 635, 'optical_power': 'lowest powers（最低可测光强，脉冲激光1 Hz）', 'vds_v': 5, 'vg_v': None} | 波长True 偏压True 栅压False"
+K15,A1,flash,zero_gate,PASS,gold=10000 out=10000
+K15,A2,flash,doi,PASS,gold=10.1021/acs.nanolett.5b02559 out=10.1021/acs.nanolett.5b02559
+K15,A2,flash,journal_year,PASS,gold=nano lett/2015 out=Nano Letters/2015
+K15,A2,flash,layer,PASS,gold=单层 out=单层
+K15,A2,flash,best_responsivity,PASS,gold=50000 out=50000
+K15,A2,flash,conditions,FAIL,"gold={'wave': 635, 'power_w': None, 'vds': 5, 'vg': 0} out={'wavelength_nm': 635, 'optical_power': 'lowest powers（原文：for lowest powers，具体数值未报告）', 'vds_v': 5, 'vg_v': None} | 波长True 偏压True 栅压False"
+K15,A2,flash,zero_gate,PASS,gold=10000 out=10000

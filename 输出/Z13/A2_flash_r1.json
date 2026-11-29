@@ -1,0 +1,50 @@
+{
+  "key": "Z13",
+  "arm": "A2",
+  "model": "flash",
+  "rep": 1,
+  "data": {
+    "doi": "10.1002/adma.201301244",
+    "journal_year": {
+      "journal": "Advanced Materials",
+      "year": 2013
+    },
+    "material_thickness_nm": {
+      "material": "CVD MoS2",
+      "thickness_nm": 0.75
+    },
+    "layer_count": "单层",
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {
+      "material": "Ti/Au（叉指电极，Ti 10 nm / Au 80 nm）",
+      "thickness_nm": null
+    },
+    "best_responsivity_aw": 2200,
+    "responsivity_conditions": {
+      "wavelength_nm": 532,
+      "optical_power": "P0 = 1.3 W m−2（真空、室温）",
+      "vds_v": 1,
+      "vg_v": null
+    },
+    "zero_gate_responsivity_aw": null,
+    "response_time": {
+      "rise": null,
+      "fall": "τair ≈ 3 s（大气）；τvacuum ≈ 500 s（真空）"
+    },
+    "device_count_and_attribution": {
+      "count": null,
+      "note": "论文未报告器件数量或器件编号/统计，仅描述一个 CVD MoS2 单层背栅光晶体管（同一器件在空气中与真空/激光清洁后对比测量）；最高响应度（>2200 A/W）归属于该器件在真空、激光清洁后的测量（Vg−Vth = 100 V，Vds = 1 V，532 nm，P0 = 1.3 W m−2），同条件下空气中约为 780 A/W。"
+    }
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 9127,
+  "completion_tokens": 1005,
+  "reasoning_tokens": 642,
+  "error": null,
+  "seconds": 5.0,
+  "artifact_sha": "bd03026790c29bf8",
+  "raw": "{\n  \"doi\": \"10.1002/adma.201301244\",\n  \"journal_year\": {\"journal\": \"Advanced Materials\", \"year\": 2013},\n  \"material_thickness_nm\": {\"material\": \"CVD MoS2\", \"thickness_nm\": 0.75},\n  \"layer_count\": \"单层\",\n  \"channel_lw_um\": {\"L\": null, \"W\": null},\n  \"electrode\": {\"material\": \"Ti/Au（叉指电极，Ti 10 nm / Au 80 nm）\", \"thickness_nm\": null},\n  \"best_responsivity_aw\": 2200,\n  \"responsivity_conditions\": {\"wavelength_nm\": 532, \"optical_power\": \"P0 = 1.3 W m−2（真空、室温）\", \"vds_v\": 1, \"vg_v\": null},\n  \"zero_gate_responsivity_aw\": null,\n  \"response_time\": {\"rise\": null, \"fall\": \"τair ≈ 3 s（大气）；τvacuum ≈ 500 s（真空）\"},\n  \"device_count_and_attribution\": {\"count\": null, \"note\": \"论文未报告器件数量或器件编号/统计，仅描述一个 CVD MoS2 单层背栅光晶体管（同一器件在空气中与真空/激光清洁后对比测量）；最高响应度（>2200 A/W）归属于该器件在真空、激光清洁后的测量（Vg−Vth = 100 V，Vds = 1 V，532 nm，P0 = 1.3 W m−2），同条件下空气中约为 780 A/W。\"}\n}"
+}

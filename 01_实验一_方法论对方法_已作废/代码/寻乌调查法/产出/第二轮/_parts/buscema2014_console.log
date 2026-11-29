@@ -1,0 +1,72 @@
+==============================================================================
+[RUN START] 2026-11-29 11:43:54  version=v11
+[ARGV] run.py --version 11 --main C:\Users\lwqzmr\Desktop\作业类\agent实践作业\寻乌调查\寻乌调查法\调查对象\评测集\2014_Buscema_NanoLett\论文_正式版.pdf --out C:\Users\lwqzmr\Desktop\作业类\agent实践作业\寻乌调查\寻乌调查法\产出\第二轮\_parts\buscema2014.xlsx --doc-short Buscema2014_NanoLett --group G3 窄带隙与半金属 --owner 冉心定 --source 种子清单 --work-sub round2\buscema2014 --ledger C:\Users\lwqzmr\Desktop\作业类\agent实践作业\寻乌调查\寻乌调查法\产出\第二轮\_parts\buscema2014_ledger.csv --image auto --image-pages 4 --si C:\Users\lwqzmr\Desktop\作业类\agent实践作业\寻乌调查\寻乌调查法\调查对象\评测集\2014_Buscema_NanoLett\补充材料_SI.pdf
+[CWD] C:\Users\lwqzmr\Desktop\作业类\agent实践作业\寻乌调查\寻乌调查法\产出\agent
+==============================================================================
+模型：deepseek-flash（任务书称 deepseek-flash-1017）
+解析：主文 6 页 28515 字符 / SI 11 页 11281 字符（解析器 PyMuPDF Python）
+图注：主文 4 条 / SI 8 条；PDF 内嵌图 5 + 8 个（不会自动进上下文，需渲染）
+
+[STAGE] S3-doc：抽文献表（p1–p2 + SI 封面）
+[CALL] v11_doc                  start  model=deepseek-flash max_tokens=6000 images=0 chars=13925
+[CALL] v11_doc                  done   4.7s in=4465 out=1042 finish=stop
+
+[STAGE] S3-enum：器件枚举（先枚举、后抽字段）
+[CALL] v11_enum                 start  model=deepseek-flash max_tokens=5000 images=0 chars=46186
+[CALL] v11_enum                 done   8.5s in=14260 out=1707 finish=stop
+器件枚举：6 个 -> ['D01', 'D02', 'D03', 'D04', 'D05', 'D06']
+
+[STAGE] S3-device：逐器件抽字段（全量包 46186 字符）
+[CALL] v11_device               start  model=deepseek-flash max_tokens=10000 images=0 chars=46186
+[CALL] v11_device               done   12.6s in=15386 out=3264 finish=stop
+
+[STAGE] S3-perf：抽性能表（一条条件一行）
+[CALL] v11_perf                 start  model=deepseek-flash max_tokens=16000 images=0 chars=46186
+[CALL] v11_perf                 done   45.0s in=15346 out=11430 finish=stop
+
+[STAGE] S4-repair：按校验问题回修（禁止跨行复制）
+[CALL] v11_repair_perf_r1       start  model=deepseek-flash max_tokens=10000 images=0 chars=5087
+[CALL] v11_repair_perf_r1       done   21.3s in=3059 out=5415 finish=stop
+[CALL] v11_repair_perf_r2       start  model=deepseek-flash max_tokens=10000 images=0 chars=4797
+[CALL] v11_repair_perf_r2       done   28.4s in=2871 out=6591 finish=stop
+
+[STAGE] S5-image：按图注页渲染图读图实测（通用轴/标注读取）
+[CALL] v11_image_p2             start  model=deepseek-flash max_tokens=4000 images=1 chars=0
+[CALL] v11_image_p2             done   8.8s in=1375 out=2032 finish=stop
+读图 p2：[{"target": "图1包含的图幅清单", "value": "4幅：Figure 1a 光学显微照片；Figure 1b AFM形貌图；Figure 1c 拉曼光谱；Figure 1d 器件与测量电路示意图", "unit": null, "axis_note": "只有1c有坐标轴；1b有高度色标（0–108 nm）；1a和1d没有坐标轴", "confidence": "高"}, {"target": "Figure 1a 横轴/纵轴物理量", "value": "无坐标轴（光学图像，只含比例尺 3 μm）", "unit": null, "axis_note": "无轴，因此不涉及线性或对数", "confidence": "高"}, {"target": "Figure 1b 横轴/纵轴物理量", "value": "无坐标轴；高度由色标表示（0 nm 至 108 nm），比例尺 3 μm", "unit": "nm", "axis_note": "高度色标为连续灰度/彩色映射，属于线性映射，但图上未标注“linear”", "confidence": "高"}, {"target": "Figure 1c 横轴物理量与范围", "value": "Raman shift（拉曼位移），刻度 300 至 600", "unit": "cm^-1", "axis_not
+[CALL] v11_image_p3             start  model=deepseek-flash max_tokens=4000 images=1 chars=0
+[CALL] v11_image_p3             done   18.4s in=1375 out=4000 finish=length
+[WARN] v11_image_p3 被 max_tokens 截断（4000）
+[WARN] v11_image_p3 空响应，放宽到 7200 重试
+[CALL] v11_image_p3             done   49.8s in=1375 out=7200 finish=length
+[WARN] v11_image_p3 被 max_tokens 截断（7200）
+读图 p3：[]
+[CALL] v11_image_p4             start  model=deepseek-flash max_tokens=4000 images=1 chars=0
+[CALL] v11_image_p4             done   18.7s in=1379 out=4000 finish=length
+[WARN] v11_image_p4 被 max_tokens 截断（4000）
+[WARN] v11_image_p4 空响应，放宽到 7200 重试
+[CALL] v11_image_p4             done   43.1s in=1379 out=7200 finish=length
+[WARN] v11_image_p4 被 max_tokens 截断（7200）
+[WARN] v11_image_p4 空响应，放宽到 12960 重试
+[CALL] v11_image_p4             done   90.3s in=1379 out=11402 finish=stop
+读图 p4：[{"target": "Figure 3a 横轴物理量", "value": "t", "unit": "ms", "axis_note": "线性；可见刻度0、20、40、60、80 ms，右端未标", "confidence": "高"}, {"target": "Figure 3a 纵轴物理量", "value": "I_ph", "unit": "nA", "axis_note": "线性；可见标注0、0.2、0.4、0.6、0.8 nA", "confidence": "高"}, {"target": "Figure 3a 图例波长1", "value": "640", "unit": "nm", "axis_note": "曲线图例直接标注", "confidence": "高"}, {"target": "Figure 3a 图例波长2", "value": "808", "unit": "nm", "axis_note": "曲线图例直接标注", "confidence": "高"}, {"target": "Figure 3a 图例波长3", "value": "940", "unit": "nm", "axis_note": "曲线图例直接标注", "confidence": "高"}, {"target": "Figure 3a 光功率 P_d", "val
+
+[STAGE] S6-write：写 xlsx 三表 -> C:\Users\lwqzmr\Desktop\作业类\agent实践作业\寻乌调查\寻乌调查法\产出\第二轮\_parts\buscema2014.xlsx
+
+=== v11 结果 ===
+行数：文献 1 / 器件 6 / 性能 4；校验问题 5 条
+  DOI                10.1021/nl5008085
+  期刊                 Nano Lett.（原文另见 pubs.acs.org/NanoLett）
+  年份                 2014
+  第一作者               Michele Buscema
+  层数                 多层(>10层)
+  厚度_nm              8
+  沟道L_μm             未获取（文中没有）
+  沟道W_μm             未获取（文中没有）
+  响应度行               [('D01-P01', 0.0048, 0)]
+  上升时间_μs            [1000, 1000]
+token：{"calls": 12, "prompt_tokens": 63649, "completion_tokens": 65283, "total_tokens": 128932}
+输出：C:\Users\lwqzmr\Desktop\作业类\agent实践作业\寻乌调查\寻乌调查法\产出\第二轮\_parts\buscema2014.xlsx
+[LOG] C:\Users\lwqzmr\Desktop\作业类\agent实践作业\寻乌调查\寻乌调查法\产出\agent\_logs\run_v11_20261129_114354.log
+
+[RUN END] 2026-11-29 11:48:26

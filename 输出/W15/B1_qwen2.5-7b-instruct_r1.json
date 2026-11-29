@@ -1,0 +1,85 @@
+{
+  "model": "qwen2.5-7b-instruct",
+  "arm": "B1",
+  "key": "W15",
+  "data": {
+    "doi": "10.1002/adfm.201500216",
+    "journal_year": {
+      "journal": "Adv. Funct. Mater.",
+      "year": 2015
+    },
+    "material_thickness_nm": {
+      "material": "MoS2",
+      "thickness_nm": 150
+    },
+    "layer_count": "多层(>10层)",
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {
+      "material": "Au",
+      "thickness_nm": 50
+    },
+    "best_responsivity_aw": null,
+    "responsivity_conditions": {
+      "wavelength_nm": null,
+      "optical_power": "1 mW cm −2 ",
+      "vds_v": null,
+      "vg_v": null
+    },
+    "zero_gate_responsivity_aw": null,
+    "response_time": {
+      "rise": "3 µs",
+      "fall": "40 µs"
+    },
+    "device_count_and_attribution": {
+      "count": 1,
+      "note": "论文中描述了一个独立的MoS2/Si异质结光电探测器，性能数据均归属于此器件。"
+    }
+  },
+  "_parts": {
+    "doi": {
+      "doi": "10.1002/adfm.201500216"
+    },
+    "journal_year": {
+      "journal": "Adv. Funct. Mater.",
+      "year": 2015
+    },
+    "material_thickness_nm": {
+      "material": "MoS2",
+      "thickness_nm": 150
+    },
+    "layer_count": {
+      "layer_count": "多层(>10层)"
+    },
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {
+      "material": "Au",
+      "thickness_nm": 50
+    },
+    "best_responsivity_aw": {
+      "best_responsivity_aw": null
+    },
+    "responsivity_conditions": {
+      "wavelength_nm": null,
+      "optical_power": "1 mW cm −2 ",
+      "vds_v": null,
+      "vg_v": null
+    },
+    "zero_gate_responsivity_aw": {
+      "zero_gate_responsivity_aw": null
+    },
+    "response_time": {
+      "rise": "3 µs",
+      "fall": "40 µs"
+    },
+    "device_count_and_attribution": {
+      "count": 1,
+      "note": "论文中描述了一个独立的MoS2/Si异质结光电探测器，性能数据均归属于此器件。"
+    }
+  }
+}

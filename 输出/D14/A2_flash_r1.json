@@ -1,0 +1,50 @@
+{
+  "key": "D14",
+  "arm": "A2",
+  "model": "flash",
+  "rep": 1,
+  "data": {
+    "doi": "10.1021/nn5027388",
+    "journal_year": {
+      "journal": "ACS Nano",
+      "year": 2014
+    },
+    "material_thickness_nm": {
+      "material": "黑磷/单层MoS2异质结（黑磷11 nm，MoS2 0.9 nm）",
+      "thickness_nm": 11
+    },
+    "layer_count": "未说明",
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {
+      "material": "Ni/Au（20/60 nm）",
+      "thickness_nm": null
+    },
+    "best_responsivity_aw": 3.54,
+    "responsivity_conditions": {
+      "wavelength_nm": 633,
+      "optical_power": "1 μW",
+      "vds_v": 2,
+      "vg_v": null
+    },
+    "zero_gate_responsivity_aw": null,
+    "response_time": {
+      "rise": null,
+      "fall": null
+    },
+    "device_count_and_attribution": {
+      "count": null,
+      "note": "总器件数未报告；SI称多个器件可重复并展示两个不同器件（Fig. S1a,b）；正文主要电/光结果来自Fig. 1c所示特定器件；最高响应度3.54 A/W来自SI S3所述一个特定器件；光电流mapping使用另一较大结区器件（黑磷22 nm）。"
+    }
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 10754,
+  "completion_tokens": 7055,
+  "reasoning_tokens": 6741,
+  "error": null,
+  "seconds": 32.6,
+  "artifact_sha": "2d6d45318ae03901",
+  "raw": "{\n  \"doi\": \"10.1021/nn5027388\",\n  \"journal_year\": {\"journal\": \"ACS Nano\", \"year\": 2014},\n  \"material_thickness_nm\": {\"material\": \"黑磷/单层MoS2异质结（黑磷11 nm，MoS2 0.9 nm）\", \"thickness_nm\": 11},\n  \"layer_count\": \"未说明\",\n  \"channel_lw_um\": {\"L\": null, \"W\": null},\n  \"electrode\": {\"material\": \"Ni/Au（20/60 nm）\", \"thickness_nm\": null},\n  \"best_responsivity_aw\": 3.54,\n  \"responsivity_conditions\": {\"wavelength_nm\": 633, \"optical_power\": \"1 μW\", \"vds_v\": 2, \"vg_v\": null},\n  \"zero_gate_responsivity_aw\": null,\n  \"response_time\": {\"rise\": null, \"fall\": null},\n  \"device_count_and_attribution\": {\"count\": null, \"note\": \"总器件数未报告；SI称多个器件可重复并展示两个不同器件（Fig. S1a,b）；正文主要电/光结果来自Fig. 1c所示特定器件；最高响应度3.54 A/W来自SI S3所述一个特定器件；光电流mapping使用另一较大结区器件（黑磷22 nm）。\"}\n}"
+}

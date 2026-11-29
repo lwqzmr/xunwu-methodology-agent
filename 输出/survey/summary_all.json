@@ -1,0 +1,223 @@
+{
+  "summary": {
+    "Q": {
+      "n": 6,
+      "arms": {
+        "A0": {
+          "n": 6,
+          "mean": 0.8958,
+          "cov_mean": null,
+          "cov_full": null
+        },
+        "A1": {
+          "n": 6,
+          "mean": 0.625,
+          "cov_mean": 0.9208,
+          "cov_full": "4/6"
+        },
+        "A2": {
+          "n": 6,
+          "mean": 0.8542,
+          "cov_mean": 0.9208,
+          "cov_full": "4/6"
+        }
+      }
+    },
+    "R": {
+      "n": 6,
+      "arms": {
+        "A0": {
+          "n": 6,
+          "mean": 0.5647,
+          "cov_mean": null,
+          "cov_full": null
+        },
+        "A1": {
+          "n": 6,
+          "mean": 0.7158,
+          "cov_mean": null,
+          "cov_full": null
+        },
+        "A2": {
+          "n": 6,
+          "mean": 0.8928,
+          "cov_mean": null,
+          "cov_full": null
+        },
+        "A3": {
+          "n": 6,
+          "mean": 0.7285,
+          "cov_mean": null,
+          "cov_full": null
+        },
+        "A4": {
+          "n": 6,
+          "mean": 1.0,
+          "cov_mean": 0.6737,
+          "cov_full": "1/6"
+        }
+      }
+    },
+    "C": {
+      "n": 16,
+      "arms": {
+        "A0": {
+          "n": 16,
+          "mean": 0.0156,
+          "cov_mean": null,
+          "cov_full": null
+        },
+        "A1": {
+          "n": 16,
+          "mean": 0.0484,
+          "cov_mean": 0.9688,
+          "cov_full": "13/16"
+        },
+        "A2": {
+          "n": 16,
+          "mean": 0.8841,
+          "cov_mean": 0.9688,
+          "cov_full": "13/16"
+        },
+        "A3": {
+          "n": 16,
+          "mean": 0.4361,
+          "cov_mean": 0.9688,
+          "cov_full": "13/16"
+        },
+        "A4": {
+          "n": 16,
+          "mean": 1.0,
+          "cov_mean": 1.0,
+          "cov_full": "16/16"
+        }
+      }
+    },
+    "G": {
+      "n": 6,
+      "arms": {
+        "A0": {
+          "n": 6,
+          "mean": 0.0,
+          "cov_mean": null,
+          "cov_full": null
+        },
+        "A1": {
+          "n": 6,
+          "mean": 0.0555,
+          "cov_mean": null,
+          "cov_full": null
+        },
+        "A2": {
+          "n": 6,
+          "mean": 0.5557,
+          "cov_mean": null,
+          "cov_full": null
+        },
+        "A3": {
+          "n": 6,
+          "mean": 0.0555,
+          "cov_mean": 1.0,
+          "cov_full": "6/6"
+        },
+        "A4": {
+          "n": 6,
+          "mean": 0.4998,
+          "cov_mean": 0.9667,
+          "cov_full": "5/6"
+        }
+      }
+    },
+    "H": {
+      "n": 8,
+      "arms": {
+        "A0": {
+          "n": 8,
+          "mean": 0.825,
+          "cov_mean": null,
+          "cov_full": null
+        },
+        "A1": {
+          "n": 8,
+          "mean": 0.675,
+          "cov_mean": 0.9406,
+          "cov_full": "6/8"
+        },
+        "A2": {
+          "n": 8,
+          "mean": 0.9625,
+          "cov_mean": 0.9406,
+          "cov_full": "6/8"
+        }
+      }
+    }
+  },
+  "tests": [
+    {
+      "fam": "C",
+      "a": "A0",
+      "b": "A2",
+      "n": 16,
+      "a_full": 0,
+      "b_full": 13,
+      "b_only": 0,
+      "a_only": 13,
+      "p": 0.0002
+    },
+    {
+      "fam": "C",
+      "a": "A1",
+      "b": "A2",
+      "n": 16,
+      "a_full": 0,
+      "b_full": 13,
+      "b_only": 0,
+      "a_only": 13,
+      "p": 0.0002
+    },
+    {
+      "fam": "C",
+      "a": "A2",
+      "b": "A4",
+      "n": 16,
+      "a_full": 13,
+      "b_full": 16,
+      "b_only": 0,
+      "a_only": 3,
+      "p": 0.25
+    },
+    {
+      "fam": "C",
+      "a": "A3",
+      "b": "A2",
+      "n": 16,
+      "a_full": 0,
+      "b_full": 13,
+      "b_only": 0,
+      "a_only": 13,
+      "p": 0.0002
+    },
+    {
+      "fam": "Q",
+      "a": "A0",
+      "b": "A2",
+      "n": 6,
+      "a_full": 3,
+      "b_full": 3,
+      "b_only": 3,
+      "a_only": 3,
+      "p": 1.0
+    },
+    {
+      "fam": "R",
+      "a": "A0",
+      "b": "A2",
+      "n": 6,
+      "a_full": 0,
+      "b_full": 4,
+      "b_only": 0,
+      "a_only": 4,
+      "p": 0.125
+    }
+  ]
+}

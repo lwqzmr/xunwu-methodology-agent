@@ -1,0 +1,42 @@
+{
+  "model": "qwen2.5-7b-instruct",
+  "arm": "B0",
+  "key": "W15",
+  "data": {
+    "doi": "10.1002/adfm.201500216",
+    "journal_year": {
+      "journal": "Advanced Functional Materials",
+      "year": 2015
+    },
+    "material_thickness_nm": {
+      "material": "MoS2",
+      "thickness_nm": 150
+    },
+    "layer_count": "多层(>10层)",
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {
+      "material": "Ag (顶部), Au (底部)",
+      "thickness_nm": null
+    },
+    "best_responsivity_aw": 300,
+    "responsivity_conditions": {
+      "wavelength_nm": 820,
+      "optical_power": "1 mW cm-2",
+      "vds_v": 0,
+      "vg_v": null
+    },
+    "zero_gate_responsivity_aw": 300,
+    "response_time": {
+      "rise": "3 µs",
+      "fall": "40 µs"
+    },
+    "device_count_and_attribution": {
+      "count": 1,
+      "note": "所有性能数据均来自同一器件"
+    }
+  },
+  "_raw": null
+}

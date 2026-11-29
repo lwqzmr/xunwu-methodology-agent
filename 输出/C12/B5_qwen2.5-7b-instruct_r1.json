@@ -1,0 +1,74 @@
+{
+  "model": "qwen2.5-7b-instruct",
+  "arm": "B5",
+  "key": "C12",
+  "data": {
+    "doi": "10.1002/adma.201201909",
+    "journal_year": {
+      "journal": "Adv. Mater.",
+      "year": 2012
+    },
+    "material_thickness_nm": {
+      "material": "MoS2",
+      "thickness_nm": 40
+    },
+    "layer_count": "单层 / 多层(>10层)",
+    "channel_lw_um": {},
+    "electrode": {
+      "material": "Au",
+      "thickness_nm": 300
+    },
+    "best_responsivity_aw": null,
+    "responsivity_conditions": {},
+    "zero_gate_responsivity_aw": {},
+    "response_time": {
+      "rise": null,
+      "fall": null
+    },
+    "device_count_and_attribution": {}
+  },
+  "_parts": {
+    "doi": {
+      "doi": "10.1002/adma.201201909"
+    },
+    "journal_year": {
+      "journal": "Adv. Mater.",
+      "year": 2012
+    },
+    "material_thickness_nm": {
+      "material": "MoS2",
+      "thickness_nm": 40
+    },
+    "layer_count": {
+      "layer_count": "单层 / 多层(>10层)"
+    },
+    "channel_lw_um": {},
+    "electrode": {
+      "material": "Au",
+      "thickness_nm": 300
+    },
+    "best_responsivity_aw": {
+      "best_responsivity_aw": null
+    },
+    "responsivity_conditions": {},
+    "zero_gate_responsivity_aw": {},
+    "response_time": {
+      "rise": null,
+      "fall": null
+    },
+    "device_count_and_attribution": {}
+  },
+  "_stat": {
+    "doi": 4,
+    "journal_year": 7,
+    "material_thickness_nm": 10,
+    "layer_count": 5,
+    "channel_lw_um": 0,
+    "electrode": 9,
+    "best_responsivity_aw": 5,
+    "responsivity_conditions": 13,
+    "zero_gate_responsivity_aw": 0,
+    "response_time": 5,
+    "device_count_and_attribution": 0
+  }
+}

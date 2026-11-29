@@ -1,0 +1,70 @@
+==============================================================================
+[RUN START] 2026-11-29 11:39:14  version=v11
+[ARGV] run.py --version 11 --main C:\Users\lwqzmr\Desktop\作业类\agent实践作业\寻乌调查\寻乌调查法\调查对象\评测集\2013_LopezSanchez_NatNano\论文_正式版.pdf --out C:\Users\lwqzmr\Desktop\作业类\agent实践作业\寻乌调查\寻乌调查法\产出\第二轮\_parts\lopez2013.xlsx --doc-short Lopez2013_NatNano --group G1 MoS₂ --owner 冉心定 --source 种子清单 --work-sub round2\lopez2013 --ledger C:\Users\lwqzmr\Desktop\作业类\agent实践作业\寻乌调查\寻乌调查法\产出\第二轮\_parts\lopez2013_ledger.csv --image auto --image-pages 4
+[CWD] C:\Users\lwqzmr\Desktop\作业类\agent实践作业\寻乌调查\寻乌调查法\产出\agent
+==============================================================================
+模型：deepseek-flash（任务书称 deepseek-flash-1017）
+解析：主文 5 页 30035 字符 / SI 0 页 0 字符（解析器 PyMuPDF Python）
+图注：主文 4 条 / SI 0 条；PDF 内嵌图 6 + 0 个（不会自动进上下文，需渲染）
+
+[STAGE] S3-doc：抽文献表（p1–p2 + SI 封面）
+[CALL] v11_doc                  start  model=deepseek-flash max_tokens=6000 images=0 chars=17108
+[CALL] v11_doc                  done   8.3s in=5280 out=1623 finish=stop
+
+[STAGE] S3-enum：器件枚举（先枚举、后抽字段）
+[CALL] v11_enum                 start  model=deepseek-flash max_tokens=5000 images=0 chars=33811
+[CALL] v11_enum                 done   8.2s in=9946 out=1416 finish=stop
+器件枚举：2 个 -> ['D01', 'D02']
+
+[STAGE] S3-device：逐器件抽字段（全量包 33811 字符）
+[CALL] v11_device               start  model=deepseek-flash max_tokens=10000 images=0 chars=33811
+[CALL] v11_device               done   24.4s in=10910 out=5074 finish=stop
+
+[STAGE] S3-perf：抽性能表（一条条件一行）
+[CALL] v11_perf                 start  model=deepseek-flash max_tokens=16000 images=0 chars=33811
+[CALL] v11_perf                 done   72.0s in=10870 out=16000 finish=length
+[WARN] v11_perf 被 max_tokens 截断（16000）
+[WARN] v11_perf 空响应，放宽到 20000 重试
+[CALL] v11_perf                 done   114.6s in=10870 out=10314 finish=stop
+
+[STAGE] S4-repair：按校验问题回修（禁止跨行复制）
+[CALL] v11_repair_perf_r1       start  model=deepseek-flash max_tokens=10000 images=0 chars=7410
+[CALL] v11_repair_perf_r1       done   23.5s in=4426 out=6275 finish=stop
+[CALL] v11_repair_perf_r2       start  model=deepseek-flash max_tokens=10000 images=0 chars=7299
+[CALL] v11_repair_perf_r2       done   25.3s in=4346 out=6427 finish=stop
+
+[STAGE] S5-image：按图注页渲染图读图实测（通用轴/标注读取）
+[CALL] v11_image_p2             start  model=deepseek-flash max_tokens=4000 images=1 chars=0
+[CALL] v11_image_p2             done   7.7s in=1375 out=1580 finish=stop
+读图 p2：[{"target": "图1包含的图幅", "value": "Figure 1a、1b、1c、1d，共4幅", "unit": "未获取（无单位）", "axis_note": "图1标题：Monolayer MoS2 phototransistor layout；a 为光学显微照片、b 为光学显微照片、c 为三维示意图、d 为截面示意图", "confidence": "高"}, {"target": "图1a 横轴与纵轴（物理量、范围、线性或对数）", "value": "无坐标轴（光学显微照片）", "unit": "未获取（无单位）", "axis_note": "仅见比例尺，无坐标轴、无刻度", "confidence": "高"}, {"target": "图1b 横轴与纵轴（物理量、范围、线性或对数）", "value": "无坐标轴（光学显微照片）", "unit": "未获取（无单位）", "axis_note": "仅见比例尺，无坐标轴、无刻度", "confidence": "高"}, {"target": "图1c 横轴与纵轴（物理量、范围、线性或对数）", "value": "无坐标轴（器件三维示意图）", "unit": "未获取（无单位）", "axis_note": "示意图上的标注文字为 Laser beam、Monolayer MoS2、Co
+[CALL] v11_image_p3             start  model=deepseek-flash max_tokens=4000 images=1 chars=0
+[CALL] v11_image_p3             done   12.3s in=1375 out=3020 finish=stop
+读图 p3：[{"target": "图2a 图像内容：光电电流空间分布图（无横/纵坐标轴，仅色标）", "value": "无坐标轴数值", "unit": null, "axis_note": "图2a 为二维扫描图，横、纵轴无刻度与物理量；色标 I 为线性，刻度依次为 6.0 / 6.5 / 7.0 / 7.5 nA", "confidence": "高"}, {"target": "图2a 色标 I 的范围", "value": "6.0–7.5", "unit": "nA", "axis_note": "图2a 右侧色标，线性刻度", "confidence": "高"}, {"target": "图2a 标尺（scale bar）", "value": "5", "unit": "μm", "axis_note": "图2a 左下角白色标尺；数值见本页图注文字“Scale bar, 5 μm”", "confidence": "中"}, {"target": "图2a 测试条件（图注文字）：Vds", "value": "1", "unit": "V", "axis_note": "本页图注文字“Vds = 1 V”", "confidence": "中"}, {"target": "图2a 测试条件（图注文字）：Vg", "value": "0", "unit": "V", "a
+[CALL] v11_image_p4             start  model=deepseek-flash max_tokens=4000 images=1 chars=0
+[CALL] v11_image_p4             done   20.7s in=1379 out=4000 finish=length
+[WARN] v11_image_p4 被 max_tokens 截断（4000）
+[WARN] v11_image_p4 空响应，放宽到 7200 重试
+[CALL] v11_image_p4             done   53.9s in=1379 out=7200 finish=length
+[WARN] v11_image_p4 被 max_tokens 截断（7200）
+[ERR] v11_image_p4 JSON 解析失败：unbalanced json: {"page":4,"readings":[{"target":"本页包含的图","value":"Figure 3a、Figure 3b、Figure 4a、Figure 4b
+读图 p4：[]
+
+[STAGE] S6-write：写 xlsx 三表 -> C:\Users\lwqzmr\Desktop\作业类\agent实践作业\寻乌调查\寻乌调查法\产出\第二轮\_parts\lopez2013.xlsx
+
+=== v11 结果 ===
+行数：文献 1 / 器件 2 / 性能 6；校验问题 5 条
+  DOI                10.1038/NNANO.2013.100
+  期刊                 Nature Nanotechnology
+  年份                 2013
+  第一作者               Oriol Lopez-Sanchez
+  层数                 单层
+  厚度_nm              0.65
+  沟道L_μm             未获取（文中没有）
+  沟道W_μm             未获取（文中没有）
+  响应度行               [('D01-P01', 880, 70)]
+  上升时间_μs            [4000]
+token：{"calls": 11, "prompt_tokens": 62156, "completion_tokens": 62929, "total_tokens": 125085}
+输出：C:\Users\lwqzmr\Desktop\作业类\agent实践作业\寻乌调查\寻乌调查法\产出\第二轮\_parts\lopez2013.xlsx
+[LOG] C:\Users\lwqzmr\Desktop\作业类\agent实践作业\寻乌调查\寻乌调查法\产出\agent\_logs\run_v11_20261129_113914.log
+
+[RUN END] 2026-11-29 11:43:53

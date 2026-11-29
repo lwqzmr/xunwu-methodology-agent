@@ -1,0 +1,50 @@
+{
+  "key": "D14",
+  "arm": "A1",
+  "model": "flash",
+  "rep": 1,
+  "data": {
+    "doi": "10.1021/nn5027388",
+    "journal_year": {
+      "journal": "ACS Nano",
+      "year": 2014
+    },
+    "material_thickness_nm": {
+      "material": "黑磷（少层）",
+      "thickness_nm": 11
+    },
+    "layer_count": "少层(3-10层)",
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {
+      "material": "Ni/Au（20/60 nm）",
+      "thickness_nm": null
+    },
+    "best_responsivity_aw": 3.54,
+    "responsivity_conditions": {
+      "wavelength_nm": 633,
+      "optical_power": "1 μW",
+      "vds_v": 2,
+      "vg_v": null
+    },
+    "zero_gate_responsivity_aw": null,
+    "response_time": {
+      "rise": null,
+      "fall": null
+    },
+    "device_count_and_attribution": {
+      "count": null,
+      "note": "论文未给出总器件数；正文图1c为主器件（BP约11 nm，MoS2约0.9 nm），正文称除非另有说明结果均来自该器件。SI图S1另示两个不同器件；SI S3说明最高响应度来自“某一特定器件”，未指明是否与主器件或S1器件重合；图6光电流映射使用另一个更大结区器件（BP约22 nm）。最高响应度3.54 A/W（Vd=+2 V，1 μW，633 nm）归SI S3/S5的特定器件，不是正文主器件的典型值1.27 A/W（正向）或11 mA/W（反向）。"
+    }
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 11087,
+  "completion_tokens": 5698,
+  "reasoning_tokens": 5370,
+  "error": null,
+  "seconds": 27.7,
+  "artifact_sha": "bfca0bf8254db8a4",
+  "raw": "{\"doi\":\"10.1021/nn5027388\",\"journal_year\":{\"journal\":\"ACS Nano\",\"year\":2014},\"material_thickness_nm\":{\"material\":\"黑磷（少层）\",\"thickness_nm\":11},\"layer_count\":\"少层(3-10层)\",\"channel_lw_um\":{\"L\":null,\"W\":null},\"electrode\":{\"material\":\"Ni/Au（20/60 nm）\",\"thickness_nm\":null},\"best_responsivity_aw\":3.54,\"responsivity_conditions\":{\"wavelength_nm\":633,\"optical_power\":\"1 μW\",\"vds_v\":2,\"vg_v\":null},\"zero_gate_responsivity_aw\":null,\"response_time\":{\"rise\":null,\"fall\":null},\"device_count_and_attribution\":{\"count\":null,\"note\":\"论文未给出总器件数；正文图1c为主器件（BP约11 nm，MoS2约0.9 nm），正文称除非另有说明结果均来自该器件。SI图S1另示两个不同器件；SI S3说明最高响应度来自“某一特定器件”，未指明是否与主器件或S1器件重合；图6光电流映射使用另一个更大结区器件（BP约22 nm）。最高响应度3.54 A/W（Vd=+2 V，1 μW，633 nm）归SI S3/S5的特定器件，不是正文主器件的典型值1.27 A/W（正向）或11 mA/W（反向）。\"}}"
+}

@@ -1,0 +1,773 @@
+# 正文（已剥离参考文献）
+
+mater.scichina.com link.springer.com
+Published online 4 March 2022 | https://doi.org/10.1007/s40843-021-1955-0
+Sci China Mater
+2022, 65(7): 1861–1868
+Ultrasensitive monolayer-MoS2 heterojunction photodetectors realized via
+an asymmetric Fabry-Perot cavity
+Xuexia Chen, Jinhao Zang, Xun Yang*, Yuan Zhang, Yancheng Chen, Yue Zhao, Lin Dong* and
+Chong-Xin Shan*
+ABSTRACT
+Two-dimensional (2D) materials have attracted
+significant attention as a promising candidate for electronic
+and optoelectronic devices. However, low absorption impairs
+the performance of few-layer 2D material-based photo-
+detectors (PDs). Herein, we purpose an asymmetric Fabry-
+Perot cavity consisting of a dielectric layer and metallic film to
+enhance the interactions between light and monolayer mo-
+lybdenum disulfide (MoS2). The external quantum efficiency
+of the monolayer MoS2 heterojunction PD is enhanced by
+more than two orders of magnitude via optimizing the
+thickness of the dielectric layer. The monolayer-MoS2/nickel
+oxide heterojunction PD exhibits a large on/off ratio of
+2 × 105, a responsivity of 703 A W−1, and an ultrahigh de-
+tectivity of 1.31 × 1015 Jones. The detectivity is the best value
+ever reported for monolayer-MoS2 heterojunction PDs. Our
+results may pave the way for high-performance 2D material-
+based PDs.
+Keywords: monolayer MoS2, asymmetric Fabry-Perot cavity,
+heterojunction, self-powered photodetector, detectivity
+INTRODUCTION
+Currently, two-dimensional (2D) materials have attracted sig-
+nificant attention as one of the most promising candidates for
+next-generation nanoelectronics because of their outstanding
+mechanical flexibility, high carrier mobility, and strong light-
+matter interaction compared with conventional semiconductor
+materials [1–5]. Furthermore, the derived 2D heterostructures
+are superior to those based on traditional semiconductors since
+van der Waals interaction allows stacking of various materials,
+regardless of their crystal lattice matching [6–11]. As a repre-
+sentative transition-metal dichalcogenides, bulk molybdenum
+disulfide (MoS2) has an indirect bandgap of 1.2 eV, which
+transforms into a direct bandgap of 1.8 eV for monolayer MoS2;
+therefore, the photoresponse range of MoS2 photodetectors
+(PDs) can be tuned from near-infrared to visible [12,13]. Fur-
+ther, monolayer MoS2 has especially high carrier mobility, high
+thermal and chemical stability, inherent piezoelectric properties,
+and high Young’s modulus of 270 GPa, leading to potential
+applications in various optoelectronic devices [14–17]. Com-
+pared with other 2D materials, such as graphene and MXenes,
+monolayer MoS2 possesses a large direct bandgap and air sta-
+bility, making it suitable for optoelectronic applications in
+ultraviolet (UV)-visible PDs, light-emitting diodes, and photo-
+voltaics [18–20]. However, the light absorption efficiency of
+monolayer MoS2 is usually lower than that of other bulk
+materials, such as Si, Ga2O3, diamond, and perovskite [21–24],
+which becomes a major obstacle toward high-sensitive PDs
+based on monolayer MoS2 [25]. Therefore, it is necessary to
+boost the optical absorption to improve the sensitivity of PDs
+based on monolayer MoS2.
+So far, various design strategies for enhancing the perfor-
+mance of 2D material-based PDs have been demonstrated, such
+as photonic crystals, nanocavity resonators, plasmon resonance,
+and the photogating effect [26–30], but these methods have
+obvious disadvantages. The photonic crystals and nanocavity
+resonators are based on either multilayer dielectric or well-
+designed nanostructure configurations, which increase the
+manufacturing cost and do not guarantee the reliability and
+stability of 2D materials. The plasmon resonance can increase
+the responsivity by enhancing the local electromagnetic field.
+The enhanced regions are confined around the metal nano-
+particles, resulting in nonuniform absorption. Moreover, metal
+nanoparticles generate hot electrons, resulting in larger electrical
+noises and low detectivity [31,32]. The photogating effect can
+realize high gain through active material generating carriers to
+form a localized field [30]. However, the photo-induced loca-
+lized field prolongs the lifetime of the photogenerated carrier,
+thereby sacrificing the response speed [33,34]. Therefore, a
+method for realizing a uniform and remarkable enhancement of
+the light absorptivity is still urgently desired for 2D materials.
+Recently, an asymmetric Fabry-Perot (F-P) cavity enhances
+the absorption of 2D materials through photonic localization
+[35–38]. The asymmetric F-P cavity structure consists of a
+highly reflective metallic film and a dielectric layer. Resonance
+absorption can be achieved at a certain wavelength when mul-
+tibeam destructive interference occurs, thereby resulting in a
+destructive interference valley (DIV) in the reflective spectrum
+[39]. At wavelengths around DIV, the photonic localization
+intensity reaches the maximum, greatly enhancing the absorp-
+tion efficiency of the 2D materials near the asymmetric F-P
+cavity structure [40,41]. The DIV wavelength (λDIV) of the
+asymmetric F-P cavity can be tuned by selecting the proper
+metal and dielectric layer, as well as regulating the thickness of
+the dielectric layer [39,42]. Therefore, the wavelength-selective
+enhancement of the photoresponsivity can be tuned using the F-
+P cavity [37,43]. The F-P cavity is a controllable and repeatable
+Henan Key Laboratory of Diamond Optoelectronic Materials and Devices, Key Laboratory of Material Physics, Ministry of Education, School of Physics and
+Microelectronics, Zhengzhou University, Zhengzhou 450052, China
+* Corresponding authors (emails: yangxun9103@zzu.edu.cn (Yang X); ldong@zzu.edu.cn (Dong L); cxshan@zzu.edu.cn (Shan CX))
+SCIENCE CHINA Materials
+ARTICLES
+July 2022 | Vol.65 No.7
+1861
+© Science China Press and Springer-Verlag GmbH Germany, part of Springer Nature 2022
+
+method to uniformly and
+remarkably enhance the light
+absorptivity of 2D materials [44]. To date, a few studies have
+used the asymmetric F-P cavity to enhance the performance of
+2D material PDs. Wang et al. [40] reported a hybrid structure of
+MoS2/BN/Au/SiO2 to enhance the absorption and optoelectronic
+properties of MoS2, thereby leading to a detectivity of 2.6 ×
+1010 Jones. Huang et al. [41] employed an F-P cavity to improve
+the performance of the WSe2/MoS2 heterojunction PD. How-
+ever, all these studies employed h-BN as the dielectric layer, of
+which the thickness is difficult to regulate, limiting the con-
+trollability of the F-P cavity. Thus, the performance enhance-
+ment is still unsatisfactory.
+In this work, an optimal asymmetric F-P cavity, consisting of a
+monolayer MoS2 as the absorption layer, a nickel oxide (NiO)
+film as the dielectric layer, and an Au film as the metallic film, is
+employed to accomplish a high-performance monolayer MoS2
+PD. The light absorption efficiency of MoS2 can be distinctively
+enhanced by optimizing the thickness of the NiO dielectric layer,
+thus significantly improving the performance of the MoS2/NiO
+heterojunction PD. The photoluminescence (PL) of the mono-
+layer MoS2 has been enhanced by a factor of 112.2 with a 75-nm
+NiO dielectric layer as indirect evidence of the enhanced
+absorption. Meanwhile, the MoS2/NiO heterojunction PD with
+the optimized asymmetric F-P cavity exhibits an on/off ratio of
+2 × 105, a responsivity of 703 A W−1, and a detectivity of 1.31 ×
+1015 Jones. The detectivity is the best value ever reported for
+monolayer MoS2 heterojunction PDs. This work provides a
+simple and universal strategy to enhance the light absorption of
+2D materials, thus promoting the performance of 2D material-
+based optoelectronic devices.
+EXPERIMENTAL SECTION
+The monolayer MoS2 was grown from molybdenum trioxide
+(MoO3) and sulfur on silicon wafers in a traditional tube furnace
+under atmospheric pressure conditions. MoO3 (typically 5 mg)
+was put into a quartz boat near the argon outlet side. A silicon
+wafer with a 300-nm-thick layer of thermally grown oxide was
+placed facing down on the top of the MoO3. Sulfur pieces
+(100 mg) were placed in another quartz boat near the argon inlet
+end. The temperature for the sulfur pieces and MoO3 was set to
+150 and 750°C, respectively. Additionally, an argon flow of 50
+standard cubic centimeter per minute (sccm) was used as an
+inert atmosphere and carrier for the precursor. After a growth
+time of 15 min, the furnace heater was turned off and naturally
+cooled to room temperature.
+The NiO/Au structures with several thicknesses of NiO were
+manufactured through physical vapor deposition (PVD), where
+Au and NiO were successively deposited on sapphire substrates.
+Then, the as-grown monolayer MoS2 was exfoliated from the Si
+substrates and transferred onto NiO/Au structures with different
+thicknesses of NiO (25–125 nm) using the wet transfer method
+as follows. A layer of polymethyl methacrylate (PMMA) was first
+spin-coated on the Si substrate with monolayer MoS2. The
+substrate was heated for 10 min at 60°C, naturally cooled down,
+and soaked in sodium hydroxide (NaOH) solution (4 mol L−1)
+until the PMMA thin film was removed from the substrate. The
+thin film was transferred to deionized water to wash away the
+residual NaOH, picked up with a preprepared NiO/Au substrate,
+and baked at 80°C for 30 min to remove residual water and
+eliminate possible wrinkles. The sacrifice patterns on a sapphire
+substrate using the UV photolithography technique were
+employed to fabricate MoS2/NiO heterojunction PDs. Au and
+NiO films were prepared via PVD on patterned Al2O3 substrates.
+Then, the photoresist was gradually removed using acetone,
+alcohol, and deionized water. MoS2 was subsequently transferred
+to patterned NiO/Au structures using the wet transfer method
+described above. Finally, the PD was obtained using a process of
+photolithography and thermal evaporation to prepare electrodes
+on MoS2 and NiO, respectively.
+The structure and morphology of the monolayer MoS2 and
+NiO were characterized using optical microscopy (Olympus
+BX51M microscope) and transmission electron microscopy
+(JEOL, JEM-2010f). Atomic force microscopy (AIST SmartSPM)
+was used to study the morphology and thickness of monolayer
+MoS2. The Raman and PL spectra were collected using a con-
+focal Raman spectrometer (LabRAM HR Evolution) employing
+532 and 633 nm lasers as the excitation source. The laser spot
+has a diameter of about 10 μm with a power of 4 mW at the
+sample surface. A semiconductor device parameter analyzer
+(4200-SCS, Keithley) was used to characterize the electrical
+properties of the MoS2/NiO/Au device. The spectral response of
+the PD was measured using a homemade photoresponse testing
+system consisting of a 150 W Xe arc lamp, monochromator,
+chopper, and lock-in amplifier. All measurements were finished
+at room temperature.
+RESULTS AND DISCUSSION
+Resonant absorption is quite anticipated in the visible region,
+given that the bandgap of MoS2 is 1.8 eV. Therefore, Au is
+chosen as the metallic layer due to its high reflectance in the
+visible region. Thus, NiO can form a p-n junction with MoS2,
+and the absorption of NiO in the visible region can be ignored.
+Besides, the thickness of the NiO layer can be easily controlled
+by the growth time. Fig. 1a shows the reflectance spectra of the
+NiO/Au films with different NiO thicknesses. The inset shows
+optical images of the NiO/Au films with NiO thicknesses ran-
+ging from 25 to 125 nm, presenting a spectrum of colors,
+including yellow, violet, and blue. DIVs can be observed in the
+reflectance spectra; the DIV shifts toward the longer wavelength
+direction as the NiO thickness increases. Fig. 1b shows the
+reflectivity at 600, 660, and 680 nm as a function of the NiO
+thickness. All curves exhibit the same trends; the reflectance first
+decreases until the NiO thickness increases to 60–75 nm, and
+then gradually increases. The inset of Fig. 1b is the corre-
+sponding NiO/Au model.
+In theoretical calculations, we assume the refractive index of
+air as 1, and the refractive index of Au and NiO come from
+Johnson-Christy and Usha, respectively [45,46]. We employed
+the methods proposed by Kats et al. [47] to calculate the
+reflectivity R
+r
+=
+2 for the light incident onto a three-layer
+structure from the top at an angle θ1 to understand the measured
+reflectivity spectra. Here, we label the layers with index i,j = 1,2,3
+from top to bottom, and denote their reflective index as ni. The
+reflection
+coefficient
+r
+r
+r e
+r r e
+=
++
+1+
+i
+i
+1,2
+2,3
+2
+1,2 2,3
+2
+depends
+on
+n h
+= (2 / )
+cos
+2
+2 and
+n
+= sin (sin
+/
+)
+i
+i
+1
+1
+, and the Fresnel
+reflection coefficient r
+p
+p
+p
+p
+=
++
+i j
+i
+j
+i
+j
+,
+between the i-th and j-th lay-
+ers, where pi is defined as p
+n
+=
+cos
+i
+i
+i for the transverse-electric
+ARTICLES
+SCIENCE CHINA Materials
+1862
+July 2022 | Vol.65 No.7
+© Science China Press and Springer-Verlag GmbH Germany, part of Springer Nature 2022
+
+(s-polarized) incident light, while p
+n
+=cos /
+i
+i
+i for the transverse-
+magnetic (p-polarized) incident light [47]. Then, we illuminate
+our layer structures with the s-polarized light at zero-incident
+angles. The reflectance spectra for various NiO thicknesses were
+calculated using the above formula (Fig. 1c), which is consistent
+with the experimental results. Fig. 1d shows that the calculated
+reflectance depends on thickness, which is consistent with the
+experimental data in Fig. 1b. The reflectance almost follows the
+shape of the imaginary part of the gold refractive index for the
+thinnest sample (25 nm) [45]; thus, Au mainly determines the
+reflection. However, when the NiO thickness increases to more
+than 50 nm, the reflectance at a longer wavelength drops dra-
+matically. The light is assumed to be trapped inside the NiO
+layer due to the total reflection condition, which can be derived
+by solving the numerator r
+r e
++
+i
+1,2
+2,3
+2
+of r to approach zero. In
+our case, we have e
+r
+r
+i
+n h
+2 ( 2 )
+1,2
+2,3
+2
+with r
+n
+n
+n
+n
+=
++
+i j
+i
+j
+i
+j
+,
+. Therefore,
+when the NiO thickness increases, the λDIV will shift toward the
+longer wavelength direction (Fig. 1d). We simulate the electric-
+field distribution of the destructive interference situation in
+Fig. 1d (NiO/Au structures with NiO thickness of 65 nm and at a
+wavelength of 680 nm, as denoted by the arrow) to understand
+the optical behavior of the asymmetric F-P structure, as dis-
+played in Fig. 1e. The electric-field distribution of NiO film on
+the Al2O3 substrate is also given in Fig. 1f. Previous studies have
+shown that the absorption of 2D materials on the top of an
+asymmetric F-P cavity is proportional to the electric field
+intensity in the dielectric layer [35,40,41]. Compared with the
+structure without the highly reflective Au film, the electrical field
+intensity around the NiO/air interface is greatly enhanced in the
+NiO/Au structure, indicating that the absorption of monolayer
+MoS2 on top of the NiO/Au structure is also enhanced.
+Next, to investigate the enhanced absorption of MoS2 via the
+asymmetric F-P structure, monolayer MoS2 was transferred onto
+NiO/Au substrates with different NiO thicknesses, and basic
+characteristics of monolayer MoS2 are presented in Fig. S1. The
+schematic of the MoS2/NiO/Au structure is shown in Fig. 2a.
+The MoS2/NiO/Au structure consists of three layers (MoS2, NiO
+(75 nm), and Au). When the incident light shines on the MoS2/
+NiO/Au nanostructure, it will be partially absorbed by MoS2 and
+successively propagate into the layer of NiO and then be
+reflected on the interface of NiO/MoS2 by the Au layer. Once the
+thickness of NiO satisfies the condition for the occurrence of
+multibeam destructive interferences, the absorption efficiency of
+the NiO/Au structure will reach its maximum, resulting in the
+absorption of monolayer MoS2 to be greatly enhanced through
+photonic localization. The PL of the monolayer MoS2 was
+recorded to study the effect of the asymmetric F-P structure with
+different NiO thicknesses (Fig. 2b). The PL intensity reaches the
+maximum when the NiO thickness is 75 nm and sharply
+decreases as the NiO thickness further increases, which is con-
+sistent with the reflectance results (Fig. 1b) of the NiO/Au
+structure. As shown in Fig. 2c, compared with bare Au sub-
+strates, the PL intensity of the monolayer MoS2 on the NiO/Au is
+enhanced by a factor of 112.2 when the NiO thickness is 75 nm.
+To incorporate the F-P cavity for improving the performance
+of MoS2/NiO heterojunction, a device with an F-P cavity (h =
+75 nm) was accomplished, as shown in Fig. 3a. The optical
+image of the device is shown in Fig. 3b. The ohmic contact
+between metal electrodes and the corresponding semiconductor
+Figure 1
+Reflectance spectra and electric-field distribution of NiO/Au structures. (a) Experimental reflectance spectra of the F-P cavity with various NiO
+thicknesses; the inset shows the corresponding optical images of the samples. (b) Experimental reflectance at 600, 660, and 680 nm as a function of the NiO
+thickness; the inset shows the diagram of the NiO/Au structure. (c) Calculated reflectance spectra of F-P cavities. (d) Calculated reflectance depended on the
+thickness of NiO. Simulated electric-field distribution of the optimal F-P cavity (e) and NiO/aluminum oxide (Al2O3) structure (f).
+SCIENCE CHINA Materials
+ARTICLES
+July 2022 | Vol.65 No.7
+1863
+© Science China Press and Springer-Verlag GmbH Germany, part of Springer Nature 2022
+
+materials is shown in Fig. S2. The current-voltage (I-V) curve of
+the MoS2/NiO heterojunction (Fig. 3c) shows obvious rectifying
+characteristics with an on/off ratio of 65 at ±10 V, indicating the
+high quality of the heterojunction. The inset of Fig. 3c shows the
+corresponding energy band diagram of the PD, indicating the
+formation of type-II heterojunction between the n-type MoS2
+and p-type NiO. Fig. 3d shows the cross-sectional schematic of
+PDs without (device-i) and with (device-ii) the asymmetric F-P
+cavity structure with a 75-nm thickness of NiO to verify the
+contribution of the asymmetric F-P cavity to the performance of
+PD. Additionally, the corresponding I-V characteristic curves of
+the two PDs under dark and illumination conditions are shown
+in Fig. 3e. One can see that the on/off ratio and photocurrent of
+the device with F-P cavity are enhanced by a factor of 1140 and
+540, respectively. Responsivity (R) is a key figure of merit for
+PDs, which is expressed as follows [48,49]: R = Iph/Pin, where Iph
+is the photocurrent and Pin is the incident optical power on the
+device. The external quantum efficiency (EQE) is the detected
+number of photoelectrons per incident photon and can be
+estimated using the equation [50]: EQE = Rhc/qλ. Here, h is
+Planck’s constant; c is the velocity of light; q is the electronic
+charge; λ is the exciting wavelength. Therefore, at the same
+illumination power, the responsivity and EQE of the device with
+an optimal F-P cavity are enhanced by two orders of magnitude.
+Thus, a series of PDs with different thicknesses of NiO have been
+fabricated by tuning the dielectric thickness of the asymmetric F-
+P cavity placed at the bottom of MoS2. Fig. 3f shows the response
+spectra of the MoS2/NiO heterojunctions with different NiO
+thicknesses. All devices demonstrate similar response spectra
+with peaks at 320, 430, 620, and 680 nm. The peak at 320 nm
+originates from NiO with a bandgap of about 3.6 eV [51].
+However, others match well with the electron transition of MoS2
+Figure 2
+PL spectra of MoS2/NiO/Au structures. (a) Schematic of the asymmetric F-P cavity with MoS2/NiO/Au structure. (b) PL spectra of monolayer
+MoS2 on NiO/Au with different NiO thicknesses excited by a 633 nm laser. (c) PL enhancement of the MoS2 as a function of NiO thickness.
+Figure 3
+Configuration and electrical properties of MoS2/NiO heterojunction. The schematic (a) and optical image (b) of the MoS2/NiO heterojunction with
+the asymmetric F-P cavity. (c) Dark I-V curve of the device; the inset is the corresponding energy band diagram. (d) Cross-sectional schematic of devices
+without (i) and with (ii) F-P cavity. (e) The corresponding I-V curves of two types of devices under illumination density (660 nm, 2.2 mW cm−2). (f) Response
+spectra of PDs with different NiO thicknesses of the F-P cavity.
+ARTICLES
+SCIENCE CHINA Materials
+1864
+July 2022 | Vol.65 No.7
+© Science China Press and Springer-Verlag GmbH Germany, part of Springer Nature 2022
+
+[52,53]. It is essential that the PD with 75 nm NiO possesses the
+highest responsivity for 703 A W−1, inconsistent with the
+reflectivity and PL results (Figs 1 and 2). Thus, the PD with 75-
+nm NiO is used for the following studies. Additionally, the
+optimal F-P cavity can be used to realize a high-performance PD
+based on multiple-layer MoS2 (Fig. S3).
+Fig. 4a shows the I-V curves of the MoS2/NiO heterojunction
+with asymmetric F-P cavity under dark and illumination con-
+ditions. The PD has an ultrahigh on/off ratio of 2 × 105 at −15 V
+bias (660 nm, 89.1 mW cm−2). The I-V curves for the device
+with various polarization angles (θ) are shown in Fig. S4, which
+indicates that the response of the MoS2 PD is unpolarized. The
+response performances of the PD at different biases have also
+been investigated (Fig. 4b, c). The responsivity increases with the
+applied bias and reaches 703 A W−1 at −15 V. Fig. 4d shows the
+time-dependent response characteristics of PDs under the illu-
+mination of 515 and 660 nm at −5 V bias, indicating good sta-
+bility and repeatability. Fig. 4e shows the photoresponse of the
+PD at zero bias (self-powered mode), which illustrates an on/off
+ratio of 6 × 104, transducing as a responsivity for 8.4 mA W−1. At
+zero bias, this on/off ratio excels almost all self-powered MoS2
+heterojunction PDs [12]. As given in Fig. 4f, the response and
+decay times (τr and τd, defined as the time for the photocurrent
+to increase from 10% to 90% of the maximum and vice versa,
+respectively) of 0.86 and 0.46 s can be obtained. The relatively
+slow response may be due to the PMMA assisted wetting
+transfer technique that introduces certain organic impurities on
+the surface of MoS2, leading to degradation of the device
+response rate [54]. Fig. 4g, h show the dependence of the pho-
+tocurrent and photoresponsivity on the incident power under
+−5 V bias. As the incident light intensity increases, the photo-
+current increases, and the responsivity gradually decreases. The
+increase in responsivity for lower light density is related to the
+presence of trap states in MoS2, suppressing the scattering and
+recombination of the photogenerated carriers [55–57]. Detec-
+tivity (D*), which describes the sensitivity, is another key figure
+of merit of PDs. D* can be expressed as RA1/2/(2qIdark)1/2 [49],
+where R is the responsivity; q is the elemental charge; A is the
+device area (30 μm2); Idark is the dark current (1 pA). Moreover,
+D* of PDs under different illumination intensities is shown in
+Figure 4
+Response characteristics of the MoS2/NiO/Au PD. (a) I-V curves under illumination; (b) responsivity spectra at different biases; (c) responsivity at
+440 nm as a function of bias; (d) time-dependent photoresponse at different light wavelengths; (e) time-dependent photoresponse at zero bias; (f) response/
+decay times; photocurrent (g) and responsivity (h) vs. incident power intensity under illumination 660 nm; (i) detectivity as a function of incident power
+intensity.
+SCIENCE CHINA Materials
+ARTICLES
+July 2022 | Vol.65 No.7
+1865
+© Science China Press and Springer-Verlag GmbH Germany, part of Springer Nature 2022
+
+Fig.
+4i.
+D*
+is
+as
+high
+as
+1.31
+×
+1015 cm W−1 Hz1/2
+(1 cm W−1 Hz1/2 = 1 Jones) under the illumination intensity of
+0.06 μW cm−2 and gradually decreases to 3.4 × 1013 Jones as the
+illumination intensity increases to 4.9 mW cm−2. The monolayer
+MoS2 PD based on the MoS2/NiO/Au asymmetric F-P structure
+exhibits superior performance in terms of an ultrahigh photo-
+switching on/off ratio of 2 × 105, a high responsivity of
+703 A W−1, and an ultrahigh detectivity of 1.31 × 1015 Jones. The
+D* obtained in this study is two orders of magnitude higher than
+the highest value ever reported for monolayer MoS2 hetero-
+junction PDs (Table 1). Such high sensitivity can be attributed to
+the enhanced light absorption efficiency of monolayer MoS2 by
+the MoS2/NiO/Au asymmetric F-P structure, which may provide
+a universal and high-efficiency pathway toward high-sensitivity
+PDs based on ultrathin 2D materials.
+CONCLUSION
+In this paper, ultrasensitive MoS2/NiO heterojunction PDs have
+been demonstrated based on a MoS2/NiO/Au asymmetric F-P
+cavity. For the MoS2/NiO/Au structure with 75-nm NiO, the
+light absorption efficiency of the monolayer MoS2 reaches its
+maximum, and the PL of monolayer MoS2 enhances by a factor
+of 112. Benefiting from the absorption efficiency enhanced by
+the photonic localization, the MoS2/NiO/Au PDs show an on/off
+ratio, responsivity, and detectivity of 2 × 105, 703 A W−1, and
+1.31 × 1015 Jones, respectively. In particular, the detectivity is
+two orders of magnitude higher than the best values ever
+reported for monolayer MoS2 heterojunction PDs. Our results
+show a promising approach to achieve ultrasensitive few-layer
+2D material heterojunction PDs, which may immensely improve
+the advancement of optoelectronic devices based on 2D mate-
+rials.
+Received 8 November 2021; accepted 31 December 2021;
+published online 4 March 2022
+1
+Wang H, Yu T, Zhao J, et al. Low-power memristors based on layered
+2D SnSe/graphene materials. Sci China Mater, 2021, 64: 1989–1996
+2
+Wang S, Xu J, Wang W, et al. Skin electronics from scalable fabrication
+of an intrinsically stretchable transistor array. Nature, 2018, 555: 83–88
+3
+Bie YQ, Grosso G, Heuck M, et al. A MoTe2-based light-emitting diode
+and photodetector for silicon photonic integrated circuits. Nat Nano-
+tech, 2017, 12: 1124–1129
+4
+Liu G, Su J, Feng X, et al. Synthesis of 2D ternary layered manganese
+phosphorous trichalcogenides towards ultraviolet photodetection. Sci
+China Mater, 2021, 64: 2251–2260
+5
+Zhu J, Chen X, Shang W, et al. Van der Waals contact between 2D
+magnetic VSe2 and transition metals and demonstration of high-per-
+formance spin-field-effect transistors. Sci China Mater, 2021, 64: 2786–
+2794
+6
+Novoselov KS, Mishchenko A, Carvalho A, et al. 2D materials and van
+der Waals heterostructures. Science, 2016, 353: 9439
+7
+Liu Y, Weiss NO, Duan X, et al. Van der Waals heterostructures and
+devices. Nat Rev Mater, 2016, 1: 16042
+8
+Kang K, Lee KH, Han Y, et al. Layer-by-layer assembly of two-di-
+mensional materials into wafer-scale heterostructures. Nature, 2017,
+550: 229–233
+9
+Wang P, Jia C, Huang Y, et al. Van der Waals heterostructures by
+design: From 1D and 2D to 3D. Matter, 2021, 4: 552–581
+10
+Wu F, Li Q, Wang P, et al. High efficiency and fast van der Waals
+hetero-photodiodes with a unilateral depletion region. Nat Commun,
+2019, 10: 4663
+11
+Zhang P, Bian C, Ye J, et al. Epitaxial growth of metal-semiconductor
+van der Waals heterostructures NbS2/MoS2 with enhanced performance
+of transistors and photodetectors. Sci China Mater, 2020, 63: 1548–1559
+12
+Qiao H, Huang Z, Ren X, et al. Self-powered photodetectors based on
+2D materials. Adv Opt Mater, 2020, 8: 1900765
+13
+Fu B, Sun J, Cheng Y, et al. Recent progress on metal-based nanoma-
+terials: Fabrications, optical properties, and applications in ultrafast
+photonics. Adv Funct Mater, 2021, 31: 2107363
+14
+Li N, Wang Q, Shen C, et al. Large-scale flexible and transparent
+electronics based on monolayer molybdenum disulfide field-effect
+transistors. Nat Electron, 2020, 3: 711–717
+15
+Daus A, Vaziri S, Chen V, et al. High-performance flexible nanoscale
+transistors based on transition metal dichalcogenides. Nat Electron,
+2021, 4: 495–501
+16
+Yang P, Yang H, Wu Z, et al. Large-area monolayer MoS2 nanosheets
+on GaN substrates for light-emitting diodes and valley-spin electronic
+devices. ACS Appl Nano Mater, 2021, 4: 12127–12136
+17
+Jia C, Wu D, Wu E, et al. A self-powered high-performance photo-
+detector based on a MoS2/GaAs heterojunction with high polarization
+sensitivity. J Mater Chem C, 2019, 7: 3817–3821
+18
+Zhang Y, Huang P, Guo J, et al. Graphdiyne-based flexible photo-
+detectors with high responsivity and detectivity. Adv Mater, 2020, 32:
+2001082
+19
+Gao L, Ma C, Wei S, et al. Applications of few-layer Nb2C MXene:
+Narrow-band photodetectors and femtosecond mode-locked fiber la-
+sers. ACS Nano, 2021, 15: 954–965
+20
+Pei J, Yang J, Yildirim T, et al. Many-body complexes in 2D semi-
+conductors. Adv Mater, 2019, 31: 1706945
+21
+Chen Y, Lu Y, Liao M, et al. 3D solar-blind Ga2O3 photodetector array
+Table 1
+Comparison of performance of the MoS2/NiO PD and previously reported monolayer-MoS2 heterojunction PDs
+Types of PDs
+Wavelength (nm)
+Responsivity (A W−1)
+On/off ratio
+Detectivity (Jones)
+Self-powered
+Ref.
+PdSe2/MoS2
+532
+600
+100
+1 × 1011
+No
+[58]
+MoS2/GaN
+532
+328
+340
+2 × 1011
+No
+[59]
+MoS2/Si
+532
+117
+3 × 103
+1 × 109
+Yes
+[60]
+MoS2/GeSn
+405–1310
+0.5
+104
+2.3 × 1012
+Yes
+[61]
+MoS2/MoSe2
+532
+36
+14
+4.8 × 1011
+No
+[62]
+MoS2/CH3NH3PbI3
+514
+68
+1.5 × 103
+–
+Yes
+[63]
+MoS2/BTBT-SAM
+406
+475
+3
+–
+No
+[64]
+PtS/MoS2
+400–900
+25.43
+–
+8.54 × 1012
+No
+[65]
+AsP/InSe
+520
+1
+1 × 107
+1 × 1012
+No
+[66]
+PdSe2/Si
+780
+0.3
+1 × 105
+1.2 × 1013
+Yes
+[67]
+In2Se3/SnSe2
+447
+0.2
+1 × 104
+8.8 × 1011
+No
+[48]
+MoS2/NiO
+250–690
+703
+2 × 105
+1.31 
+
+# 补充材料（SI）
+
+ 
+1 
+ 
+Supplementary Information 
+Ultrasensitive monolayer-MoS2 heterojunction photodetectors realized via an 
+asymmetric Fabry-Perot cavity 
+Xuexia Chen, Jinhao Zang, Xun Yang*, Yuan Zhang, Yancheng Chen, Yue Zhao, Lin Dong* and Chong-Xin Shan* 
+Henan Key Laboratory of Diamond Optoelectronic Materials and Devices, Key Laboratory of 
+Material Physics, Ministry of Education, School of Physics and Microelectronics, Zhengzhou 
+University, Zhengzhou 450052, China 
+ 
+ 
+ 
+Fig. S1. (a) SEM image of the monolayer MoS2; the inset shows the AFM image. (b) HR-TEM image of the 
+monolayer MoS2; the inset shows the corresponding SAED patterns. (c) Raman spectrum of the monolayer 
+MoS2 with a 532 nm laser as the excitation source. (d) PL spectra of the MoS2 excited by a 532-nm laser. 
+ 
+Since the quality of monolayer MoS2 has a critical impact on device performance, characteristics of the 
+monolayer MoS2 utilized in this study have been investigated using scanning electron microscopy (SEM), 
+atomic force microscopy (AFM), high-resolution transmission electron microscopy (HRTEM), and Raman 
+
+2 
+ 
+spectroscopy, as provided in Fig. S1. The SEM image of the deposited MoS2 is provided in Fig. S1(a), which 
+shows that the MoS2 is triangular with lengths of 15~25 μm. The AFM image in the inset of Fig. S1(a) reveals 
+a thickness of ≈ 0.8 nm of MoS2, confirming that the MoS2 is monolayer. The HRTEM image and the 
+corresponding selected area electron diffraction (SAED) patterns of the monolayer MoS2 are given in Fig. 
+S1(b). The MoS2 samples exhibit a high-quality hexagonal lattice structure with interplanar spacings of 0.27 
+and 0.16 nm, corresponding to the d-spacings of (100) and (110) planes of MoS2, respectively. The Raman 
+spectra (Fig. S1(c)) shows the characteristic vibration modes of MoS2 at 385.3 cm-1 (𝐸2𝑔
+1 mode, from the 
+planar vibration) and 404.6 cm-1 (𝐴1𝑔 mode, from the out-of-plane vibration of the sulfides). The frequency 
+difference of 19 cm-1 between the 𝐸2𝑔
+1 and 𝐴1𝑔 Raman modes indicates that the obtained MoS2 is monolayer 
+[1]. Two typical PL peaks from the monolayer MoS2 are observed at 685 and 626 nm, corresponding to the A 
+and B direct excitonic transitions, respectively (Fig. S1(d)), due to the spin-orbit coupling at the K point of the 
+Brillouin zone [2]. 
+ 
+ 
+Fig. S2. I-V characteristics of (a) Au-ZnO-Au and (b)Au/Ti-MoS2-Ti/Au. 
+ 
+ 
+
+3 
+ 
+Fig. S3. (a) The optical image of the multiple-layer MoS2/NiO/Au structure. (b) I-V curves of multiple-layer 
+MoS2/NiO/Au and monolayer MoS2/NiO/Au structures under 660 nm illumination and dark conditions. (c) 
+Responsivity spectra of the multiple-layer MoS2/NiO/Au structure and the monolayer MoS2/NiO/Au structure. 
+We can see that the MoS2 samples are multiple triangles stacked on top of each other (Fig. S3(a)), indicating 
+that the MoS2 is multiple-layer. And the I-V curves of the multiple-layer MoS2/NiO/Au are compared with the 
+monolayer-MoS2/NiO/Au structure, as shown in Fig. S3(b). The dark current of the multiple-layer 
+MoS2/NiO/Au structure and the monolayer-MoS2/NiO/Au structure is in the same magnitude, and the light 
+current of the multiple-layer MoS2/NiO/Au is about 10 times larger than the monolayer-MoS2/NiO/Au, due to 
+the larger absorption efficiency of the multiple-layer MoS2 than the monolayer MoS2. In Fig. S3(c), the 
+responsivity spectra of two devices show that the cutoff edge of the spectrum of the multiple-layer 
+MoS2/NiO/Au 
+photodetector 
+moves 
+towards 
+long-wavelength 
+direction 
+compared 
+with 
+the 
+monolayer-MoS2/NiO/Au, resulting from the reduced bandgap with increasing numbers of layers. 
+ 
+Fig. S4. (a) The I-V curves for monolayer MoS2/NiO/Au structure with various polarization angles. (b) 
+Relationship of the photocurrent of the monolayer MoS2/NiO/Au photodetector with the polarization angle in 
+polar coordinates. 
+ 
+References 
+1 
+Panasci SE, Schilirò E, Greco G, et al. Strain, doping, and electronic transport of large-area monolayer 
+MoS2 exfoliated on gold and transferred to an insulating substrate. ACS Appl Mater Interfaces, 2021, 13: 
+31248-31259 
+
+4 
+ 
+2 
+Nikam RD, Sonawane PA, Sankar R, et al. Epitaxial growth of vertically stacked p-MoS2/n-MoS2 
+heterostructures by chemical vapor deposition for light-emitting devices. Nano Energy, 2017, 32: 454-462 

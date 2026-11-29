@@ -1,0 +1,244 @@
+{
+ "rows": [
+  {
+   "id": 1,
+   "subject": "组装单",
+   "attr": "复核次数",
+   "value": "4次"
+  },
+  {
+   "id": 2,
+   "subject": "入库单",
+   "attr": "预警阈值",
+   "value": "131件"
+  },
+  {
+   "id": 3,
+   "subject": "调拨单",
+   "attr": "预警阈值",
+   "value": "194件"
+  },
+  {
+   "id": 4,
+   "subject": "退货单",
+   "attr": "抽查比例",
+   "value": "19%"
+  },
+  {
+   "id": 5,
+   "subject": "调拨单",
+   "attr": "保存年限",
+   "value": "4年"
+  },
+  {
+   "id": 6,
+   "subject": "拆解单",
+   "attr": "复核次数",
+   "value": "2次"
+  },
+  {
+   "id": 7,
+   "subject": "移库单",
+   "attr": "复核次数",
+   "value": "3次"
+  },
+  {
+   "id": 8,
+   "subject": "拆解单",
+   "attr": "审批层级",
+   "value": "3级"
+  },
+  {
+   "id": 9,
+   "subject": "入库单",
+   "attr": "预警阈值",
+   "value": "307件"
+  },
+  {
+   "id": 10,
+   "subject": "出库单",
+   "attr": "时限",
+   "value": "9小时"
+  },
+  {
+   "id": 11,
+   "subject": "盘点单",
+   "attr": "时限",
+   "value": "14小时"
+  },
+  {
+   "id": 12,
+   "subject": "退货单",
+   "attr": "保存年限",
+   "value": "8年"
+  },
+  {
+   "id": 13,
+   "subject": "盘点单",
+   "attr": "时限",
+   "value": "4小时"
+  },
+  {
+   "id": 14,
+   "subject": "组装单",
+   "attr": "复核次数",
+   "value": "2次"
+  },
+  {
+   "id": 15,
+   "subject": "退货单",
+   "attr": "复核次数",
+   "value": "4次"
+  },
+  {
+   "id": 16,
+   "subject": "补货单",
+   "attr": "保存年限",
+   "value": "2年"
+  },
+  {
+   "id": 17,
+   "subject": "质检单",
+   "attr": "复核次数",
+   "value": "2次"
+  },
+  {
+   "id": 18,
+   "subject": "补货单",
+   "attr": "抽查比例",
+   "value": "9%"
+  },
+  {
+   "id": 19,
+   "subject": "出库单",
+   "attr": "保存年限",
+   "value": "9年"
+  },
+  {
+   "id": 20,
+   "subject": "入库单",
+   "attr": "抽查比例",
+   "value": "29%"
+  },
+  {
+   "id": 21,
+   "subject": "入库单",
+   "attr": "预警阈值",
+   "value": "131件"
+  },
+  {
+   "id": 22,
+   "subject": "质检单",
+   "attr": "复核次数",
+   "value": "4次"
+  },
+  {
+   "id": 23,
+   "subject": "补货单",
+   "attr": "保存年限",
+   "value": "10年"
+  },
+  {
+   "id": 24,
+   "subject": "报损单",
+   "attr": "时限",
+   "value": "36小时"
+  },
+  {
+   "id": 25,
+   "subject": "拆解单",
+   "attr": "复核次数",
+   "value": "1次"
+  },
+  {
+   "id": 26,
+   "subject": "盘点单",
+   "attr": "时限",
+   "value": "34小时"
+  },
+  {
+   "id": 27,
+   "subject": "组装单",
+   "attr": "复核次数",
+   "value": "1次"
+  },
+  {
+   "id": 28,
+   "subject": "补货单",
+   "attr": "抽查比例",
+   "value": "45%"
+  },
+  {
+   "id": 29,
+   "subject": "拆解单",
+   "attr": "时限",
+   "value": "35小时"
+  },
+  {
+   "id": 30,
+   "subject": "拆解单",
+   "attr": "复核次数",
+   "value": "3次"
+  },
+  {
+   "id": 31,
+   "subject": "拆解单",
+   "attr": "预警阈值",
+   "value": "265件"
+  },
+  {
+   "id": 32,
+   "subject": "补货单",
+   "attr": "抽查比例",
+   "value": "6%"
+  },
+  {
+   "id": 33,
+   "subject": "报损单",
+   "attr": "时限",
+   "value": "36小时"
+  },
+  {
+   "id": 34,
+   "subject": "拆解单",
+   "attr": "时限",
+   "value": "35小时"
+  },
+  {
+   "id": 35,
+   "subject": "入库单",
+   "attr": "抽查比例",
+   "value": "14%"
+  },
+  {
+   "id": 36,
+   "subject": "报损单",
+   "attr": "复核次数",
+   "value": "1次"
+  },
+  {
+   "id": 37,
+   "subject": "报损单",
+   "attr": "复核次数",
+   "value": "1次"
+  },
+  {
+   "id": 38,
+   "subject": "调拨单",
+   "attr": "保存年限",
+   "value": "3年"
+  },
+  {
+   "id": 39,
+   "subject": "质检单",
+   "attr": "保存年限",
+   "value": "6年"
+  },
+  {
+   "id": 40,
+   "subject": "盘点单",
+   "attr": "复核次数",
+   "value": "3次"
+  }
+ ]
+}

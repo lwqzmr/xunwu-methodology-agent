@@ -1,0 +1,42 @@
+{
+  "model": "qwen2.5-7b-instruct",
+  "arm": "B0",
+  "key": "C22",
+  "data": {
+    "doi": "https://doi.org/10.1007/s40843-021-1955-0",
+    "journal_year": {
+      "journal": "Sci China Mater",
+      "year": 2022
+    },
+    "material_thickness_nm": {
+      "material": "MoS2",
+      "thickness_nm": null
+    },
+    "layer_count": "单层",
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {
+      "material": "Au",
+      "thickness_nm": null
+    },
+    "best_responsivity_aw": 703,
+    "responsivity_conditions": {
+      "wavelength_nm": 620,
+      "optical_power": "89.1 mW cm−2",
+      "vds_v": -15,
+      "vg_v": null
+    },
+    "zero_gate_responsivity_aw": null,
+    "response_time": {
+      "rise": "0.86 s",
+      "fall": "0.46 s"
+    },
+    "device_count_and_attribution": {
+      "count": 2,
+      "note": "无偏压时的自供电模式为一个器件，有偏压下的光电响应特性为另一个器件"
+    }
+  },
+  "_raw": null
+}

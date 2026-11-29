@@ -1,0 +1,120 @@
+{
+ "rule": {
+  "amount_ge": 3000,
+  "pays": [
+   "支付宝",
+   "微信",
+   "货到付款",
+   "余额"
+  ],
+  "addr_diff": true,
+  "hour_ge": 22
+ },
+ "cases": [
+  {
+   "id": "D01",
+   "amount": 2176,
+   "pay": "余额",
+   "addr_diff": true,
+   "hour": 10
+  },
+  {
+   "id": "D02",
+   "amount": 640,
+   "pay": "余额",
+   "addr_diff": false,
+   "hour": 15
+  },
+  {
+   "id": "D03",
+   "amount": 7519,
+   "pay": "余额",
+   "addr_diff": false,
+   "hour": 11
+  },
+  {
+   "id": "D04",
+   "amount": 1304,
+   "pay": "支付宝",
+   "addr_diff": false,
+   "hour": 20
+  },
+  {
+   "id": "D05",
+   "amount": 1519,
+   "pay": "微信",
+   "addr_diff": false,
+   "hour": 15
+  },
+  {
+   "id": "D06",
+   "amount": 820,
+   "pay": "银行转账",
+   "addr_diff": true,
+   "hour": 22
+  },
+  {
+   "id": "D07",
+   "amount": 1496,
+   "pay": "支付宝",
+   "addr_diff": false,
+   "hour": 22
+  },
+  {
+   "id": "D08",
+   "amount": 1531,
+   "pay": "货到付款",
+   "addr_diff": true,
+   "hour": 12
+  },
+  {
+   "id": "D09",
+   "amount": 7602,
+   "pay": "微信",
+   "addr_diff": true,
+   "hour": 15
+  },
+  {
+   "id": "D14",
+   "amount": 6017,
+   "pay": "货到付款",
+   "addr_diff": true,
+   "hour": 23
+  },
+  {
+   "id": "D17",
+   "amount": 3245,
+   "pay": "货到付款",
+   "addr_diff": true,
+   "hour": 23
+  },
+  {
+   "id": "D19",
+   "amount": 6363,
+   "pay": "支付宝",
+   "addr_diff": true,
+   "hour": 8
+  },
+  {
+   "id": "D21",
+   "amount": 6347,
+   "pay": "支付宝",
+   "addr_diff": true,
+   "hour": 20
+  },
+  {
+   "id": "D22",
+   "amount": 4408,
+   "pay": "微信",
+   "addr_diff": true,
+   "hour": 22
+  },
+  {
+   "id": "D24",
+   "amount": 4210,
+   "pay": "微信",
+   "addr_diff": true,
+   "hour": 11
+  }
+ ]
+}

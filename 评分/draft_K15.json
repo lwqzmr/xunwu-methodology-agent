@@ -1,0 +1,53 @@
+{
+  "doi": "10.1021/acs.nanolett.5b02559",
+  "journal_year": {
+    "journal": "Nano Letters",
+    "year": 2015
+  },
+  "material_thickness_nm": {
+    "material": "MoS2",
+    "thickness_nm": null
+  },
+  "layer_count": "单层",
+  "channel_lw_um": {
+    "L": 3,
+    "W": 5
+  },
+  "electrode": {
+    "material": "未报告",
+    "thickness_nm": "未报告"
+  },
+  "best_responsivity_aw": 50000,
+  "responsivity_conditions": {
+    "wavelength_nm": 635,
+    "optical_power": "lowest powers",
+    "vds_v": 5,
+    "vg_v": null
+  },
+  "zero_gate_responsivity_aw": 10000,
+  "response_time": {
+    "rise": "未报告",
+    "fall": "down to 7 ms"
+  },
+  "device_count_and_attribution": {
+    "count": 5,
+    "note": "正文主要展示单层MoS2/HfO2器件（MoS2_1，5 µm×3 µm），图2a标注Spectral responsivity of the monolayer MoS2 flake，图3f为single layer MoS2 device；图3a-c有bilayer器件数据。SI Table T1汇总4个MoS2和1个MoSe2共5个器件。best R 5×10^4 A/W来自单层MoS2器件，精确VG原文仅给−20–0 V范围；零栅R∼10^4 A/W；7 ms decay来自MoS2_1在41 mW/cm2。"
+  },
+  "evidence": {
+    "doi": "DOI: 10.1021/acs.nanolett.5b02559",
+    "material_thickness_nm": "monolayer and bilayer MoS2 photodetectors",
+    "electrode": "contacts are fabricated by standard lithography",
+    "best_responsivity_aw": "The high responsivity of up to 5 × 10^4 A/W for lowest powers",
+    "responsivity_conditions": "The responsivity was measured with a pulsed Laser at 635 nm with 1 Hz frequency.",
+    "channel_lw_um": "Channel dimensions: W = 5 um, L = 3 um.",
+    "response_time": "resulting in much faster temporal response down to 7 ms",
+    "layer_count": "Spectral responsivity of the monolayer MoS2 flake"
+  },
+  "confidence": {
+    "整体": "中"
+  },
+  "_flags": [
+    "best_responsivity_aw=50000.0",
+    "zero_gate_responsivity_aw=10000.0"
+  ]
+}

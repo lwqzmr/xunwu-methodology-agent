@@ -1,0 +1,50 @@
+{
+  "key": "K15",
+  "arm": "A2",
+  "model": "flash",
+  "rep": 1,
+  "data": {
+    "doi": "10.1021/acs.nanolett.5b02559",
+    "journal_year": {
+      "journal": "Nano Letters",
+      "year": 2015
+    },
+    "material_thickness_nm": {
+      "material": "MoS2",
+      "thickness_nm": null
+    },
+    "layer_count": "单层",
+    "channel_lw_um": {
+      "L": 3,
+      "W": 5
+    },
+    "electrode": {
+      "material": "未说明",
+      "thickness_nm": null
+    },
+    "best_responsivity_aw": 50000,
+    "responsivity_conditions": {
+      "wavelength_nm": 635,
+      "optical_power": "lowest powers（原文：for lowest powers，具体数值未报告）",
+      "vds_v": 5,
+      "vg_v": null
+    },
+    "zero_gate_responsivity_aw": 10000,
+    "response_time": {
+      "rise": null,
+      "fall": "90%→10%衰减时间可从7 ms到10 s；7 ms@41 mW/cm²、强负栅压（VG约−40 V附近），约10 s@VG=0 V"
+    },
+    "device_count_and_attribution": {
+      "count": 5,
+      "note": "共5个器件：4个MoS2（MoS2_1单层、MoS2_2双层、MoS2_3双层、MoS2_4单层/Al2O3封装）+1个MoSe2多层（SI Table T1）。最高响应度5×10^4 A/W出现在正文Figure 2c，属于MoS2_1单层器件（正文Figure 2a明确为monolayer MoS2，沟道W=5 μm、L=3 μm，VDS=5 V，VG在−20至0 V区间即VG>VTh）；正文Figure 1/2/4数据主要归MoS2_1。Figure 3a–c为MoS2_2、MoS2_3双层器件（封装前后对比），Figure 3e–f的衰减时间与栅压关系为单层MoS2器件（MoS2_1，7 ms@41 mW/cm²）。SI T1所列强栅压响应度：MoS2_1 434 A/W、MoS2_2 400 A/W、MoS2_3 563 A/W、MoS2_4 406 A/W、MoSe2 16 A/W；SI Figure S2、S3分别为Al2O3封装MoS2（MoS2_4）与MoSe2器件数据。"
+    }
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 9910,
+  "completion_tokens": 1300,
+  "reasoning_tokens": 742,
+  "error": null,
+  "seconds": 27.7,
+  "artifact_sha": "3843075a938c1076",
+  "raw": "{\"doi\": \"10.1021/acs.nanolett.5b02559\", \"journal_year\": {\"journal\": \"Nano Letters\", \"year\": 2015}, \"material_thickness_nm\": {\"material\": \"MoS2\", \"thickness_nm\": null}, \"layer_count\": \"单层\", \"channel_lw_um\": {\"L\": 3, \"W\": 5}, \"electrode\": {\"material\": \"未说明\", \"thickness_nm\": null}, \"best_responsivity_aw\": 50000, \"responsivity_conditions\": {\"wavelength_nm\": 635, \"optical_power\": \"lowest powers（原文：for lowest powers，具体数值未报告）\", \"vds_v\": 5, \"vg_v\": null}, \"zero_gate_responsivity_aw\": 10000, \"response_time\": {\"rise\": null, \"fall\": \"90%→10%衰减时间可从7 ms到10 s；7 ms@41 mW/cm²、强负栅压（VG约−40 V附近），约10 s@VG=0 V\"}, \"device_count_and_attribution\": {\"count\": 5, \"note\": \"共5个器件：4个MoS2（MoS2_1单层、MoS2_2双层、MoS2_3双层、MoS2_4单层/Al2O3封装）+1个MoSe2多层（SI Table T1）。最高响应度5×10^4 A/W出现在正文Figure 2c，属于MoS2_1单层器件（正文Figure 2a明确为monolayer MoS2，沟道W=5 μm、L=3 μm，VDS=5 V，VG在−20至0 V区间即VG>VTh）；正文Figure 1/2/4数据主要归MoS2_1。Figure 3a–c为MoS2_2、MoS2_3双层器件（封装前后对比），Figure 3e–f的衰减时间与栅压关系为单层MoS2器件（MoS2_1，7 ms@41 mW/cm²）。SI T1所列强栅压响应度：MoS2_1 434 A/W、MoS2_2 400 A/W、MoS2_3 563 A/W、MoS2_4 406 A/W、MoSe2 16 A/W；SI Figure S2、S3分别为Al2O3封装MoS2（MoS2_4）与MoSe2器件数据。\"}}"
+}

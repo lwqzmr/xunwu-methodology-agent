@@ -1,0 +1,85 @@
+{
+  "model": "qwen2.5-7b-instruct",
+  "arm": "B1",
+  "key": "Z13",
+  "data": {
+    "doi": "10.1002/adma.201301244",
+    "journal_year": {
+      "journal": "Adv. Mater.",
+      "year": 2013
+    },
+    "material_thickness_nm": {
+      "material": "MoS2",
+      "thickness_nm": null
+    },
+    "layer_count": "单层",
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {
+      "material": "Ti/Au",
+      "thickness_nm": "10/80"
+    },
+    "best_responsivity_aw": 2200,
+    "responsivity_conditions": {
+      "wavelength_nm": null,
+      "optical_power": "1.3 W m^-2",
+      "vds_v": 1,
+      "vg_v": 100
+    },
+    "zero_gate_responsivity_aw": null,
+    "response_time": {
+      "rise": "未说明",
+      "fall": "≈ 3 s"
+    },
+    "device_count_and_attribution": {
+      "count": null,
+      "note": "未说明"
+    }
+  },
+  "_parts": {
+    "doi": {
+      "doi": "10.1002/adma.201301244"
+    },
+    "journal_year": {
+      "journal": "Adv. Mater.",
+      "year": 2013
+    },
+    "material_thickness_nm": {
+      "material": "MoS2",
+      "thickness_nm": null
+    },
+    "layer_count": {
+      "layer_count": "单层"
+    },
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {
+      "material": "Ti/Au",
+      "thickness_nm": "10/80"
+    },
+    "best_responsivity_aw": {
+      "best_responsivity_aw": 2200
+    },
+    "responsivity_conditions": {
+      "wavelength_nm": null,
+      "optical_power": "1.3 W m^-2",
+      "vds_v": 1,
+      "vg_v": 100
+    },
+    "zero_gate_responsivity_aw": {
+      "zero_gate_responsivity_aw": null
+    },
+    "response_time": {
+      "rise": "未说明",
+      "fall": "≈ 3 s"
+    },
+    "device_count_and_attribution": {
+      "count": null,
+      "note": "未说明"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "key": "C22",
+  "arm": "A0",
+  "model": "flash",
+  "rep": 1,
+  "data": {
+    "doi": "10.1007/s40843-021-1955-0",
+    "journal_year": {
+      "journal": "Science China Materials",
+      "year": 2022
+    },
+    "material_thickness_nm": {
+      "material": "MoS2",
+      "thickness_nm": 0.8
+    },
+    "layer_count": "单层",
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {
+      "material": "Ti/Au",
+      "thickness_nm": null
+    },
+    "best_responsivity_aw": 703,
+    "responsivity_conditions": {
+      "wavelength_nm": 440,
+      "optical_power": null,
+      "vds_v": -15,
+      "vg_v": null
+    },
+    "zero_gate_responsivity_aw": null,
+    "response_time": {
+      "rise": "0.86 s",
+      "fall": "0.46 s"
+    },
+    "device_count_and_attribution": {
+      "count": null,
+      "note": "论文制备了一系列不同 NiO 厚度（25–125 nm）的 MoS2/NiO/Au 器件，并比较了无 F-P 腔（device-i）与 75 nm NiO F-P 腔（device-ii）器件；最高响应度 703 A W−1 属于单层 MoS2/NiO/Au、75 nm NiO 非对称 F-P 腔器件。补充材料另有多层 MoS2/NiO/Au 对照器件。"
+    }
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 9720,
+  "completion_tokens": 5297,
+  "reasoning_tokens": 4971,
+  "error": null,
+  "seconds": 27.7,
+  "artifact_sha": null,
+  "raw": "{\n  \"doi\": \"10.1007/s40843-021-1955-0\",\n  \"journal_year\": {\"journal\": \"Science China Materials\", \"year\": 2022},\n  \"material_thickness_nm\": {\"material\": \"MoS2\", \"thickness_nm\": 0.8},\n  \"layer_count\": \"单层\",\n  \"channel_lw_um\": {\"L\": null, \"W\": null},\n  \"electrode\": {\"material\": \"Ti/Au\", \"thickness_nm\": null},\n  \"best_responsivity_aw\": 703,\n  \"responsivity_conditions\": {\"wavelength_nm\": 440, \"optical_power\": null, \"vds_v\": -15, \"vg_v\": null},\n  \"zero_gate_responsivity_aw\": null,\n  \"response_time\": {\"rise\": \"0.86 s\", \"fall\": \"0.46 s\"},\n  \"device_count_and_attribution\": {\"count\": null, \"note\": \"论文制备了一系列不同 NiO 厚度（25–125 nm）的 MoS2/NiO/Au 器件，并比较了无 F-P 腔（device-i）与 75 nm NiO F-P 腔（device-ii）器件；最高响应度 703 A W−1 属于单层 MoS2/NiO/Au、75 nm NiO 非对称 F-P 腔器件。补充材料另有多层 MoS2/NiO/Au 对照器件。\"}\n}"
+}

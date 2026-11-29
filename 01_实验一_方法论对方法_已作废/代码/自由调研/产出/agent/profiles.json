@@ -1,0 +1,53 @@
+{
+  "features": {
+    "mode": "three_stage",
+    "skeleton": true,
+    "keyword_sort": true,
+    "caption_reserve": true,
+    "enumerate_devices": true,
+    "guards": true,
+    "unit_fix": true,
+    "doi_regex": true,
+    "journal_norm": true,
+    "vision": true,
+    "max_tokens": {"doc": 5000, "device": 9000, "perf": 9000, "repair": 8000, "vision": 5000}
+  },
+  "profiles": {
+    "v1": {
+      "mode": "one_shot", "skeleton": false, "keyword_sort": false,
+      "caption_reserve": false, "enumerate_devices": false, "guards": false,
+      "unit_fix": false, "doi_regex": false, "journal_norm": false, "vision": false,
+      "max_tokens": {"doc": 4000, "device": 4000, "perf": 4000, "vision": 4000}
+    },
+    "v2": {
+      "mode": "three_stage", "skeleton": false, "keyword_sort": false,
+      "caption_reserve": false, "enumerate_devices": false, "guards": false,
+      "unit_fix": false, "doi_regex": false, "journal_norm": false, "vision": false,
+      "max_tokens": {"doc": 4000, "device": 4000, "perf": 4000, "vision": 4000}
+    },
+    "v3": {
+      "mode": "three_stage", "skeleton": true, "keyword_sort": true,
+      "caption_reserve": true, "enumerate_devices": false, "guards": false,
+      "unit_fix": false, "doi_regex": false, "journal_norm": false, "vision": false,
+      "max_tokens": {"doc": 9000, "device": 9000, "perf": 9000, "vision": 5000}
+    },
+    "v4": {
+      "mode": "three_stage", "skeleton": true, "keyword_sort": true,
+      "caption_reserve": true, "enumerate_devices": true, "guards": true,
+      "unit_fix": false, "doi_regex": true, "journal_norm": true, "vision": false,
+      "max_tokens": {"doc": 9000, "device": 9000, "perf": 9000, "vision": 5000}
+    },
+    "v5": {
+      "mode": "three_stage", "skeleton": true, "keyword_sort": true,
+      "caption_reserve": true, "enumerate_devices": true, "guards": true,
+      "unit_fix": true, "doi_regex": true, "journal_norm": true, "vision": false,
+      "max_tokens": {"doc": 9000, "device": 9000, "perf": 9000, "vision": 5000}
+    },
+    "v6": {
+      "mode": "three_stage", "skeleton": true, "keyword_sort": true,
+      "caption_reserve": true, "enumerate_devices": true, "guards": true,
+      "unit_fix": true, "doi_regex": true, "journal_norm": true, "vision": true,
+      "max_tokens": {"doc": 5000, "device": 9000, "perf": 9000, "vision": 5000}
+    }
+  }
+}

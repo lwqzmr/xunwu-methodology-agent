@@ -1,0 +1,715 @@
+# 正文（已剥离参考文献）
+
+Highly Sensitive, Encapsulated MoS2 Photodetector with Gate
+Controllable Gain and Speed
+Dominik Kufer and Gerasimos Konstantatos*
+ICFO-Institut de Ciencies Fotoniques, The Barcelona Institute of Science and Technology, Castelldefels, Barcelona 08860, Spain
+*
+S Supporting Information
+ABSTRACT: Semiconducting, two-dimensional molybdenum disulﬁde (MoS2) is considered a promising new material for
+highly sensitive photodetection, because of its atomically thin proﬁle and favorable bandgap. However, reported photodetectors
+to date show strong variation in performance due to the detrimental and uncontrollable eﬀects of environmental adsorbates on
+devices due to large surface to volume ratio. Here, we report on highly stable and high-performance monolayer and bilayer MoS2
+photodetectors encapsulated with atomic layer deposited hafnium oxide. The protected devices show enhanced electronic
+properties by isolating them from the ambience as strong n-type doping, vanishing hysteresis, and reduced device resistance. By
+controlling the gate voltage the responsivity and temporal response can be tuned by several orders of magnitude with R ∼10−
+104 A/W and t ∼10 ms to 10 s. At strong negative gate voltage, the detector is operated at higher speed and simultaneously
+exhibits a low-bound, record sensitivity of D* ≥7.7 × 1011 Jones. Our results lead the way for future application of ultrathin,
+ﬂexible, and high-performance MoS2 detectors and prompt for further investigation in encapsulated transition metal
+dichalcogenide optoelectronics.
+KEYWORDS: Molybdenum disulﬁde, HfO2, TMDC, encapsulation, photodetectors
+S
+emiconducting, layered two-dimensional (2D) materials as
+the group of transition metal dichalcogenides (TMDCs)
+are considered candidates for next-generation optoelectronic
+technology. Especially for optoelectronics they hold great
+promise due to their direct bandgap in its single layer form and
+its large absorption coeﬃcient.1,2 Moreover, the bandgap allows
+to operate the TMDCs in phototransistor mode where low
+dark currents can be achieved by ﬁeld-eﬀect modulation to
+depletion. These are favorable conditions for highly sensitive
+photodetectors with strong response and ultralow noise level.3,4
+Up to date, many reports on TMDC photodetectors have been
+published with focus on molybdenum disulﬁde (MoS2)
+however with a huge variety on reported performance
+results.5−18 The devices reported are fabricated as metal−
+TMD−metal photodetector with applied bias to operate as
+photoconductor. Most monolayer and multilayer MoS2 show
+impressively high gain with responsivity up to 103 A/W at the
+cost of extremely low bandwidth with decay times in the range
+of several seconds or more.5,6 Other reports have demonstrated
+much faster response times in the absence of gain and
+responsivity on the order of mA/W.8,9 However, for their
+employment as ultrathin detectors in sensing and imaging high
+sensitivity and decay times of a few tens of milliseconds are
+required.19
+Despite its generally beneﬁcial 2D proﬁle, the large surface to
+volume ratio make those detectors’ performance sensitive to
+the environment. It has been shown, recently, by Furchi et al.
+that the MoS2 photoresponse is based on two distinct
+mechanisms, the photogating and photoconducting eﬀect.10
+The photogating eﬀect is dominant and responsible for
+extremely slow response dynamics and high responsivity values,
+which originate from long-lived charge trapping processes in
+surface bound water molecules or other adsorbates. In several
+studies, it has been proven that physisorbed gas molecules such
+as O2 and H2O electrically deplete MoS2 and MoSe2 by
+withdrawing electrons from the channel.20,21 Accordingly, a
+thorough vacuum annealing at temperatures higher than 100
+Received:
+June 29, 2015
+Revised:
+September 25, 2015
+Published: October 26, 2015
+Letter
+pubs.acs.org/NanoLett
+© 2015 American Chemical Society
+7307
+DOI: 10.1021/acs.nanolett.5b02559
+Nano Lett. 2015, 15, 7307−7313
+Downloaded from pubs.​acs.​org/​nalefd/​article-pdf/​15/​11/​7307/​12140333/​nl5b02559.​pdf by SUN YAT SEN (ZHONGSHAN) UNIV user on 23 November 2026
+
+°C for several hours strongly n-type dope few-layer MoS2 and
+WS2 ﬁeld-eﬀect transistors and improve signiﬁcantly resistance
+and mobility.22−24 Many encapsulation approaches by
+Al2O3,25,26 HfO2,27 or Si3N4
+28 deposited at high temperatures
+or after some preannealing demonstrate similar behavior with
+strong electron doping, improved electronic performance, and
+reduced hysteresis. Yet, none of them investigated its inﬂuence
+on the responsivity and temporal response time for photo-
+detection.
+We show that with a simple encapsulation by HfO2 the
+detector performance can signiﬁcantly improve. Not only does
+the oxide prevent strong current drifting and degradation by
+environmental eﬀects but also n-type dopes the TMDCs
+strongly due to positively ﬁxed oxide charges and the removal
+of atmospheric adsorbates. The responsivity and speed of the
+device can be eﬀectively adjusted by changing the gate voltage
+from enormous gain and slow decay rates with R ∼104 A/W
+and t ∼10 s at VG = 0 V down to R ∼10 A/W and t ∼10 ms in
+the strong gating regime of VG = −40 V. We report the highest
+sensitivity, measured up to date for TMDC photodetectors,
+with D* ≥7.7 × 1011 Jones at which the sensitivity of our
+measurement unit was reached. Data analysis suggests even
+higher detectivity in the stronger gating regime. A shot-noise
+limited detectivity of 8 × 1013 Jones unveils the huge potential
+of encapsulated MoS2 devices for application as ultrathin
+photodetectors in the visible.
+Figure 1a shows a three-dimensional (3D) depiction of a
+MoS2 phototransistor on top of a silicon substrate covered with
+SiO2 oxide. The thin ﬂakes with diﬀerent thicknesses are
+exfoliated with scotch tape, contacts are fabricated by standard
+lithography, and thickness is determined by Raman spectros-
+copy as reported in previous work.29 Finally HfO2 ﬁlm is
+deposited by atomic layer deposition (ALD) to protect from
+the environment using tetrakis(dimethylamino)hafnium and
+H2O precursors. Previous reports on ALD HfO2 growth on
+TMDCs show nonuniform growth without prior surface
+functionalization or seeding-layer.30 To avoid this problem
+and ensure full coverage of the surface, relatively thick oxide of
+around 30 nm was deposited in 300 cycles (see Methods and
+Supporting Information Figure S1). The electrical performance
+of the device was measured before and after the ALD process to
+unveil the eﬀects of encapsulation.
+In Figure 1b, we compare the modulation curve IDS−VG of
+the as-fabricated MoS2 device with encapsulated MoS2/HfO2.
+All measurements were performed under ambient conditions.
+The transfer curves show a vanishing hysteresis after the
+encapsulation, as a strong indication of removal of positive
+charges localized at the MoS2 surface that trapped and released
+electrons during forward and backward sweeps. While the curve
+of the as-fabricated MoS2 showed a threshold voltage VTh ∼2
+V, the ALD annealing and encapsulation shift its threshold
+down to VTh ∼−24 V. The strong n-type doping can be
+explained by the removal of charge trapping adsorbates H2O
+and O2 and by positively ﬁxed charges inside the top-oxide layer
+that further induce electrons into the channel.26,31 From the
+two-terminal measurements, estimates of the eﬀective mobility
+and device resistance can be extracted. The mobility of the
+device improves clearly from 0.5 to 12 cm2/(V s). The evident
+improvement of mobility can be explained by the removal of
+extrinsic charged impurities due to the annealing process and
+quenching of homopolar phonon modes due to the dielectric
+screening.24,32 Additionally the strong doping in the immediate
+vicinity of the metal contact may also lead to lower contact
+resistance and increase two-terminal ﬁeld-eﬀect mobility.33 The
+Figure 1. Device schematic, transfer, and output characteristics of MoS2 and MoS2/HfO2 ﬁeld eﬀect transistor. (a) A 3D sketch of two typical
+TMDC FETs, the front device exposed to air and all types of molecules and the back device protected with HfO2. (b) Transfer curve IDS−VG before
+and after ALD encapsulation. The protected MoS2 FET shows strong n-type doping, vanishing hysteresis, and strong reduction of device resistance.
+(c) The transfer characteristics of MoS2/HfO2 for a range of bias voltages VDS with on/oﬀratios of up to 108. The inset shows the curves in
+logarithmic scale. At very strong negative backgate voltage, the device can be switched oﬀleading to dark currents of picoampere (at the limit of the
+measuring unit). (d) At VG = −40 V, the device maintains switched oﬀeven up to high bias of 5 V while the output curves are nearly ohmic at
+positive VG. The inset shows a linear plot of the IDS−VDS curves. Channel dimensions: W = 5 um, L = 3 um.
+Nano Letters
+Letter
+DOI: 10.1021/acs.nanolett.5b02559
+Nano Lett. 2015, 15, 7307−7313
+7308
+Downloaded from pubs.​acs.​org/​nalefd/​article-pdf/​15/​11/​7307/​12140333/​nl5b02559.​pdf by SUN YAT SEN (ZHONGSHAN) UNIV user on 23 November 2026
+
+device resistance reduces by ∼2 orders of magnitude from 5
+MΩ to 55 kΩ at VG = +10 V. Despite the strong doping, the
+device can be fully depleted at strong negative gate voltages,
+reaching the picoampere limit of the measuring unit. Moreover,
+the device shows extremely high on/oﬀratios of 108 and ohmic
+output curves (Figure 1c,d), as previously reported for HfO2-
+encapsulated single layer MoS2 ﬁeld eﬀect transistor (FET).27
+The improved mobility and resistance together with the
+ultralow dark current in depletion form a fundamental basis
+for highly sensitive phototransistors. Devices were stored inside
+a nitrogen glovebox and the performance was maintained
+throughout several weeks after encapsulation. The same
+fabrication procedure was followed for several MoS2 and few-
+layer MoSe2 devices with HfO2 encapsulation and on MoS2
+devices encapsulated with Al2O3. Results suggest that the
+encapsulation approach is generalizable to other encapsulant
+materials and can be successfully applied on other TMDC
+photodetectors. Measured results can be found in the
+Supporting Information (T1, S2, and S3).
+Responsivity and Charge Carrier Dynamics. Now we
+turn to the optoelectronic characteristics of the device after
+HfO2 encapsulation.
+The spectral responsivity was measured at VG = −32 V over
+the incident wavelength range of 550−800 nm with a constant
+illumination power for all wavelength (Figure 2a). The
+spectrum reveals the expected sharp drop in response at λ ∼
+690 nm, corresponding to its bandgap of 1.8 eV, and indicates
+the photoresponse from the MoS2 ﬂake. Two clear peaks can be
+resolved that stem from the direct bandgap transition at the K-
+point of the Brillouin zone. These features, denoted as exciton
+peak A and B, arise from the splitting of the valence band due
+to spin−orbit coupling. The transfer curve under dark and
+illuminated conditions in Figure 2b shows the response of the
+phototransistor depending on its gate voltage and illumination
+power. The devices are illuminated globally with a spot size of 2
+mm at a wavelength of 635 nm. This allows a decrease of the
+eﬀective light power falling on the device to extremely low
+values and to acquire the response at lowest measurable
+powers. Even at very low power density of 25 μW/cm2, a small
+shift of threshold voltage indicates a sensitive photogating
+eﬀect.
+To get deeper insights into the charge carrier dynamics
+under light, the power dependence of responsivity was
+measured for a wide range of light intensity at several backgates
+VG ≤0 V. At this backgate range, the ratio Ilight/Idark reaches its
+highest value and is therefore most interesting for photo-
+detection. All points were measured with a pulsed laser at 1 Hz
+repetition rate. Figure 2c plots the responsivity, calculated as
+the photocurrent divided by the impinging power, and Figure
+2d sketches simple bandgap models to establish a physical
+picture behind the power dependence. First, we consider the
+backgate range of −20 to 0 V, which corresponds to VG > VTh
+in the schematic (left image). The band model used bases on
+the existence of continuous bandtail and midgap states. These
+Figure 2. Optoelectronic response and charge carrier dynamics. VDS = 5 V. (a) Spectral responsivity of the monolayer MoS2 ﬂake measured at VG =
+−32 V with an illumination intensity of 3.2 mW/cm2. The two exciton peaks A and B, together with a sharp drop at 690 nm can clearly be resolved.
+(b) Measured IDS−VG curves in the dark (black) and under illumination with diﬀerent light intensity (colored). (c) Power-dependent responsivity
+for a wide dynamic range at VG = −40 V until 0 V. The responsivity was measured with a pulsed Laser at 635 nm with 1 Hz frequency. Two trends
+can be observed namely a general reduction of responsivity with gate bias strength and a drop of responsivity at lower illumination power in the
+regime of strongest gate voltage VG. (d) Schematic to explain the behavior of power-dependent responsivity. On the left side of the energy axis, a
+bandgap model with continuous bandtail states for electrons and holes is shown. On the right side, a discrete model is used to depict the carrier
+excitation and trapping dynamics. The left image shows the case of VG > VTH. The centered and right images show VG < VTH under dark and
+illuminated conditions, repectively. EF
+0 is the Fermilevel, EF
+n and EF
+p the quasi Fermilevels of electrons and holes under illumination.
+Nano Letters
+Letter
+DOI: 10.1021/acs.nanolett.5b02559
+Nano Lett. 2015, 15, 7307−7313
+7309
+Downloaded from pubs.​acs.​org/​nalefd/​article-pdf/​15/​11/​7307/​12140333/​nl5b02559.​pdf by SUN YAT SEN (ZHONGSHAN) UNIV user on 23 November 2026
+
+states are introduced in the bandgap due to disorder, defects, or
+sulfur vacancies and can lead to charge trapping and
+recombination, as previously reported.10,34,35 The right side of
+the y-axis shows a model with discrete gap-states to simplify the
+ongoing carrier dynamics, while the left side illustrates a more
+realistic, continuous energy distribution of the density of states
+(DOS). Under illumination, several mechanisms contribute to
+the overall photoresponse as charge carrier excitation,
+separation, carrier trapping, and recombination. For VG >
+VTh, the Fermi level EF is located close to the conduction band
+and the majority of available electron trap states are ﬁlled.
+Under low-light intensity, the deep lying, long-lived hole traps
+ﬁll ﬁrst and with increasing power the shallower trap states
+populate. Because the shallow states have higher DOS and
+shorter lifetimes they dominate the decay dynamics at higher
+optical intensities. A long lifetime of trap states is essential for
+high photoconductive gain. Thus, the dominating shorter
+lifetime of shallow states reduces gain and consequently
+responsivity drops under strong illumination. This behavior is
+well-known for trap-dominated detectors and leads to sublinear
+power dependence of the photocurrent.36,37 Similar results
+were reported earlier for TMDC detectors.5,6,38 The high
+responsivity of up to 5 × 104 A/W for lowest powers can be
+attributed to the generally lower contact resistance in the higher
+gate voltage regime where the device is electrically doped.
+For VG < VTh, a more complex behavior is met. A general
+trend of decreasing responsivity with rising modulation ﬁeld
+strength can be seen with two diﬀerent regimes in its power
+dependence, a short rise of responsivity at lower power
+followed by a drop of responsivity at higher power. Moreover,
+the most sensitive point (responsivity maximum) shifts to
+higher illumination intensity with increasing gate strength. To
+understand the mechanism behind this phenomenon one has to
+carefully distinguish between recombination centers and
+(sensitizing) trap states.39,40 Recombination centers are located
+closer to the midgap and favor recombination of electron−hole
+pairs, while trap states are closer to their corresponding band
+edge and are likely to trap one charge carrier for certain time
+(lifetime) depending on the depth of the trap state. At VG <
+VTh, the Fermi level EF,0 (under dark conditions) moves away
+from the conduction band and progressively more states above
+are unoccupied, which serve as recombination centers and
+reduce the responsivity (Figure 2d center). Under illumination,
+the electron and hole density is temporarily augmented (Figure
+2d right) expressed with the steady-state or Quasi-Fermi levels
+EF,n and EF,p, respectively. Therefore, by an initial increase in
+light intensity the Quasi-Fermi levels move apart and embrace
+more unoccupied recombination channels, eﬀectively prolong-
+ing carrier lifetime of the majority carrier and consequently
+rising responsivity. Because at stronger ﬁeld modulation EF,0
+consecutively moves further to the midgap and the number of
+unoccupied recombination centers increases, higher light
+intensity is needed to ﬁll them again and the responsivity
+maximum shifts to higher power. After that point, the quasi-
+Fermi level EF,n approaches the conduction band and the
+responsivity drops again due to the mechanism explained in the
+case of VG > VTh. This is a very simple model to account for the
+experimental ﬁndings of Figure 2c. In reality, more complex
+mechanisms are at play due to possibly diﬀerent trap energy
+Figure 3. Encapsulation eﬀect on photoresponse and speed of mono- and bilayer devices: drain current during 1 cycle of light modulation for a
+bilayer MoS2 device (a) and its corresponding protected device MoS2/HfO2 (b). The photocurrent improves by a factor of ∼40 and at the same time
+the decay time decreases by more than 1 order of magnitude. VDS = 1 V. (c) Power-dependent responsivity before and after HfO2 encapsulation of a
+bilayer MoS2 device. Responsivity were measured at backgate voltages where the device was fully depleted at VG = −10 V and VG = −40 V for MoS2
+and MoS2/HfO2, respectively. The responsivity is improved by more than an order of magnitude and the device is sensitive to even lower
+illumination intensity than before. VDS = 1 V. (d) Logarithmic scale photoresponse to light pulses of 5 mW/cm2 with 1 Hz repetition rate. The pulses
+are stable, the drain current IDS does not drift and returns to the initial picoampere level after switching oﬀthe light. (e) Normalized photocurrent
+pulses measured at 100 mHz and 41 mW/cm2 for several backgate voltages. With increasing gate bias, the decay times (90−10%) reduce
+signiﬁcantly. (f) The responsivity of a single layer MoS2 device and its corresponding decay time as a function of backgate voltage plotted for 41
+mW/cm2 illumination intensity. VDS = 5 V.
+Nano Letters
+Letter
+DOI: 10.1021/acs.nanolett.5b02559
+Nano Lett. 2015, 15, 7307−7313
+7310
+Downloaded from pubs.​acs.​org/​nalefd/​article-pdf/​15/​11/​7307/​12140333/​nl5b02559.​pdf by SUN YAT SEN (ZHONGSHAN) UNIV user on 23 November 2026
+
+distribution, trap density, and carrier capture probability for
+electrons and holes and merit further investigation.39,40
+Temporal Response. One of the major limitations of
+previously reported MoS2 photodetectors is a frequency
+response of much lower than 1 Hz for sensitive devices with
+gain, originating from surface bound H2O molecules under-
+neath and on top of the MoS2 ﬂake. Yet, little eﬀorts have been
+made to improve TMDC photodetectors in terms of speed
+while maintaining high responsivity. Unprotected MoS2 devices
+usually suﬀer from drifting after illumination, reveal extremely
+slow decays back to its previous dark current level or show even
+persistent photoconductivity,6,41 thus hampering a reliable
+study of the decay dynamics of MoS2 detectors. Figure 3 panels
+a and b shows the measured IDS during 1 cycle of light
+modulation for a bilayer MoS2 device before and after
+encapsulation, respectively. The photocurrent improves by a
+factor of ∼40 while the decay time decreases by more than 1
+order of magnitude. The power-dependent responsivity of
+another bilayer device is illustrated before and after HfO2
+encapsulation in Figure 3c. To fairly compare the device
+performance with and without encapsulation, the detectors
+were characterized at a backgate voltage in which the minimum
+dark current level is reached, that is, at VG = −10 V and VG =
+−40 V for the case of MoS2 and MoS2/HfO2, respectively.
+Signiﬁcant improvement of responsivity and speed was
+observed for all measured devices after the encapsulation
+process. The strongly gated, encapsulated devices demonstrate
+stable and constant photoswitching performance throughout
+many switching cycles (Figure 3d) and relax fast to the initial
+dark conductivity after switching oﬀthe light source. To further
+prove the impact of H2O molecules on device performance and
+the improved stability of the encapsulated devices, a series of
+control experiments were conducted by exposing the devices to
+harsh and highly humid conditions. Even after exposure to
+relative humidity of up to 80% the encapsulated devices
+exhibited stable electronic and optoelectronic performance
+(Supporting Information Figure S4).
+As discussed earlier, the gate voltage has strong inﬂuence on
+the gain of the device by controlling the occupancy of gap states
+which, in turn, will reﬂect in its temporal response. Figure 3e
+shows the normalized photocurrent, measured at the same
+illumination power of 41 mW/cm2, for diﬀerent gate bias VG ≤
+0 V. The temporal response strongly depends on applied ﬁeld
+modulation and is in agreement with the responsivity behavior.
+The larger amount of unoccupied recombination channels at
+strong gate voltage eﬀectively shorten the majority carrier
+lifetime, resulting in much faster temporal response down to 7
+ms. The fall times, measured from 90% to 10% of the maximum
+photocurrent after light is switched oﬀ, together with its
+corresponding responsivity measured at 41 mW/cm2 are
+plotted versus VG in Figure 3f. The decay of the photocurrent
+after cessation of excitation depends strongly on the light
+intensity impinging on the device. At lower intensity, the
+temporal response will be primarily determined by the long
+lifetime of deep hole traps. With increasing intensity deep trap
+states get saturated and short-lived, shallow hole traps populate
+and dominate the decay dynamics. Thus, the decay times get
+faster with higher illumination intensity.
+Noise and Sensitivity. As shown in previous sections, the
+responsivity and time response depend severely on backgate
+Figure 4. Noise and sensitivity. VDS = 5 V (a) Drain current IDS (dark), responsivity R, and measured detectivity D* as a function of back-gate
+voltage VG. The responsivity values correspond to the maximum values of Figure 2c for each backgate voltage. Despite a drop of responsivity for
+more negative VG the faster decreasing noise leads to increase in sensitivity with maximum measured D* = 7.7 × 1011 Jones at VG = −32 V. At
+stronger VG, the measuring unit reaches its noise ﬂoor. (b) Noise power spectral density for the same range of backgate voltages. The curves show
+clear 1/f component for low frequency that is not visible within the systems noise ﬂoor at −35 and −40 V. (c) Measured versus theoretical shot-
+noise limited noise current density. For strong gating bias, the dark current reduces and the measured noise current approaches slowly the shot-noise
+limit.
+Nano Letters
+Letter
+DOI: 10.1021/acs.nanolett.5b02559
+Nano Lett. 2015, 15, 7307−7313
+7311
+Downloaded from pubs.​acs.​org/​nalefd/​article-pdf/​15/​11/​7307/​12140333/​nl5b02559.​pdf by SUN YAT SEN (ZHONGSHAN) UNIV user on 23 November 2026
+
+voltage and can vary within orders of magnitude by operating
+the device either in its depletion or accumulation region.
+Although the highest responsivity is measured in the
+accumulating regime, the nearly ohmic contacts lead to lower
+contact resistance and thus result in high dark current that is
+not favorable for sensitive photodetection. While many TMDC
+photodetector reports focus on responsivity, reported at a
+variety of diﬀerent VG, a more important ﬁgure of merit is the
+detectivity D* that also takes into account the bandwidth,
+geometry, and noise of the device. The detectivity is deﬁned as
+D* = R × (AB)1/2/iN, where R is the responsivity, A is the area,
+B is the bandwidth, and iN the measured noise current of the
+device. To get a fast estimation of the sensitivity of devices, D*
+can be approached by considering the shot noise as main noise
+source with iN_SN = (2eIdark)1/2. The 2D materials however
+contain a predominant 1/f-noise component due to nonohmic
+contacts and disorder or edge defects that cannot be
+neglected.42−44 Figure 4a outlines the dark current, the
+maximum responsivity and the resulting detectivity versus
+backgate voltage, measured at a bandwidth of 1 Hz. Figure 4b
+summarizes a full set of measured spectral noise density iN
+2 at
+diﬀerent VG to determine the detectivity. A considerable
+decrease of the spectral noise density of several orders of
+magnitude for stronger gating voltages was observed. While the
+curve at −20 V shows a clear 1/f component, at VG = −40 V
+(and −35 V) the noise ﬂoor of the measuring unit is reached
+showing a ﬂat spectral noise density line. This is the lowest
+noise level measurable with our system corresponding to
+picoampere of dark current. In Supporting Information Figure
+S5, the magniﬁed noise curves at VG = −20 V and VG = −40 V
+are plotted. Despite the huge responsivity values at VG ∼−20−
+0 V, the detectivity shows its lowest values due to high noise at
+such high levels of dark current. The detectivity improves for
+stronger gating and reaches a maximum measured value at VG =
+−32 V of 7.7 × 1011 Jones (1.7 × 1012 Jones for other device,
+Supporting Information T1), which to the best of our
+knowledge is the highest MoS2 detectivity reported so far.
+Following the observed trend of noise decreasing faster than
+responsivity with increasing backgate voltage, we expect that
+the sensitivity may further improve at stronger gating, where
+the actual noise of the device cannot be resolved in our
+measurements. Figure 4c shows the measured noise and the
+calculated shot noise versus dark current. The measured noise
+slowly approaches the shot noise limit with increased gating
+strength. The shot noise limited detectivity of this device
+reaches 8 × 1013 Jones, 2 orders of magnitude higher than the
+measured sensitivity, showing the huge potential of MoS2 in
+sensitive photodetection. Owing to the 1/f n
+
+# 补充材料（SI）
+
+ 
+Highly sensitive, encapsulated MoS2 photodetector with gate controllable gain and 
+speed. 
+ 
+Dominik Kufer and Gerasimos Konstantatos* 
+ 
+D. Kufer and Prof. G. Konstantatos. ICFO-Institut de Ciencies Fotoniques, The Barcelona 
+Institute of Science and Technology, 08860 Castelldefels (Barcelona), Spain  
+ 
+E-mail: (Gerasimos.konstantatos@icfo.es) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from pubs.​acs.​org/​nalefd/​article-supplement/​1257862/​pdf/​nl5b02559_si_001/​ by SUN YAT SEN (ZHONGSHAN) UNIV user on 23 November 2026
+
+1.) Device overview 
+ 
+The encapsulation approach was tested on several samples. The manuscript and SOM 
+display data of four MoS2 and one MoSe2 device which are summarized in Table T1.  
+ 
+ 
+Device 
+MoS2 _ 1 
+MoS2 _ 2 
+MoS2 _3 
+MoS2 _4 
+MoSe2 
+ 
+Layer 
+thickness 
+ 
+ 
+monolayer 
+ 
+bilayer 
+ 
+bilayer 
+ 
+   monolayer 
+ 
+   Multi-layer 
+ 
+Dimension 
+(WxL) 
+ 
+5 um  x 3 um 
+ 
+ 
+7 um x 4 um 
+ 
+12.5 um x 2.4 
+um 
+ 
+6.0 um x 1.5 
+um 
+ 
+11.5 um x 
+6.5 um 
+ 
+Oxide 
+ 
+ 
+HfO2 
+ 
+HfO2 
+ 
+HfO2 
+ 
+Al2O3 
+ 
+HfO2 
+ 
+Mobility 
+(pristine) 
+ 
+0.5 cm2/Vs 
+ 
+6.4 cm2/Vs 
+ 
+3.3 cm2/Vs 
+ 
+10 cm2/Vs 
+ 
+5.9 cm2/Vs 
+ 
+Mobility 
+(encapsulated) 
+ 
+12 cm2/Vs 
+ 
+21.5 cm2/Vs 
+ 
+8.1 cm2/Vs 
+ 
+52 cm2/Vs 
+ 
+16 cm2/Vs 
+ 
+VDS 
+ 
+5 V 
+ 
+ 
+3 V 
+ 
+1 V 
+ 
+5 V 
+ 
+5 V 
+ 
+Responsivity 
+R 
+(at strong gate 
+Vg) 
+ 
+434 A/W 
+ 
+ 
+400 A/W 
+ 
+563 A/W 
+ 
+406 A/W 
+ 
+16 A/W 
+ 
+Detectivity D* 
+ 
+7.7 * 1011Jones 
+ 
+ 
+7*1010Jones 
+ 
+1.7*1012Jones 
+ 
+3.8* 1011Jones 
+ 
+1.0*1011Jone
+s 
+ 
+Decay time  
+(in depletion) 
+ 
+7 ms 
+(41 mW/cm2) 
+ 
+10 ms 
+(41 mW/cm2) 
+ 
+180 ms 
+(26 mW/cm2) 
+ 
+55 ms 
+(3.5 mW/cm2) 
+ 
+5 ms 
+(3 uW/cm2) 
+ 
+ 
+Table T1. Characteristics and figure of merit of all displayed devices. 
+ 
+ 
+ 
+ 
+ 
+Downloaded from pubs.​acs.​org/​nalefd/​article-supplement/​1257862/​pdf/​nl5b02559_si_001/​ by SUN YAT SEN (ZHONGSHAN) UNIV user on 23 November 2026
+
+2.) Atomic layer deposition and AFM images 
+ 
+To assure a full coverage of the nanoflakes by HfOx the atomic layer deposition process was 
+performed in 300 cycles leading to approximately 30 nm of oxide thickness. Atomic force 
+microscope (AFM) was used to control the coverage of the nanoflakes.  
+ 
+ 
+ 
+Figure S1. AFM images of two different devices after HfOx encapsulation. MoS2 device 1 (a) 
+and MoSe2 device (b) with entirely covered surface.  
+ 
+ 
+ 
+3.) Encapsulation with Al2O3 
+ 
+Figure S2 demonstrates the device performance of monolayer MoS2 encapsulated with a 
+30 nm thick Al2O3 film. The device improvement after encapsulation demonstrates very 
+similar trends as HfO2 encapsulated devices and proves that this approach is generalizable 
+to other encapsulant materials. 
+Downloaded from pubs.​acs.​org/​nalefd/​article-supplement/​1257862/​pdf/​nl5b02559_si_001/​ by SUN YAT SEN (ZHONGSHAN) UNIV user on 23 November 2026
+
+ 
+Figure S2. MoS2 vs. MoS2/Al2O3 device performance. (a) Linear transfer curve IDS-VG 
+before and after ALD encapsulation. Inset: logarithmic plot. VDS = 0.1 V. (b) Corresponding 
+field-effect mobility. The mobility µ is determined in the linear regime of the device where 
+the transfer curve IDS-VG shows the highest slope (At VG ~ 25 V). The encapsulation 
+improves mobility by a factor of ~ 5 from 10 cm2/Vs to 52 cm2/Vs (c) Power dependent 
+responsivity after Al2O3 encapsulation. The responsivity improved by more than an order of 
+magnitude compared to the previous unprotected device. VDS = 5 V. (d) Decay curves before 
+and after encapsulation after switching of a light pulse with 3.5 mW/cm2 illumination 
+intensity. 
+ 
+ 
+4.) MoSe2 device  
+ 
+Figure S3 summarizes a full set of measurements for MoSe2 to demonstrate that the 
+encapsulation approach can be applied on other 2-dimensional materials with similar 
+trends and improvement. 
+ 
+Downloaded from pubs.​acs.​org/​nalefd/​article-supplement/​1257862/​pdf/​nl5b02559_si_001/​ by SUN YAT SEN (ZHONGSHAN) UNIV user on 23 November 2026
+
+ 
+ 
+Figure S3.  Dataset of the MoSe2 device. (a) Linear transfer curve IDS-VG before and after 
+ALD encapsulation. Inset: logarithmic plot. VDS = 1 V. (b) Power dependent responsivity 
+before and after HfO2 encapsulation. VDS = 1 V. (c) Power dependent responsivity for 
+different backgate voltages VG. VDS = 5 V. (d) Decay times and responsivity depending on 
+VG for low power of 3uW/cm2. (e) Noise power density for different VG. (f)  Dark current IDS, 
+responsivity R and measured detectivity D* as a function of VG. 
+Downloaded from pubs.​acs.​org/​nalefd/​article-supplement/​1257862/​pdf/​nl5b02559_si_001/​ by SUN YAT SEN (ZHONGSHAN) UNIV user on 23 November 2026
+
+5.) Device stability under humid conditions 
+ 
+In order to confirm the higher stability due to the oxide encapsulation, a series of control 
+experiments under harsh, humid environment was performed. Therefore two monolayer 
+devices were prepared, pristine MoS2 and encapsulated MoS2/HfO2, which underwent the 
+same humidity conditions. Both samples were characterized in ambient conditions first and 
+then consecutively exposed to different humidity conditions inside a climatic chamber with 
+relative humidity (RH) of 40%, 60% and 80%. Both samples were kept inside the chamber 
+under stable RH values for around one hour and measured right afterwards. The results are 
+depicted in Figure S6 for the pristine (a) and the encapsulated device (b). The pristine device 
+is clearly affected by the harsh environment and shows increase of hysteresis and strong 
+reduction of on-current. The initial mobility of 3.7 cm2/Vs in air is reduced to 1.7 cm2/Vs, 1.4 
+cm2/Vs and 0.9 cm2/Vs after exposure to 40%, 60% and 80% respectively. The protected 
+device on the other hand shows minor impact of the harsh humidity conditions. The IDS-VG 
+curve stays free of hysteresis and mobility doesn’t change. Also the photoresponse and decay 
+dynamics are quite stable after the humidity treatment and show responsivity on the order of 
+30 A/W (measured at Vg = -40 V) with decay times of 90 – 150 ms, while the pristine device 
+measured under same conditions gave responsivity of 4 A/W with corresponding decay times 
+of 2-3 s. 
+Downloaded from pubs.​acs.​org/​nalefd/​article-supplement/​1257862/​pdf/​nl5b02559_si_001/​ by SUN YAT SEN (ZHONGSHAN) UNIV user on 23 November 2026
+
+ 
+Figure S4.  MoS2 vs. MoS2/HfO2 device performance after harsh humidity treatment. The top 
+panel illustrates linear IDS-VG curves of the pristine (a) and the protected device (b) measured 
+before and after different RH treatments of 40%, 60% and 80%. The bottom panel shows the 
+corresponding decay dynamics. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from pubs.​acs.​org/​nalefd/​article-supplement/​1257862/​pdf/​nl5b02559_si_001/​ by SUN YAT SEN (ZHONGSHAN) UNIV user on 23 November 2026
+
+6.) Noise measurements 
+ 
+Figure S5.  Measured noise power density at two different backgate voltages. (a) At VG = -20 
+V a clear 1/f component can be seen for low frequency. (b) At VG = -40 V the noise floor of 
+the measuring unit is reached and the noise power density of the device cannot be 
+determined. 
+ 
+Downloaded from pubs.​acs.​org/​nalefd/​article-supplement/​1257862/​pdf/​nl5b02559_si_001/​ by SUN YAT SEN (ZHONGSHAN) UNIV user on 23 November 2026

@@ -1,0 +1,85 @@
+{
+  "model": "qwen2.5-7b-instruct",
+  "arm": "B1",
+  "key": "C22",
+  "data": {
+    "doi": "10.1007/s40843-021-1955-0",
+    "journal_year": {
+      "journal": "Sci China Mater",
+      "year": 2022
+    },
+    "material_thickness_nm": {
+      "material": "NiO",
+      "thickness_nm": 75
+    },
+    "layer_count": "单层",
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {
+      "material": "Au",
+      "thickness_nm": 80
+    },
+    "best_responsivity_aw": 703,
+    "responsivity_conditions": {
+      "wavelength_nm": null,
+      "optical_power": null,
+      "vds_v": -15,
+      "vg_v": null
+    },
+    "zero_gate_responsivity_aw": null,
+    "response_time": {
+      "rise": null,
+      "fall": null
+    },
+    "device_count_and_attribution": {
+      "count": null,
+      "note": "未说明"
+    }
+  },
+  "_parts": {
+    "doi": {
+      "doi": "10.1007/s40843-021-1955-0"
+    },
+    "journal_year": {
+      "journal": "Sci China Mater",
+      "year": 2022
+    },
+    "material_thickness_nm": {
+      "material": "NiO",
+      "thickness_nm": 75
+    },
+    "layer_count": {
+      "layer_count": "单层"
+    },
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {
+      "material": "Au",
+      "thickness_nm": 80
+    },
+    "best_responsivity_aw": {
+      "best_responsivity_aw": 703
+    },
+    "responsivity_conditions": {
+      "wavelength_nm": null,
+      "optical_power": null,
+      "vds_v": -15,
+      "vg_v": null
+    },
+    "zero_gate_responsivity_aw": {
+      "zero_gate_responsivity_aw": null
+    },
+    "response_time": {
+      "rise": null,
+      "fall": null
+    },
+    "device_count_and_attribution": {
+      "count": null,
+      "note": "未说明"
+    }
+  }
+}

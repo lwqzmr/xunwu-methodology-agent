@@ -1,0 +1,43 @@
+{
+  "model": "qwen2.5-7b-instruct",
+  "arm": "B6",
+  "key": "C12",
+  "data": {
+    "doi": "10.1002/adma.201201909",
+    "journal_year": {
+      "journal": "Adv. Mater.",
+      "year": 2012
+    },
+    "material_thickness_nm": {
+      "material": "MoS2",
+      "thickness_nm": null
+    },
+    "layer_count": "多层(>10层)",
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {
+      "material": "Au",
+      "thickness_nm": null
+    },
+    "best_responsivity_aw": 12,
+    "responsivity_conditions": {
+      "wavelength_nm": null,
+      "optical_power": "50 mWcm^-2",
+      "vds_v": 1,
+      "vg_v": -3
+    },
+    "zero_gate_responsivity_aw": null,
+    "response_time": {
+      "rise": "not measurable within our experimental setup",
+      "fall": "not measurable within our experimental setup"
+    },
+    "device_count_and_attribution": {
+      "count": 2,
+      "note": "best responsivity and response time data belong to the phototransistor with Vds = 1V and Vgs = -3V"
+    }
+  },
+  "_raw": null,
+  "_nav_chars": 3155
+}

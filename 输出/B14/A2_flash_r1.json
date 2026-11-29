@@ -1,0 +1,50 @@
+{
+  "key": "B14",
+  "arm": "A2",
+  "model": "flash",
+  "rep": 1,
+  "data": {
+    "doi": "10.1021/nl5008085",
+    "journal_year": {
+      "journal": "Nano Letters",
+      "year": 2014
+    },
+    "material_thickness_nm": {
+      "material": "少层黑磷（few-layer black phosphorus, b-P）",
+      "thickness_nm": 8
+    },
+    "layer_count": "多层(>10层)",
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {
+      "material": "Ti/Au (5/50 nm)",
+      "thickness_nm": null
+    },
+    "best_responsivity_aw": 0.0048,
+    "responsivity_conditions": {
+      "wavelength_nm": 640,
+      "optical_power": null,
+      "vds_v": 0.2,
+      "vg_v": 0
+    },
+    "zero_gate_responsivity_aw": 0.0048,
+    "response_time": {
+      "rise": "1 ms",
+      "fall": "4 ms"
+    },
+    "device_count_and_attribution": {
+      "count": 6,
+      "note": "论文共研究 6 个独立器件；主文展示的器件为 Device 6（AFM 高度 8 nm，15 层），最高响应度 0.0048 A/W（Vds = 200 mV、Vg = 0 V、λ = 640 nm）以及 1 ms/4 ms 响应时间（λ = 640 nm、Pd = 6.49 μW、Vds = 100 mV）均属于 Device 6；其余器件（SI Fig. S5–S7）显示相似的定性行为"
+    }
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 9338,
+  "completion_tokens": 979,
+  "reasoning_tokens": 633,
+  "error": null,
+  "seconds": 4.0,
+  "artifact_sha": "7cb0f7a63e8cd530",
+  "raw": "{\"doi\": \"10.1021/nl5008085\", \"journal_year\": {\"journal\": \"Nano Letters\", \"year\": 2014}, \"material_thickness_nm\": {\"material\": \"少层黑磷（few-layer black phosphorus, b-P）\", \"thickness_nm\": 8}, \"layer_count\": \"多层(>10层)\", \"channel_lw_um\": {\"L\": null, \"W\": null}, \"electrode\": {\"material\": \"Ti/Au (5/50 nm)\", \"thickness_nm\": null}, \"best_responsivity_aw\": 0.0048, \"responsivity_conditions\": {\"wavelength_nm\": 640, \"optical_power\": null, \"vds_v\": 0.2, \"vg_v\": 0}, \"zero_gate_responsivity_aw\": 0.0048, \"response_time\": {\"rise\": \"1 ms\", \"fall\": \"4 ms\"}, \"device_count_and_attribution\": {\"count\": 6, \"note\": \"论文共研究 6 个独立器件；主文展示的器件为 Device 6（AFM 高度 8 nm，15 层），最高响应度 0.0048 A/W（Vds = 200 mV、Vg = 0 V、λ = 640 nm）以及 1 ms/4 ms 响应时间（λ = 640 nm、Pd = 6.49 μW、Vds = 100 mV）均属于 Device 6；其余器件（SI Fig. S5–S7）显示相似的定性行为\"}}"
+}

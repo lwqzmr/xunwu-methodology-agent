@@ -1,0 +1,88 @@
+﻿篇,臂,模型,项,结果,说明
+L13,A0,flash,doi,PASS,gold=10.1038/nnano.2013.100 out=10.1038/nnano.2013.100
+L13,A0,flash,journal_year,PASS,gold=nature nanotech/2013 out=Nature Nanotechnology/2013
+L13,A0,flash,material_thickness,PASS,gold=0.65 out=monolayer MoS2/0.65
+L13,A0,flash,layer,PASS,gold=单层 out=单层
+L13,A0,flash,electrode,FAIL,"gold=['au', '金']/[90] out={'material': 'gold', 'thickness_nm': 90}"
+L13,A0,flash,best_responsivity,PASS,gold=880 out=880
+L13,A0,flash,conditions,PASS,"gold={'wave': 561, 'power_w': 1.5e-10, 'vds': 8, 'vg': -70} out={'wavelength_nm': 561, 'optical_power': '150 pW', 'vds_v': 8, 'vg_v': -70} | 波长True 功率True 偏压True 栅压True"
+L13,A0,flash,zero_gate,PASS,gold=None out=None
+L13,A0,flash,response_time,PASS,"gold=4.0/9.0s out={'rise': '4 s', 'fall': '9 s (with gate pulse: less than 0.6 s)'}"
+L13,A0,flash,attribution,PASS,out=正文明确涉及两个独立器件：主器件（图1–图3及图4，包含最高响应度880 A/W测量）和另一个用于图2d光谱响应的“类似的单层MoS2器件”。880 A/W最高响应度属于主器件，条件为561 nm、150 pW、Vds=8 V、Vg=-70 V。
+L13,A1,flash,doi,PASS,gold=10.1038/nnano.2013.100 out=10.1038/nnano.2013.100
+L13,A1,flash,journal_year,PASS,gold=nature nanotech/2013 out=Nature Nanotechnology/2013
+L13,A1,flash,material_thickness,PASS,gold=0.65 out=单层 MoS2/0.65
+L13,A1,flash,layer,PASS,gold=单层 out=单层
+L13,A1,flash,electrode,PASS,"gold=['au', '金']/[90] out={'material': 'Au（金）', 'thickness_nm': 90}"
+L13,A1,flash,best_responsivity,PASS,gold=880 out=880
+L13,A1,flash,conditions,PASS,"gold={'wave': 561, 'power_w': 1.5e-10, 'vds': 8, 'vg': -70} out={'wavelength_nm': 561, 'optical_power': '150 pW（≈24 mW cm−2）', 'vds_v': 8, 'vg_v': -70} | 波长True 功率True 偏压True 栅压True"
+L13,A1,flash,zero_gate,PASS,gold=None out=None
+L13,A1,flash,response_time,PASS,"gold=4.0/9.0s out={'rise': '4 s（trise，Vds = 8 V，Vg = −70 V，单指数拟合）', 'fall': '9 s（tdecay，Vds = 8 V，Vg = −70 V）；加栅脉冲重置后衰减时间小于 0.6 s（受限于测量时间分辨率）'}"
+L13,A1,flash,attribution,PASS,out=论文包含两个独立器件：(1) 主器件（图1a–b 光学照片所示，用于图2a–c、图3、图4 的测量），最高响应度 880 A W−1 属于该主器件，条件为 λ = 561 nm、入射功率 150 pW、Vds = 8 V、Vg = −70 V；(2) 图2d 光谱响应曲线来自作者所述“a similar monolayer MoS2 device”，为另一器件，且该图纵轴为任意单位（a.u.），并非绝对响应度定标。响应时间（4 s / 9 s）与 NEP（1.8 × 10−15 W Hz−1/2）也来自主器件在 Vds = 8 V、Vg = −70 V 下的测量。
+L13,A2,flash,doi,PASS,gold=10.1038/nnano.2013.100 out=10.1038/nnano.2013.100
+L13,A2,flash,journal_year,PASS,gold=nature nanotech/2013 out=Nature Nanotechnology/2013
+L13,A2,flash,material_thickness,PASS,gold=0.65 out=单层MoS2/0.65
+L13,A2,flash,layer,PASS,gold=单层 out=单层
+L13,A2,flash,electrode,PASS,"gold=['au', '金']/[90] out={'material': '金（Au）', 'thickness_nm': 90}"
+L13,A2,flash,best_responsivity,PASS,gold=880 out=880
+L13,A2,flash,conditions,PASS,"gold={'wave': 561, 'power_w': 1.5e-10, 'vds': 8, 'vg': -70} out={'wavelength_nm': 561, 'optical_power': '150 pW（≈24 µW cm−2）', 'vds_v': 8, 'vg_v': -70} | 波长True 功率True 偏压True 栅压True"
+L13,A2,flash,zero_gate,PASS,gold=None out=None
+L13,A2,flash,response_time,PASS,"gold=4.0/9.0s out={'rise': 'trise = 4 s（Vds = 8 V、Vg = −70 V）', 'fall': 'tdecay = 9 s（Vds = 8 V、Vg = −70 V）；施加栅脉冲复位后下降时间小于0.6 s'}"
+L13,A2,flash,attribution,PASS,out=器件总数未报告；文中出现主器件与“similar monolayer MoS2 device”（图2d）。880 A W−1的最高响应度及trise = 4 s、tdecay = 9 s的响应时间都归属于主器件（图1、3、4）；波长依赖的光谱响应（400–680 nm）归属于“相似单层MoS2器件”（图2d）
+B14,A0,flash,doi,PASS,gold=10.1021/nl5008085 out=10.1021/nl5008085
+B14,A0,flash,journal_year,PASS,gold=nano lett/2014 out=Nano Letters/2014
+B14,A0,flash,material_thickness,PASS,gold=8 out=few-layer black phosphorus (b-P)/8
+B14,A0,flash,layer,PASS,gold=多层 out=多层(>10层)
+B14,A0,flash,electrode,PASS,"gold=['ti', 'au', '钛', '金']/[5, 50] out={'material': 'Ti/Au (Ti 5 nm / Au 50 nm)', 'thickness_nm': [5.0, 50.0]}"
+B14,A0,flash,best_responsivity,PASS,gold=0.0048 out=0.0048
+B14,A0,flash,conditions,FAIL,"gold={'wave': 640, 'power_w': 1e-08, 'vds': 0.2, 'vg': 0} out={'wavelength_nm': 640, 'optical_power': None, 'vds_v': 0.2, 'vg_v': 0} | 波长True 功率False 偏压True 栅压True"
+B14,A0,flash,zero_gate,PASS,gold=0.0048 out=0.0048
+B14,A0,flash,response_time,PASS,"gold=0.001/0.004s out={'rise': '1 ms', 'fall': '4 ms'}"
+B14,A0,flash,attribution,PASS,out=论文研究了 6 个独立的 b-P FET 器件（Figure S1、S5、S6、S7 中的 6 个 panel 一一对应）；正文展示的器件是 Device 6（厚度 8 nm，约 15 层），最高响应度 4.8 mA/W（λ = 640 nm，Vds = 200 mV，Vg = 0 V）属于该 Device 6。
+B14,A1,flash,doi,PASS,gold=10.1021/nl5008085 out=10.1021/nl5008085
+B14,A1,flash,journal_year,PASS,gold=nano lett/2014 out=Nano Letters/2014
+B14,A1,flash,material_thickness,PASS,gold=8 out=少层黑磷（b-P）/8
+B14,A1,flash,layer,PASS,gold=多层 out=多层(>10层)
+B14,A1,flash,electrode,PASS,"gold=['ti', 'au', '钛', '金']/[5, 50] out={'material': 'Ti/Au（Ti 5 nm / Au 50 nm）', 'thickness_nm': [5.0, 50.0]}"
+B14,A1,flash,best_responsivity,PASS,gold=0.0048 out=0.0048
+B14,A1,flash,conditions,FAIL,"gold={'wave': 640, 'power_w': 1e-08, 'vds': 0.2, 'vg': 0} out={'wavelength_nm': 640, 'optical_power': None, 'vds_v': 0.2, 'vg_v': 0} | 波长True 功率False 偏压True 栅压True"
+B14,A1,flash,zero_gate,PASS,gold=0.0048 out=0.0048
+B14,A1,flash,response_time,PASS,"gold=0.001/0.004s out={'rise': '1 ms（10%–90% 上升时间；图4a 条件 λ = 640 nm, Pd = 6.49 μW, Vds = 100 mV）', 'fall': '4 ms（10%–90% 下降时间；图4a 条件 λ = 640 nm, Pd = 6.49 μW, Vds = 100 mV）'}"
+B14,A1,flash,attribution,PASS,out=共研究 6 个独立 b-P FET（SI 图 S1、S5–S7 逐器件面板 a–f）。正文图 1–4 展示的均为同一器件，即 SI 中的 Device 6（厚度 8 nm、约 15 层）；最高响应度 4.8 mA/W（0.0048 A/W，640 nm，Vds = 200 mV，Vg = 0 V）属于该展示器件（Device 6，SI 图 S6f/S7f 为其对应面板）。SI 其余器件仅给类似定性趋势，不作主器件数据。另注：正文光响应段称 Vds = 200 mV，而图4a 图注为 Vds = 100 mV，两者存在偏压表述冲突。
+B14,A2,flash,doi,PASS,gold=10.1021/nl5008085 out=10.1021/nl5008085
+B14,A2,flash,journal_year,PASS,gold=nano lett/2014 out=Nano Letters/2014
+B14,A2,flash,material_thickness,PASS,"gold=8 out=少层黑磷（few-layer black phosphorus, b-P）/8"
+B14,A2,flash,layer,PASS,gold=多层 out=多层(>10层)
+B14,A2,flash,electrode,PASS,"gold=['ti', 'au', '钛', '金']/[5, 50] out={'material': 'Ti/Au (5/50 nm)', 'thickness_nm': [5.0, 50.0]}"
+B14,A2,flash,best_responsivity,PASS,gold=0.0048 out=0.0048
+B14,A2,flash,conditions,FAIL,"gold={'wave': 640, 'power_w': 1e-08, 'vds': 0.2, 'vg': 0} out={'wavelength_nm': 640, 'optical_power': None, 'vds_v': 0.2, 'vg_v': 0} | 波长True 功率False 偏压True 栅压True"
+B14,A2,flash,zero_gate,PASS,gold=0.0048 out=0.0048
+B14,A2,flash,response_time,PASS,"gold=0.001/0.004s out={'rise': '1 ms', 'fall': '4 ms'}"
+B14,A2,flash,attribution,PASS,out=论文共研究 6 个独立器件；主文展示的器件为 Device 6（AFM 高度 8 nm，15 层），最高响应度 0.0048 A/W（Vds = 200 mV、Vg = 0 V、λ = 640 nm）以及 1 ms/4 ms 响应时间（λ = 640 nm、Pd = 6.49 μW、Vds = 100 mV）均属于 Device 6；其余器件（SI Fig. S5–S7）显示相似的定性行为
+D14,A0,flash,doi,PASS,gold=10.1021/nn5027388 out=10.1021/nn5027388
+D14,A0,flash,journal_year,PASS,gold=acs nano/2014 out=ACS Nano/2014
+D14,A0,flash,material_thickness,PASS,gold=11 out=black phosphorus/11
+D14,A0,flash,layer,FAIL,gold=多层 out=少层(3-10层)
+D14,A0,flash,electrode,FAIL,"gold=['ni', 'au', '镍', '金']/[20, 60] out={'material': 'Ni/Au', 'thickness_nm': None}"
+D14,A0,flash,best_responsivity,PASS,gold=3.54 out=3.54
+D14,A0,flash,conditions,FAIL,"gold={'wave': 633, 'power_w': 1e-06, 'vds': 2, 'vg': 40} out={'wavelength_nm': 633, 'optical_power': '1 μW', 'vds_v': 2, 'vg_v': None} | 波长True 功率True 偏压True 栅压False"
+D14,A0,flash,zero_gate,PASS,gold=None out=None
+D14,A0,flash,attribution,PASS,out=主器件（BP约11 nm，图3-5）；光电流映射器件（BP约22 nm，图6）；SI图S1a和S1b所示另外两个器件。最高响应度3.54 A/W（Vd=+2 V，1 μW）来自SI所述one particular device，原文未明确其编号。
+D14,A1,flash,doi,PASS,gold=10.1021/nn5027388 out=10.1021/nn5027388
+D14,A1,flash,journal_year,PASS,gold=acs nano/2014 out=ACS Nano/2014
+D14,A1,flash,material_thickness,PASS,gold=11 out=黑磷（少层）/11
+D14,A1,flash,layer,FAIL,gold=多层 out=少层(3-10层)
+D14,A1,flash,electrode,PASS,"gold=['ni', 'au', '镍', '金']/[20, 60] out={'material': 'Ni/Au（20/60 nm）', 'thickness_nm': [20.0, 60.0]}"
+D14,A1,flash,best_responsivity,PASS,gold=3.54 out=3.54
+D14,A1,flash,conditions,FAIL,"gold={'wave': 633, 'power_w': 1e-06, 'vds': 2, 'vg': 40} out={'wavelength_nm': 633, 'optical_power': '1 μW', 'vds_v': 2, 'vg_v': None} | 波长True 功率True 偏压True 栅压False"
+D14,A1,flash,zero_gate,PASS,gold=None out=None
+D14,A1,flash,attribution,PASS,out=论文未给出总器件数；正文图1c为主器件（BP约11 nm，MoS2约0.9 nm），正文称除非另有说明结果均来自该器件。SI图S1另示两个不同器件；SI S3说明最高响应度来自“某一特定器件”，未指明是否与主器件或S1器件重合；图6光电流映射使用另一个更大结区器件（BP约22 nm）。最高响应度3.54 A/W（Vd=+2 V，1 μW，633 nm）归SI S3/S5的特定器件，不是正文主器件的典型值1.27 A/W（正向）或11 mA/W（反向）。
+D14,A2,flash,doi,PASS,gold=10.1021/nn5027388 out=10.1021/nn5027388
+D14,A2,flash,journal_year,PASS,gold=acs nano/2014 out=ACS Nano/2014
+D14,A2,flash,material_thickness,PASS,gold=11 out=黑磷/单层MoS2异质结（黑磷11 nm，MoS2 0.9 nm）/11
+D14,A2,flash,layer,FAIL,gold=多层 out=未说明
+D14,A2,flash,electrode,PASS,"gold=['ni', 'au', '镍', '金']/[20, 60] out={'material': 'Ni/Au（20/60 nm）', 'thickness_nm': [20.0, 60.0]}"
+D14,A2,flash,best_responsivity,PASS,gold=3.54 out=3.54
+D14,A2,flash,conditions,FAIL,"gold={'wave': 633, 'power_w': 1e-06, 'vds': 2, 'vg': 40} out={'wavelength_nm': 633, 'optical_power': '1 μW', 'vds_v': 2, 'vg_v': None} | 波长True 功率True 偏压True 栅压False"
+D14,A2,flash,zero_gate,PASS,gold=None out=None
+D14,A2,flash,attribution,FAIL,"out=总器件数未报告；SI称多个器件可重复并展示两个不同器件（Fig. S1a,b）；正文主要电/光结果来自Fig. 1c所示特定器件；最高响应度3.54 A/W来自SI S3所述一个特定器件；光电流mapping使用另一较大结区器件（黑磷22 nm）。"

@@ -1,0 +1,50 @@
+{
+  "key": "K15",
+  "arm": "A1",
+  "model": "flash",
+  "rep": 1,
+  "data": {
+    "doi": "10.1021/acs.nanolett.5b02559",
+    "journal_year": {
+      "journal": "Nano Letters",
+      "year": 2015
+    },
+    "material_thickness_nm": {
+      "material": "MoS2",
+      "thickness_nm": null
+    },
+    "layer_count": "单层",
+    "channel_lw_um": {
+      "L": 3,
+      "W": 5
+    },
+    "electrode": {
+      "material": "未说明",
+      "thickness_nm": null
+    },
+    "best_responsivity_aw": 50000,
+    "responsivity_conditions": {
+      "wavelength_nm": 635,
+      "optical_power": "lowest powers（最低可测光强，脉冲激光1 Hz）",
+      "vds_v": 5,
+      "vg_v": null
+    },
+    "zero_gate_responsivity_aw": 10000,
+    "response_time": {
+      "rise": null,
+      "fall": "衰减时间(90%−10%)最短可达7 ms（41 mW/cm2，强栅压）"
+    },
+    "device_count_and_attribution": {
+      "count": 5,
+      "note": "SI表T1列出一个主器件与另外四个器件：MoS2_1（单层，HfO2，5 um×3 um，VDS=5 V）、MoS2_2（双层，HfO2，7 um×4 um，VDS=3 V）、MoS2_3（双层，HfO2，12.5 um×2.4 um，VDS=1 V）、MoS2_4（单层，Al2O3，6.0 um×1.5 um，VDS=5 V）、MoSe2（多层，HfO2，11.5 um×6.5 um，VDS=5 V），另有湿度对照实验中的两个单层器件。最高响应度5×10^4 A/W出自图2c的单层MoS2_1主器件（W=5 um，L=3 um，VDS=5 V，635 nm脉冲激光，低光强、VG>VTh的积累区），该值并非T1中“强栅”条件下的434 A/W；7.7×10^11 Jones探测率（VG=−32 V）也属于该主器件，T1中另一器件MoS2_3的探测率为1.7×10^12 Jones；图3c的双层器件为另一独立器件（MoS2_2/MoS2_3，正文未编号），图3f为单层器件。"
+    }
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 10079,
+  "completion_tokens": 1763,
+  "reasoning_tokens": 1199,
+  "error": null,
+  "seconds": 8.3,
+  "artifact_sha": "5062069fc7c9b15d",
+  "raw": "{\n  \"doi\": \"10.1021/acs.nanolett.5b02559\",\n  \"journal_year\": {\"journal\": \"Nano Letters\", \"year\": 2015},\n  \"material_thickness_nm\": {\"material\": \"MoS2\", \"thickness_nm\": null},\n  \"layer_count\": \"单层\",\n  \"channel_lw_um\": {\"L\": 3, \"W\": 5},\n  \"electrode\": {\"material\": \"未说明\", \"thickness_nm\": null},\n  \"best_responsivity_aw\": 50000,\n  \"responsivity_conditions\": {\"wavelength_nm\": 635, \"optical_power\": \"lowest powers（最低可测光强，脉冲激光1 Hz）\", \"vds_v\": 5, \"vg_v\": null},\n  \"zero_gate_responsivity_aw\": 10000,\n  \"response_time\": {\"rise\": null, \"fall\": \"衰减时间(90%−10%)最短可达7 ms（41 mW/cm2，强栅压）\"},\n  \"device_count_and_attribution\": {\"count\": 5, \"note\": \"SI表T1列出一个主器件与另外四个器件：MoS2_1（单层，HfO2，5 um×3 um，VDS=5 V）、MoS2_2（双层，HfO2，7 um×4 um，VDS=3 V）、MoS2_3（双层，HfO2，12.5 um×2.4 um，VDS=1 V）、MoS2_4（单层，Al2O3，6.0 um×1.5 um，VDS=5 V）、MoSe2（多层，HfO2，11.5 um×6.5 um，VDS=5 V），另有湿度对照实验中的两个单层器件。最高响应度5×10^4 A/W出自图2c的单层MoS2_1主器件（W=5 um，L=3 um，VDS=5 V，635 nm脉冲激光，低光强、VG>VTh的积累区），该值并非T1中“强栅”条件下的434 A/W；7.7×10^11 Jones探测率（VG=−32 V）也属于该主器件，T1中另一器件MoS2_3的探测率为1.7×10^12 Jones；图3c的双层器件为另一独立器件（MoS2_2/MoS2_3，正文未编号），图3f为单层器件。\"}\n}"
+}

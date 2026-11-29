@@ -1,0 +1,39 @@
+{
+  "doi": [
+    "5832"
+  ],
+  "journal_year": [
+    "Adv. Mater.",
+    "2012"
+  ],
+  "material_thickness_nm": [
+    "MoS",
+    "thickness"
+  ],
+  "layer_count": [
+    "multilayer"
+  ],
+  "channel_lw_um": [
+    "length",
+    "width"
+  ],
+  "electrode": [
+    "Ti/Au"
+  ],
+  "best_responsivity_aw": [
+    "responsivity",
+    "A/W"
+  ],
+  "responsivity_conditions": [
+    "spectral response"
+  ],
+  "zero_gate_responsivity_aw": [
+    "zero gate voltage"
+  ],
+  "response_time": [
+    "response time"
+  ],
+  "device_count_and_attribution": [
+    "device"
+  ]
+}

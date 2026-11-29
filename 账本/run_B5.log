@@ -1,0 +1,72 @@
+
+[Z13] 27214 字符 / 934 行
+   doi                          命中5   2.6s  {"doi": "10.1002/adma.201301244"}
+   journal_year                 命中8   2.5s  {"journal": "Adv. Mater.", "year": 2013}
+   material_thickness_nm        命中7   2.4s  {"material": "MoS2", "thickness_nm": null}
+   layer_count                  命中5   2.3s  {"layer_count": "单层"}
+   channel_lw_um                命中1   2.3s  {"L": null, "W": null}
+   electrode                    命中7   2.4s  {"material": "Ti/Au", "thickness_nm": null}
+   best_responsivity_aw         命中8   2.3s  {"best_responsivity_aw": 2200}
+   responsivity_conditions      命中15  2.7s  {"wavelength_nm": null, "optical_power": null, "vds_v": null, "vg_v": "50"}
+   zero_gate_responsivity_aw    无命中
+   response_time                命中9   2.3s  {"rise": null, "fall": "50"}
+   device_count_and_attribution 命中5   2.3s  {"count": null, "note": "未说明"}
+  → 合计 24.1s
+
+[C12] 20258 字符 / 409 行
+   doi                          命中4   2.5s  {"doi": "10.1002/adma.201201909"}
+   journal_year                 命中7   2.4s  {"journal": "Adv. Mater.", "year": 2012}
+   material_thickness_nm        命中10  2.4s  {"material": "MoS2", "thickness_nm": 40}
+   layer_count                  命中5   2.4s  {"layer_count": "单层 / 多层(>10层)"}
+   channel_lw_um                无命中
+   electrode                    命中9   2.4s  {"material": "Au", "thickness_nm": 300}
+   best_responsivity_aw         命中5   2.3s  {"best_responsivity_aw": null}
+   responsivity_conditions      命中13  2.3s  失败
+   zero_gate_responsivity_aw    无命中
+   response_time                命中5   2.3s  {"rise": null, "fall": null}
+   device_count_and_attribution 无命中
+  → 合计 18.9s
+
+[W15] 40539 字符 / 821 行
+   doi                          命中5   2.6s  {"doi": "10.1002/adfm.201500216"}
+   journal_year                 命中8   2.4s  {"journal": "Adv. Funct. Mater.", "year": 2015}
+   material_thickness_nm        命中9   2.4s  {"material": "MoS2", "thickness_nm": 60}
+   layer_count                  命中5   2.5s  {"layer_count": "多层(>10层) / 少层(3-10层)"}
+   channel_lw_um                无命中
+   electrode                    命中8   2.3s  {"material": "Ag", "thickness_nm": 50}
+   best_responsivity_aw         命中7   2.3s  {"best_responsivity_aw": 300}
+   responsivity_conditions      命中12  2.6s  {"wavelength_nm": null, "optical_power": null, "vds_v": null, "vg_v": null}
+   zero_gate_responsivity_aw    命中2   2.2s  {"zero_gate_responsivity_aw": null}
+   response_time                命中10  2.4s  {"rise": "3", "fall": "40"}
+   device_count_and_attribution 命中5   2.4s  {"count": null, "note": "原文未明确说明器件的数量及性能归属"}
+  → 合计 24.3s
+
+[C22] 33619 字符 / 773 行
+   doi                          命中1   2.5s  {"doi": "10.1007/s40843-021-1955-0"}
+   journal_year                 命中10  3.1s  失败
+   material_thickness_nm        命中10  2.4s  {"material": "MoS2", "thickness_nm": null}
+   layer_count                  命中5   2.3s  {"layer_count": "单层"}
+   channel_lw_um                命中3   2.3s  {"L": null, "W": null}
+   electrode                    命中8   2.3s  {"material": "Au", "thickness_nm": 75}
+   best_responsivity_aw         命中8   2.3s  {"best_responsivity_aw": 703}
+   responsivity_conditions      命中14  2.8s  {"wavelength_nm": 660, "optical_power": "89.1 mW cm−2", "vds_v": null, "vg_v": -
+   zero_gate_responsivity_aw    无命中
+   response_time                命中3   2.2s  {"rise": null, "fall": null}
+   device_count_and_attribution 无命中
+  → 合计 22.3s
+
+[K15] 33652 字符 / 715 行
+   doi                          命中5   2.6s  {"doi": "10.1021/acs.nanolett.5b02559"}
+   journal_year                 命中9   2.5s  {"journal": "Nano Lett.", "year": 2015}
+   material_thickness_nm        命中9   2.5s  {"material": "SiO2", "thickness_nm": 30}
+   layer_count                  命中5   2.4s  {"layer_count": "单层 / 双层 / 多层(>10层)"}
+   channel_lw_um                命中1   2.3s  {"L": 3, "W": 5}
+   electrode                    无命中
+   best_responsivity_aw         命中9   2.4s  {"best_responsivity_aw": 50000}
+   responsivity_conditions      命中15  2.7s  {"wavelength_nm": 635, "optical_power": null, "vds_v": -40, "vg_v": null}
+   zero_gate_responsivity_aw    命中1   2.2s  {"zero_gate_responsivity_aw": null}
+   response_time                命中10  2.5s  {"rise": null, "fall": "7 ms, 10 ms, 180 ms"}
+   device_count_and_attribution 命中2   2.5s  {"count": 2, "note": "图S1展示了两个不同的器件，且有具体的性能数据对应这两个器件"}
+  → 合计 24.6s
+
+完成。

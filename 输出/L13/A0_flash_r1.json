@@ -1,0 +1,50 @@
+{
+  "key": "L13",
+  "arm": "A0",
+  "model": "flash",
+  "rep": 1,
+  "data": {
+    "doi": "10.1038/NNANO.2013.100",
+    "journal_year": {
+      "journal": "Nature Nanotechnology",
+      "year": 2013
+    },
+    "material_thickness_nm": {
+      "material": "monolayer MoS2",
+      "thickness_nm": 0.65
+    },
+    "layer_count": "单层",
+    "channel_lw_um": {
+      "L": null,
+      "W": null
+    },
+    "electrode": {
+      "material": "gold",
+      "thickness_nm": 90
+    },
+    "best_responsivity_aw": 880,
+    "responsivity_conditions": {
+      "wavelength_nm": 561,
+      "optical_power": "150 pW",
+      "vds_v": 8,
+      "vg_v": -70
+    },
+    "zero_gate_responsivity_aw": null,
+    "response_time": {
+      "rise": "4 s",
+      "fall": "9 s (with gate pulse: less than 0.6 s)"
+    },
+    "device_count_and_attribution": {
+      "count": 2,
+      "note": "正文明确涉及两个独立器件：主器件（图1–图3及图4，包含最高响应度880 A/W测量）和另一个用于图2d光谱响应的“类似的单层MoS2器件”。880 A/W最高响应度属于主器件，条件为561 nm、150 pW、Vds=8 V、Vg=-70 V。"
+    }
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 6886,
+  "completion_tokens": 3001,
+  "reasoning_tokens": 2737,
+  "error": null,
+  "seconds": 15.0,
+  "artifact_sha": null,
+  "raw": "{\"doi\":\"10.1038/NNANO.2013.100\",\"journal_year\":{\"journal\":\"Nature Nanotechnology\",\"year\":2013},\"material_thickness_nm\":{\"material\":\"monolayer MoS2\",\"thickness_nm\":0.65},\"layer_count\":\"单层\",\"channel_lw_um\":{\"L\":null,\"W\":null},\"electrode\":{\"material\":\"gold\",\"thickness_nm\":90},\"best_responsivity_aw\":880,\"responsivity_conditions\":{\"wavelength_nm\":561,\"optical_power\":\"150 pW\",\"vds_v\":8,\"vg_v\":-70},\"zero_gate_responsivity_aw\":null,\"response_time\":{\"rise\":\"4 s\",\"fall\":\"9 s (with gate pulse: less than 0.6 s)\"},\"device_count_and_attribution\":{\"count\":2,\"note\":\"正文明确涉及两个独立器件：主器件（图1–图3及图4，包含最高响应度880 A/W测量）和另一个用于图2d光谱响应的“类似的单层MoS2器件”。880 A/W最高响应度属于主器件，条件为561 nm、150 pW、Vds=8 V、Vg=-70 V。\"}}"
+}

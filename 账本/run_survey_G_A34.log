@@ -1,0 +1,17 @@
+[A3] G00: 0.000  43.6s  pred={'count': 37, 'total': 91624.92, 'max': 21039.44} 真值={'count': 30, 'total': 164286.81, 'max': 20966.44}  覆盖=1.0  finish=stop 2321tok/rows=50
+[A3] G01: 0.333  39.5s  pred={'count': 42, 'total': 183277.58, 'max': 19521.45} 真值={'count': 31, 'total': 236762.65, 'max': 19521.45}  覆盖=1.0  finish=stop 2325tok/rows=50
+[A3] G02: 0.000  39.6s  pred={'count': 23, 'total': 137677.58, 'max': 10100.64} 真值={'count': 27, 'total': 139320.7, 'max': 10403.19}  覆盖=1.0  finish=stop 2298tok/rows=50
+[A3] G03: 0.000  40.0s  pred={'count': 41, 'total': 132778.5, 'max': 18697.6} 真值={'count': 28, 'total': 181039.5, 'max': 18725.93}  覆盖=1.0  finish=stop 2317tok/rows=50
+[A3] G04: 0.000  39.7s  pred={'count': 40, 'total': 136378.55, 'max': 17318.81} 真值={'count': 32, 'total': 175696.82, 'max': 22608.6}  覆盖=1.0  finish=stop 2293tok/rows=50
+[A3] G05: 0.000  39.9s  pred={'count': 25, 'total': 73919.98, 'max': 16383.62} 真值={'count': 29, 'total': 123247.88, 'max': 16283.62}  覆盖=1.0  finish=stop 2309tok/rows=50
+  → A3 平均 0.056（覆盖 1.000）
+
+[A4] G00: 0.333  0.0s  pred={'count': 30, 'total': 163335.81, 'max': 20954.44} 真值={'count': 30, 'total': 164286.81, 'max': 20966.44}  覆盖=1.0  finish=chunked Nonetok/rows=50
+[A4] G01: 0.333  0.0s  pred={'count': 25, 'total': 179624.58, 'max': 19521.45} 真值={'count': 31, 'total': 236762.65, 'max': 19521.45}  覆盖=0.8  finish=chunked Nonetok/rows=40
+[A4] G02: 0.667  0.0s  pred={'count': 27, 'total': 139315.9, 'max': 10393.19} 真值={'count': 27, 'total': 139320.7, 'max': 10403.19}  覆盖=1.0  finish=chunked Nonetok/rows=50
+[A4] G03: 0.333  0.0s  pred={'count': 28, 'total': 180841.82, 'max': 18697.6} 真值={'count': 28, 'total': 181039.5, 'max': 18725.93}  覆盖=1.0  finish=chunked Nonetok/rows=50
+[A4] G04: 1.000  0.0s  pred={'count': 32, 'total': 175699.62, 'max': 22608.6} 真值={'count': 32, 'total': 175696.82, 'max': 22608.6}  覆盖=1.0  finish=chunked Nonetok/rows=50
+[A4] G05: 0.333  0.0s  pred={'count': 29, 'total': 123282.88, 'max': 16279.62} 真值={'count': 29, 'total': 123247.88, 'max': 16283.62}  覆盖=1.0  finish=chunked Nonetok/rows=50
+  → A4 平均 0.500（覆盖 0.967）
+
+汇总： {'A3': 0.056, 'A4': 0.5}

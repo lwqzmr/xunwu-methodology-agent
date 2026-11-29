@@ -1,0 +1,821 @@
+# 正文（已剥离参考文献）
+
+FULL PAPER
+© 2015 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+2910
+wileyonlinelibrary.com
+ 1.  Introduction 
+ Graphene, a typical 2D material, has aroused tremendous atten-
+tion due to its outstanding electronic, optical, and mechanical 
+properties. [ 1–5 ] However, the semi-metal properties with zero 
+bandgap of graphene have restricted its applications in elec-
+tronic and optoelectronic devices, which require semiconductor 
+ MoS 2 /Si Heterojunction with Vertically Standing Layered 
+Structure for Ultrafast, High-Detectivity, Self-Driven 
+Visible–Near Infrared Photodetectors 
+ Liu  Wang ,  Jiansheng  Jie , *  Zhibin  Shao ,  Qing  Zhang ,  Xiaohong  Zhang , *  Yuming  Wang , 
+ Zheng  Sun ,  and  Shuit-Tong  Lee * 
+ As an interesting layered material, molybdenum disulﬁ de (MoS 2 ) has been 
+extensively studied in recent years due to its exciting properties. However, 
+the applications of MoS 2 in optoelectronic devices are impeded by the lack 
+of high-quality p–n junction, low light absorption for mono-/multilayers, and 
+the difﬁ culty for large-scale monolayer growth. Here, it is demonstrated that 
+MoS 2 ﬁ lms with vertically standing layered structure can be deposited on sil-
+icon substrate with a scalable sputtering method, forming the heterojunction-
+type photodetectors. Molecular layers of the MoS 2 ﬁ lms are perpendicular to 
+the substrate, offering high-speed paths for the separation and transporta-
+tion of photo-generated carriers. Owing to the strong light absorption of the 
+relatively thick MoS 2 ﬁ lm and the unique vertically standing layered structure, 
+MoS 2 /Si heterojunction photodetectors with unprecedented performance are 
+actualized. The self-driven MoS 2 /Si heterojunction photodetector is sensitive 
+to a broadband wavelength from visible light to near-infrared light, showing 
+an extremely high detectivity up to ≈10 13 Jones (Jones = cm Hz 1/2 W −1 ), and 
+an ultrafast response speed of ≈3 µs. The performance is signiﬁ cantly better 
+than the photodetectors based on mono-/multilayer MoS 2 nanosheets. 
+Additionally, the MoS 2 /Si photodetectors exhibit excellent stability in air for 
+a month. This work unveils the great potential of MoS 2 /Si heterojunction for 
+optoelectronic applications. 
+DOI: 10.1002/adfm.201500216
+ L. Wang, Prof. J. S. Jie, Dr. Z. B. Shao, Q. Zhang, 
+Prof. X. H. Zhang, Y. M. Wang, Z. Sun, Prof. S.-T. Lee 
+ Institute of Functional Nano and 
+Soft Materials (FUNSOM) 
+ Collaborative Innovation Center of Suzhou 
+Nano Science and Technology 
+ Jiangsu Key Laboratory for Carbon-Based 
+Functional Materials and Devices 
+ Soochow University 
+ Suzhou ,  Jiangsu  215123 ,  P. R. China 
+E-mail:  jsjie@suda.edu.cn;  xhzhang@mail.ipc.ac.cn;  apannale@suda.edu.cn 
+materials 
+with 
+nonzero 
+bandgap. [ 6 ] 
+Recently, other kinds of 2D materials such 
+as layered metal dichalcogenides have 
+attracted much research interest due to 
+their excellent electronic and optical prop-
+erties, as well as nonzero band gap. [ 7–9 ] 
+Molybdenum disulﬁ de (MoS 2 ), a typical 
+2D metal dichalcogenide, exhibits a direct 
+bandgap of 1.8 eV in monolayer and an 
+indirect bandgap of 1.3 eV for bulk or 
+multilayer. [ 10,11 ] It shows a high carrier 
+mobility of ≈200 cm 2 V −1 s −1 for monolayer 
+and ≈500 cm 2 V −1 s −1 for few layers. [ 12,13 ] 
+More importantly, the light absorption of 
+MoS 2 spans from visible to near-infrared 
+spectral region (350–950 nm), [ 14 ] and 
+reaches 5–10% of incident sunlight in a 
+thickness of less than 1 nm, achieving 
+one order of magnitude higher sunlight 
+absorption than GaAs and Si. [ 15 ] Based 
+on these appealing properties, MoS 2 has 
+found important applications in various 
+ﬁ elds, such as catalysis, [ 16,17 ] nanoelec-
+tronics, [ 18,19 ] light harvesting, [ 20,21 ] and 
+photovoltaics. [ 22–24 ] For instance, 200 nm 
+thick MoS 2 membrane stacked with Au 
+forms a Schottky-barrier solar cell to 
+achieve a power conversion efﬁ ciency of 1.8%. [ 14 ] The thinnest 
+photovoltaic devices were developed from the MoS 2 /graphene 
+and WS 2 /MoS 2 stacked monolayers, which showed power con-
+version efﬁ ciencies of 1%, corresponding to one to three orders 
+of magnitude higher power densities than the existing solar 
+cells. [ 15,25 ] 
+ As a key component for the nano-optoelectronic system, 
+photodetectors based on semiconductor nanostructures have 
+attracted much attention. [ 26,27 ] For practical applications, e.g., 
+imaging and optical communication, fast response speed and 
+high sensitivity of the photodetectors are much desirable. [ 28 ] 
+Though photodetectors with remarkable speed and sensitivity 
+have been developed from various 1D nanostructures, such 
+as ZnSe, [ 29 ] CdS, [ 30 ] GaN [ 31 ] nanowires and nanoribbons, the 
+inherent difﬁ culties of 1D nanostructures in device integration 
+impede their wide applications. In contrast, 2D layered mate-
+rials offer the great promise of fabricating high-performance 
+photodetectors for large-scale applications. To date, photodetec-
+tors based on mono-/multilayer MoS 2 or MoS 2 /graphene hybrid 
+Adv. Funct. Mater. 2015, 25, 2910–2919
+www.afm-journal.de
+www.MaterialsViews.com
+
+FULL PAPER
+2911
+wileyonlinelibrary.com
+© 2015 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+structure have been intensively studied. [ 32–34 ] They show excel-
+lent device characteristics in terms of high sensitivity and wide 
+band response. However, because of the absence of high-quality 
+p–n junctions, MoS 2 -based photodetectors still suffer from low 
+detectivity (10 8 –10 10 Jones) (Jones = cm Hz 1/2 W −1 ) and slow 
+response speed (70–10 6 µs). [ 32–34 ] On the other hand, monolayer 
+or multilayer MoS 2 can only absorb a small portion of incident 
+light due to the small thickness, thus restricting photocurrent 
+improvement. Differing from graphene, which can be attained 
+in large-area through catalytic growth on metal substrates, [ 35 ] 
+large-area growth of intact monolayer MoS 2 , e.g., in square cen-
+timeter size, has not yet been widely demonstrated, [ 36 ] making 
+it difﬁ cult to utilize the monolayer MoS 2 for large-scale device 
+applications. 
+ In comparison to the formation of homojunctions or heter-
+ojunctions, respectively, from one or two different 2D layered 
+materials, [ 33,37 ] the formation of heterojunctions by combining 
+a 2D layered material with a semiconductor offers a feasible 
+and easier way to construct high-performance optoelectronic 
+devices by harnessing the advantages of both materials. [ 38,39 ] 
+Taking graphene as an example, the fabrication of graphene/
+crystalline silicon (c-Si) heterojunctions has yielded high-efﬁ -
+ciency solar cells (>10%) and ultrafast photodetectors with 40 
+GHz band. [ 28,35,40–42 ] The high-quality junction, along with the 
+strong built-in electric ﬁ eld at the junction, is suggested to be 
+responsible for the extraordinary device performance of the gra-
+phene/Si heterojunctions. However, up to now, there are few 
+reports on MoS 2 /Si heterojunctions due to the difﬁ culty in the 
+growth of large-area intact monolayer MoS 2 . Salahuddin et al. 
+reported the fabrication of heterojunction photodetectors con-
+sisting of 60 nm thick mechanically exfoliated MoS 2 ﬂ ake and 
+100 nm amorphous silicon (a-Si). [ 43 ] Despite the high respon-
+sivity of 210 mA W −1 , the device exhibited a slow response 
+speed of 0.3 ms due to structural defects in a-Si. Therefore, 
+compared to the graphene/Si devices, there is a large room for 
+the improvement of the MoS 2 /Si heterojunction devices. 
+ Herein, we report the construction of MoS 2 /c-Si heterojunc-
+tions and their applications as high-sensitivity, ultrafast, self-
+driven visible-near infrared (NIR) photodetectors. Large-area 
+MoS 2 ﬁ lm with a distinct vertically standing layered structure 
+was deposited by using a facile and scalable magnetron sput-
+tering method. The light absorption of the MoS 2 ﬁ lm was 
+remarkably enhanced due to the large ﬁ lm thickness, whereas 
+the vertically standing layered structure greatly facilitated 
+the transport of photo-generated carriers along the in-plane 
+direction to the top collection electrode. Signiﬁ cantly, the MoS 2 /
+Si heterojunctions exhibited pronounced photovoltaic activity, 
+enabling their applications as self-driven photodetectors oper-
+ated at zero bias voltage. The self-driven MoS 2 /Si photodetec-
+tors showed excellent characteristics in terms of wide pho-
+toresponse range of 450–1050 nm, ultrafast response speed 
+of ≈3 µs, extremely high detectivity of ≈10 13 Jones, and robust 
+environmental stability. The performance characteristics have 
+largely surpassed those reported for MoS 2 -based photodetec-
+tors, as shown in  Table  1 . It is expected that the MoS 2 /Si hetero-
+junctions will have important applications in high-performance 
+optoelectronic devices. 
+ 2.  Results and Discussion 
+ Figure  1 a illustrates the X-ray diffraction (XRD) patterns of the 
+sputter-deposited MoS 2 ﬁ lm on the Si substrate with a thick-
+ness of approx. 150 nm. The ﬁ lm size is 2 cm × 2 cm (inset 
+in Figure  1 a). Large-size MoS 2 ﬁ lm can be readily obtained 
+by increasing the sizes of substrate and MoS 2 target. Post-
+annealing at 800 °C in Ar for 10 min was conducted to further 
+improve the crystal quality of the ﬁ lm. All the diffraction peaks 
+in the patterns can be indexed to MoS 2 with a hexagonal phase 
+(JCPDS Card No. 75-1539). The as-prepared MoS 2 ﬁ lm shows a 
+relatively strong (100) peak and a broadened (110) peak. After 
+annealing, the intensities of the diffraction peaks are remark-
+ably enhanced, along with the appearance of new peaks for 
+(103) and (200) faces, indicating that the crystallinity of the 
+ﬁ lm is improved. The MoS 2 ﬁ lm has a polycrystalline structure, 
+whereas the strong (100) and (200) peaks disclose the prefer-
+ential [100] orientation of the ﬁ lm on the Si substrate. Raman 
+spectra were measured to investigate the crystal structures of 
+the MoS 2 ﬁ lm, as shown in Figure  1 b. Prior research indicates 
+that there is a signiﬁ cant difference in the scattering modes of 
+Raman spectra for MoS 2 nanosheets with different layer num-
+bers. MoS 2 nanosheets usually show two strong signals from 
+in-plane  E 1 2g and out-of-plane  A 1g vibrations. The  E 1 2g vibration 
+tends to red-shift, whereas the  A 1g vibration tends to blue-shift, 
+with an increasing MoS 2 layer number, [ 44,45 ] which enables the 
+determination of the layer number from the difference of these 
+two vibrations. As a thick MoS 2 ﬁ lm (approx. 150 nm) was 
+adopted in this work to enhance light absorption, the Raman 
+spectra are more likely to be identical to that of the MoS 2 bulk 
+material. In Figure  1 b, two dominant Raman modes at wave 
+Adv. Funct. Mater. 2015, 25, 2910–2919
+www.afm-journal.de
+www.MaterialsViews.com
+ Table 1.  Performance comparison of our MoS 2 /Si heterojunction-based photodetector with the MoS 2 -based photodetectors in literatures. 
+Device
+Measurement condition 
+(wavelength, bias)
+Detectivity 
+[cm Hz 1/2 W −1 ]
+Rise time 
+[µs]
+Fall time 
+[µs]
+Ref.
+MoS 2 /Si heterojunction
+808 nm,  V = 0 V
+≈10 13 
+≈3
+≈40
+This work
+MoS 2 p–n diode
+500 nm,  V = 1.5 V
+3 × 10 10 
+1.5 × 10 5 
+_
+ [63] 
+Monolayer MoS 2 phototransistor
+561 nm,  V DS a) = 8 V,  V G b) = −70 V
+_
+4 × 10 6 
+9 × 10 6 
+ [34] 
+Multilayer MoS 2 phototransistor
+532 nm,  V DS = 10 V,  V G = 0 V
+≈10 10 
+70
+110
+ [32] 
+MoS 2 –graphene hybrid phototransistor
+632.8 nm,  V DS = 0.1 V,  V G = 0 V
+_
+2.8 × 10 5 
+1.5 × 10 6 
+ [33] 
+MoS 2 /a-Si heterojunction
+550 nm,  V = 1 V
+_
+300
+300
+ [43] 
+ a) The voltage applied on drain and source electrodes;  b) The voltage applied on gate electrode. 
+ 16163028, 2015, 19, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.201500216 by Zhongshan University, Wiley Online Library on [23/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+FULL PAPER
+2912
+wileyonlinelibrary.com
+© 2015 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+numbers of 382 and 408 cm −1 , respectively, can be identi-
+ﬁ ed. This result is consistent with the previous report and the 
+Raman modes can be assigned to the  E 1 2g and  A 1g modes of 
+a thick MoS 2 ﬁ lm, respectively. [ 9,14 ] After annealing, the peak 
+intensities are remarkably improved, whereas the peak width 
+is decreased, revealing the superior crystallinity of the annealed 
+ﬁ lm. X-ray photoemission spectroscopy (XPS) analysis was con-
+ducted to determine the components and binding energies of 
+the annealed MoS 2 ﬁ lm (Figure  1 c,d). The peaks at 229.3 and 
+232.5 eV are related to Mo 3d 5/2 and Mo 3d 3/2 orbitals, respec-
+tively, whereas S 2p 3/2 and S 2p 1/2 orbitals of divalent sulﬁ de 
+ions (S 2− ) are observed at 162.2 and 163.3 eV, respectively. The 
+results are in good agreement with the reported values for the 
+MoS 2 crystal. [ 46–48 ] 
+ Figure  2 a depicts the schematic illustration of the MoS 2 /
+Si heterojunction photodetector. The MoS 2 ﬁ lm was depos-
+ited on the p-Si substrate with a predeﬁ ned SiO 2 window 
+via magnetron sputtering, so that the effective device area 
+could be precisely determined by the window size (3 mm 
+× 3 mm). A 50 nm Ag electrode was used as the top con-
+tact to MoS 2 , whereas 50 nm Au served as the back contact 
+to p-Si. To gain more insight into the structure of the MoS 2 /
+Si heterojunction, a cross-sectional transmission electron 
+microscopy (TEM) investigation was performed, as shown 
+in Figure  2 b–e. The MoS 2 ﬁ lm deposited by sputtering 
+has a uniform thickness of approx. 150 nm (Figure  2 b). 
+From the energy dispersive X-ray spectroscopy (EDS) 
+line-scanning analysis (Figure  2 c) and the high-resolution TEM 
+(HRTEM) image at the junction interface (Figure  2 d), we can 
+see that there is a thin SiO 2 interfacial layer (≈10 nm) between 
+the Si substrate and the MoS 2 ﬁ lm. The thin SiO 2 layer is likely 
+caused by oxidation of silicon during ﬁ lm deposition due to 
+the residual oxygen in the deposition chamber. Interestingly, 
+Figure  2 b,d,e discloses that the MoS 2 ﬁ lm is polycrystalline 
+with a vertically standing layered structure. The layer distance 
+of ≈0.67 nm in the HRTEM images corresponds to the (001) 
+face of MoS 2 , and is in good agreement with the value for 
+bulk MoS 2 . [ 36,49,50 ] Differing from the mono-/multilayer MoS 2 
+ﬁ lms prepared by the conventional chemical vapour deposition 
+method, in which the MoS 2 layers are usually lying on the sub-
+strate with (001) planes parallel to the substrate surface, [ 51–53 ] 
+the molecular layers are perpendicular to the substrate for the 
+sputter-prepared MoS 2 ﬁ lm. Each MoS 2 grain in the polycrys-
+talline ﬁ lm consists of 12–20 MoS 2 monolayers and has a sec-
+tional area of 70–110 nm 2 (Figure  2 f). Layered materials usu-
+ally have a higher in-plane conductivity [ 12 ] and a much smaller 
+out-of-plane conductivity because of the large layer distance 
+and weak van der Waals force between adjacent layers. [ 50,54 ] For 
+example, the weak out-of-plane interaction of graphene leads 
+to out-of-plane electrical and thermal conductivities more than 
+1000 times lower than those of their in-plane analogues. [ 55 ] 
+Therefore, we can expect that the distinct vertically standing 
+layered structure of the MoS 2 ﬁ lm can greatly facilitate carrier 
+transport from the junction interface to the top Ag electrode. 
+Adv. Funct. Mater. 2015, 25, 2910–2919
+www.afm-journal.de
+www.MaterialsViews.com
+ Figure 1.  a) XRD patterns. b) Raman spectra of both as-prepared and annealed MoS 2 ﬁ lms. Inset in (a) shows the photograph of an annealed sample 
+of 150 nm MoS 2 ﬁ lm on Si substrate. Schematic illustrations in (b) depict the atomic vibration direction of E 1 2g (left) and A 1g (right) Raman modes of 
+MoS 2 . XPS spectra show the binding energies of c) Mo and d) S for the annealed MoS 2 ﬁ lm.
+ 16163028, 2015, 19, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.201500216 by Zhongshan University, Wiley Online Library on [23/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+FULL PAPER
+2913
+wileyonlinelibrary.com
+© 2015 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+To the best of our knowledge, this is the ﬁ rst demonstration 
+of vertically standing layered MoS 2 ﬁ lms produced by using a 
+magnetron sputtering method. 
+ To directly evaluate the energy offset at the MoS 2 /Si junc-
+tion interface, the scanning Kelvin probe microscopy (SKPM) 
+investigation was performed, as shown in  Figure  3 . Sur-
+face topographies in Figure  3 a,b indicate that the MoS 2 ﬁ lm 
+deposited by sputtering has a smooth sur-
+face. Notably, an evident potential difference 
+between the MoS 2 ﬁ lm and the Si substrate 
+is observed from the surface potential distri-
+butions (Figure  3 c,d). Figure  3 e shows the 
+height and the potential proﬁ les based on 
+the data extracted from the cross-sections in 
+Figure  3 a,c. The potential of the Si substrate 
+is higher than that of the MoS 2 ﬁ lm with a 
+difference of approx. 100 meV. This result 
+is in accordance with our anticipation that 
+the work function of the p-type Si substrate 
+should be larger than that of the n-type MoS 2 
+ﬁ lm. In this regard, the SKPM result pro-
+vides a direct evidence for the existence of a 
+junction barrier between the MoS 2 ﬁ lm and 
+the Si substrate. 
+ Figure  3 f depicts the current versus 
+voltage ( I – V ) characteristics of the MoS 2 /Si 
+p–n heterojunction in the dark. The effective 
+device area is 9 mm 2 . Signiﬁ cantly, the device 
+exhibits an excellent rectifying behavior 
+with a low-leakage current of approximately 
+0.0045 mA at −1 V and a high forward cur-
+rent of 23.34 mA at +1 V, yielding a high 
+rectiﬁ cation ratio of 5000. The nearly linear 
+ I – V curve of the Ag/MoS 2 /Ag stacking struc-
+ture in Figure S1 in Supporting Information 
+proves that such a rectifying characteristic 
+stems from the heterojunction between MoS 2 
+and Si, but not from the Ag/MoS 2 contact. 
+The turn-on voltage is determined by extrap-
+olating the  I – V curve to the intersection of 
+the abscissa, giving rise to a small value of 
+≈0.25 V. In addition, the ideality factor ( n ) 
+of the heterojunction could be deduced to 
+be 1.83 from the slop of the semi-log  I – V 
+curve in the forward bias direction, as shown 
+in Figure S2 in Supporting Information, 
+according to the following equation: [ 56 ] 
+ 
+n
+q
+k T
+V
+I
+d
+d ln
+B
+=
+ 
+(1)
+ 
+ where  q is the unit charge,  k B is the Boltz-
+mann’s constant, and  T is the absolute tem-
+perature. Though this value is somewhat 
+larger than that for an ideal diode ( n = 1), it 
+is very close to the optimized graphene/c-Si 
+heterojunction solar cells in previous work 
+( n = 1.8, whose power conversion efﬁ ciencies 
+under simulated AM 1.5 G solar irradiation 
+could be as high as 10.56%). [ 35 ] Furthermore, the  I – V curve of 
+the heterojunction in the dark could be described by thermi-
+onic emission theory of majority charge carriers over a poten-
+tial zero bias barrier,  Φ b , from the Si to MoS 2 ﬁ lm [ 57 ] 
+ 
+I
+I
+qV
+nk T
+exp
+1
+S
+B
+=
+⎛
+⎝⎜
+⎞
+⎠⎟−
+⎡
+⎣⎢
+⎤
+⎦⎥
+ 
+(2)
+ 
+Adv. Funct. Mater. 2015, 25, 2910–2919
+www.afm-journal.de
+www.MaterialsViews.com
+ Figure 2.  a) Schematic illustration of the MoS 2 /Si heterojunction-based photodetector. 
+b) Cross-sectional TEM image of the heterojunction. c) The line-scan EDS analysis along the 
+red line from MoS 2 ﬁ lm to Si in (b). d) HRTEM image of the heterojunction, indicating the 
+existence of an oxidation interfacial layer. e) HRTEM image of the MoS 2 ﬁ lm at the top surface. 
+The distance between two layers is approx. 0.67 nm, corresponding to the (001) face of MoS 2 . 
+f) Top-view HRTEM image of the MoS 2 ﬁ lm, verifying that the MoS 2 ﬁ lm consists of many 
+crystal domains. To facilitate the investigation, the ﬁ lm was directly deposited on the carbon-
+coated Cu grid by sputtering under the same conditions. The inset shows the enlarged HRTEM 
+image.
+ 16163028, 2015, 19, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.201500216 by Zhongshan University, Wiley Online Library on [23/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+FULL PAPER
+2914
+wileyonlinelibrary.com
+© 2015 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+ The saturation current of  I S is deﬁ ned by
+ 
+I
+AA T
+q
+k T
+exp
+S
+*
+2
+b
+B
+φ
+=
+−
+⎛
+⎝⎜
+⎞
+⎠⎟ 
+(3) 
+ where  A is the area of the device,  A * is the effective Richadson 
+constant, and it is 32 A cm −2 K −2 for p-type Si. [ 58 ] . Based on the 
+above equations,  Φ b can be estimated to be approx. 330 meV. 
+We note that the junction barrier height is larger than the value 
+estimated from the SKPM measurement (approx. 100 meV). 
+This is because the latter is more vulnerable to surface contami-
+nation or oxidation layer on the probe tip, leading to the under-
+estimation of the barrier height. The high rectiﬁ cation ratio, low 
+turn-on voltage, and small ideality factor unambiguously dem-
+onstrate the high quality of the heterojunction, thus offering a 
+starting point for its applications in optoelectronic devices. 
+ Next, we evaluated the photoresponse properties of the 
+MoS 2 /Si heterojunction. As shown in  Figure  4 a, the MoS 2 /Si 
+heterojunction exhibits an obvious photovoltaic activity under 
+the illumination of an NIR 808 nm laser 
+with a light intensity of 30 mW cm −2 ; the 
+photovoltage ( V ph ) and photocurrent ( I ph ) are 
+deduced to be 210 mV and 100 µA, respec-
+tively. As we know, a photodetector with 
+photovoltaic activity can operate without an 
+external power. This kind of self-powered 
+photodetector is, thus, a promising candidate 
+for future devices aiming at reduced size and 
+weight. From the photoresponse of the device 
+at zero external bias voltage (Figure  4 b), we 
+note that the device shows high sensitivity 
+to the incident 808 nm laser with a large 
+ I on / I off ratio of 8 × 10 3 . The steep rise and 
+fall edges suggest a fast response speed, indi-
+cating that electron–hole pairs could be effec-
+tively generated and separated in the MoS 2 /
+Si heterojunction. Also, the device possesses 
+an excellent stability and reproducibility to 
+pulsed light with about 23 s per cycle. The 
+photoresponse characteristics can be further 
+understood from the energy-band diagram 
+illustrated in Figure  4 c. Due to the difference 
+in Fermi level ( E F ), once the n-type MoS 2 
+ﬁ lm was deposited on the p-type Si substrate, 
+electrons in MoS 2 ﬁ lm will tend to move to 
+the Si side, whereas holes in Si will move to 
+MoS 2 ﬁ lm. Therefore, the energy levels near 
+the Si surface will bend downward whereas 
+the energy levels near the MoS 2 surface will 
+bend upward, eventually the Fermi levels 
+of MoS 2 and Si align in the same level. As 
+a result, a built-in electric ﬁ eld will present 
+near the MoS 2 /Si interface and has the direc-
+tion from Si to MoS 2 . Under light illumina-
+tion, electron–hole pairs will be generated, 
+which are then separated by the built-in 
+electric ﬁ eld and collected by the electrodes, 
+giving rise to photocurrent. The built-in elec-
+tric ﬁ eld at the junction interface ensures that 
+the device can operate at zero external bias 
+voltage. Figure  4 d plots the sensitivity of the photodetector as 
+a function of wavelength. It can be seen that the present device 
+exhibits a wide spectral response ranging from 450 to 1050 nm. 
+The peak sensitivity is located at around 820 nm, which is in 
+accordance with the absorption of MoS 2 ﬁ lm on the Si sub-
+strate (see Figure S3, Supporting Information), indicating that 
+the incident light can be efﬁ ciently absorbed by the relatively 
+thick MoS 2 layer. A 150 nm thick MoS 2 ﬁ lm was adopted in this 
+investigation since it was the optimal thickness for the MoS 2 /
+Si heterojunction photodetectors. Thinner MoS 2 ﬁ lm would 
+lead to the reduction of light absorption, whereas thicker ﬁ lms 
+would cause more defects-induced carrier recombination. 
+ Figure  5 a depicts the photoresponse characteristics of the 
+heterojunction under the light illumination with varied wave-
+length. We kept the light intensity identical (10 mW cm −2 ) 
+for all wavelengths during testing. It is found that the pho-
+tocurrent, along with the photovoltage, ﬁ rst increases with 
+increasing wavelength from 420 to 808 nm, and then tends to 
+Adv. Funct. Mater. 2015, 25, 2910–2919
+www.afm-journal.de
+www.MaterialsViews.com
+ Figure 3.  SKPM characterization of the MoS 2 ﬁ lm grown on the p-Si substrate. Surface topog-
+raphies of the MoS 2 /Si junction in a) 2D and b) 3D views. Surface potential distributions of 
+MoS 2 /Si junction in c) 2D and d) 3D views. e) Height and surface potential difference versus 
+lateral proﬁ le across the MoS 2 /Si interface along the white lines in (a) and (c). f) Typical  I – V 
+curves of the MoS 2 /Si heterojunction in both linear and semi-log plots in the dark. The inset 
+shows the photograph of the heterojunction-based photodetector.
+ 16163028, 2015, 19, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.201500216 by Zhongshan University, Wiley Online Library on [23/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+FULL PAPER
+2915
+wileyonlinelibrary.com
+© 2015 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+decrease at longer wavelength. This tendency is consistent with 
+the spectral response of the photodetector in Figure  4 d. More-
+over, we investigated the relationship of detection performance 
+with light intensity, as shown in Figure  5 b, by tuning the light 
+intensity of the 808 nm laser from 1 to 30 mW cm −2 . One can 
+see that both the photocurrent and the photovoltage highly 
+depend on the light intensity and increase with increasing light 
+intensity within the measurement range. Figure  5 c shows that 
+the photovoltage of the heterojunction increases rapidly from 
+144 to 202 mV when the light intensity changes from 1 to 
+20 mW cm −2 . However, further increase of the light intensity 
+leads to saturation of the photovoltage. The maximum photo-
+voltage of the device is supposedly determined by the Fermi 
+level difference between MoS 2 and Si and is about 600 mV 
+from the energy band diagram of the MoS 2 /Si heterojunction 
+in Figure  4 c. It is larger than the measured photovoltage of the 
+device, suggesting that the device performance may be further 
+enhanced by optimizing the junction interface. The depend-
+ence of photocurrent on light intensity at zero external bias 
+voltage is shown in the inset of Figure  5 c. The curve can be 
+well ﬁ tted with a power law,  I P ∼  P θ , where  θ determines the 
+response of the photocurrent to light intensity. The ﬁ tting gives 
+an almost straight line with  θ = 0.42, which is smaller than that 
+of low trap state junctions ( θ ≈ 1), [ 39,59,60 ] implying the presence 
+of some trap states between the Fermi level and the conduction 
+band edge. [ 61 ] 
+ Generally, the key ﬁ gure-of-merit parameters of responsivity 
+( R ), detectivity ( D *), and response speed are used to evaluate 
+the performance of a photodetector. Responsivity indicates how 
+the efﬁ ciency of a detector responds to the optical signals and is 
+given by the following equation: [ 21,37 ] 
+ 
+R
+I
+P
+ph
+in
+=
+ 
+(4)
+ 
+ where  P in is the illumination power on the active area of the 
+photodetector. Apparently, high responsivity indicates that 
+a large photocurrent can be achieved under a relatively low 
+optical input. On the other hand, detectivity represents the 
+ability of a detector to detect weak optical signals.  D * can be 
+calculated from the following expression: [ 21,37 ] 
+ 
+D
+A
+R
+qI
+R
+qJ
+2
+2
+*
+1/2
+d
+1/2
+d
+1/2
+(
+)
+(
+)
+=
+=
+ 
+(5) 
+ where  I d and  J d represent the dark current and dark cur-
+rent density, respectively. It is assumed that the dark current 
+is dominated by the shot noise for estimating detectivity. [ 21,37 ] 
+Equation  ( 5) suggests that a low dark current and a high 
+responsivity are desired for the photodetector to achieve high 
+detectivity. Based on Equation  ( 4) , responsivity of the MoS 2 /Si 
+heterojunction is estimated to be ≈300 mA W −1 under a light 
+Adv. Funct. Mater. 2015, 25, 2910–2919
+www.afm-journal.de
+www.MaterialsViews.com
+ Figure 4.  a)  I – V characteristics of the MoS 2 /Si heterojunction measured in the dark and under an NIR 808 nm laser (30 mW cm −2 ) illumination, 
+respectively. b) Photoresponse of the device under 808 nm laser illumination. The laser was turn on/off regularly to measure the time-dependent 
+response of the photodetector. No external bias voltage was applied. c) Energy band diagram of the MoS 2 /Si heterojunction under light illumination. 
+The electron afﬁ nity ( χ ) of p-Si and n-MoS 2 is 4.05 and 4.3 eV, respectively. The band gap ( E g ) of p-Si and n-MoS 2 is 1.12 and 1.3 eV, respectively.  E 0 , 
+ E F ,  E C , and  E V represent the vacuum energy level, Femi level, bottom of conduction band, and top of valence band, respectively. d) Spectral response 
+of the heterojunction measured in the wavelength range 350–1100 nm.
+ 16163028, 2015, 19, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.201500216 by Zhongshan University, Wiley Online Library on [23/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+FULL PAPER
+2916
+wileyonlinelibrary.com
+© 2015 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+intensity of 1 mW cm −2 , which is comparable to most of the 
+reported values for MoS 2 -based photodetectors. [ 21,32,62 ] How-
+ever, signiﬁ cant improvement in detectivity has been investi-
+gated for the MoS 2 /Si heterojunction; the value of ≈10 13 Jones 
+at 1 mW cm −2 is three orders of magnitude higher than other 
+MoS 2 -based photodetectors (Table  1 ), [ 32,63,64 ] and is close to the 
+Si p–n junction photodetector, [ 21,65 ] , indicating that the MoS 2 /
+Si heterojunction is extremely sensitive to small optical input 
+signals. More importantly, such a high  D * is acquired at zero 
+external bias voltage, in contrast to the relatively high bias 
+voltage needed in previous works. [ 33,37 ] Figure  5 d plots the  R 
+and  D * of the MoS 2 /Si heterojunction under zero bias voltage 
+as a function of incident light intensity. We note that both  R 
+and  D * increase with the decrease of light intensity. Trap states 
+in the MoS 2 layer or at the junction interface are suggested to 
+be responsible for this phenomenon. Under weak light inten-
+sity, the photogenerated electrons in MoS 2 will be captured by 
+the trap states. As a result of reduced recombination, the life-
+time for the photogenerated holes can be greatly prolonged, 
+leading to higher  R and  D *. However, the available states will be 
+remarkably reduced with increasing light intensity, eventually 
+causing the saturation of photoresponse. [ 33 ] Although different 
+light intensities have been used in previous works, the  D * in 
+this work represents the highest value reported so far. The ultra-
+high  D * can be ascribed to the low dark current of the device, 
+which is a characteristic of the junction-type photodetector, as 
+well as the large photocurrent at zero external bias voltage. 
+ Response speed is also one of the key ﬁ gure of merits 
+for a photodetector, particularly for that utilized in optical 
+communication, imaging, and so on. In this work, we further 
+investigate the response speed of the MoS 2 /Si heterojunc-
+tion photodetector by using an optical chopper to generate 
+the pulsed light with varied frequency from 0 to 4000 Hz 
+( Figure  6 ). The variation of photovoltage is then monitored 
+by an oscilloscope to estimate the response speed. Figure  6 a,b 
+shows that the photoresponse of the heterojunction to the 
+pulsed light is very fast with excellent long-term repeatability 
+in the frequency range from 50 to 4000 Hz. Further study 
+of the photovoltage as a function of frequency reveals a slow 
+relative balance ( V max − V min )/ V max decay (Figure  6 c); the rela-
+tive balance only decreases by less than 13% even at a high 
+frequency of 4000 Hz, suggesting that the MoS 2 /Si hetero-
+junction photodetector can work well over a wide switching fre-
+quency range and is capable of monitoring ultrafast optical sig-
+nals. From the magniﬁ ed photoresponse curve in Figure  6 e,f, 
+a small rise time ( t r ) and fall time ( t f ) of 3 and 40 µs, 
+respectively, can be estimated at zero external bias voltage. It 
+is worth pointing out that this small response time is the best 
+result achieved for the MoS 2 -based photodetectors (Table  1 ). 
+Furthermore, we investigated the air stability of the MoS 2 /Si 
+photodetector by placing it directly in air for a month without 
+any encapsulation. The device showed remarkably high dura-
+bility, and no obvious changes can be observed when the device 
+was measured at 4000 Hz pulsed light again (see Figure S4a, 
+Supporting Information). The  t r ( t f ) only slightly changes from 
+3 µs (40 µs) to 4 µs (42 µs) (Figure S4a,b, Supporting Informa-
+tion). The high stability of the device is directly related to the 
+excellent air stability of MoS 2 ﬁ lm. Also, the MoS 2 ﬁ lm coating 
+Adv. Funct. Mater. 2015, 25, 2910–2919
+www.afm-journal.de
+www.MaterialsViews.com
+ Figure 5.  a) Photoresponse characteristics of the MoS 2 /Si heterojunction measured under light illumination with different wavelengths. The light 
+intensity was ﬁ xed at 10 mW cm −2 . b) Photoresponse characteristics of the heterojunction measured under 808 nm laser illumination with different 
+light intensities. c) Photovoltage of the heterojunction as a function of light intensity. The inset shows the photocurrent at zero external bias voltage 
+as a function of light intensity. The curve can be ﬁ tted according to power law. d) Plots of responsivity and detectivity as a function of light intensity.
+ 16163028, 2015, 19, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.201500216 by Zhongshan University, Wiley Online Library on [23/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+FULL PAPER
+2917
+wileyonlinelibrary.com
+© 2015 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+on the Si substrate can prevent further oxidation of Si in air and 
+lead to high device stability. All the results demonstrate that the 
+MoS 2 /Si heterojunction photodetector can preserve high per-
+formance under air conditions for a long time, which is vital to 
+the commercial photodetectors. 
+ The high performance of the MoS 2 /Si heterojunction pho-
+todetector could be ascribed to the following aspects: i) the 
+existence of a strong build-in electric ﬁ eld at the MoS 2 and Si 
+interface can greatly facilitate the separation and transport of 
+photo-generated carriers, leading to the high response speed 
+of the heterojunction. In contrast, in a conventional photocon-
+ductor-type photodetector, the response speed is limited by the 
+transmit time of the carrier between the two ohmic contacts. 
+The presence of carrier trapping centers also largely prolongs 
+the response time of the photoconductor-type photodetector. 
+ii) As shown in Figure  6 d, due to the high in-plane mobility of 
+the MoS 2 layer, the vertically standing layered structure of the 
+MoS 2 layer offers high-speed paths for the transport of photo-
+generated carriers, resulting in a high response speed and large 
+photocurrent. iii) From the TEM image in Figure  2 d, a thin 
+SiO 2 layer can be observed at the MoS 2 ﬁ lm and Si interface, 
+which may serve as a passivation layer to reduce the interface 
+defects, thus reducing the dark current and lessening the inﬂ u-
+ence of interface defects on device performance. [ 66,67 ] 
+ The above results clearly unveil the important role of het-
+erojunction structure for enhancing the photoresponse proper-
+ties of MoS 2 . The sputtering method for generating the verti-
+cally standing layered MoS 2 ﬁ lms, as well as the unique device 
+Adv. Funct. Mater. 2015, 25, 2910–2919
+www.afm-journal.de
+www.MaterialsViews.com
+ Figure 6.  Photoresponse of the self-driven MoS 2 /Si heterojunction photodetector to pulsed NIR light irradiation (808 nm laser) with a frequency of 
+a) 50 Hz and b) 4000 Hz, respectively. c) Relative balance ( V max –  V min )/ V max versus switching frequency. The inset shows the schematic illustration of 
+the setup for studying the time response of the photodetector. The variation of photovoltage is monitored by an oscilloscope. d) Schematic illustration 
+shows the rapid separation and transportation of electrons and holes along the in-plane direction of MoS 2 during light illumination. e,f) show the 
+enlarged rise and fall edges, respectively, of the photoresponse curve. The rise time ( t r ) is the time interval for the response to rise from 10% to 90% 
+of its peak value. The fall time ( t f ) is the time interval for the response to decay from 90% to 10% of its peak value.
+ 16163028, 2015, 19, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.201500216 by Zhongshan University, Wiley Online Library on [23/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+FULL PAPER
+2918
+wileyonlinelibrary.com
+© 2015 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+Adv. Funct. Mater. 2015, 25, 2910–2919
+www.afm-journal.de
+www.MaterialsViews.com
+structure design, is expected to be generally applicable to other 
+2D metal dichalcogenides such as WS 2 and MoSe 2 , thus opening 
+the opportunities for a variety of high-performance optoelectronic 
+devices. Note that the power conversion efﬁ ciency for the self-
+powered MoS 2 /Si heterojunction is ≈0.26% under a light inten-
+sity of 30 mW cm −2 , which is somewhat smaller than the pre-
+vious reports for MoS 2 sheet-based solar cells. [ 14,15,24,25 ] The car-
+rier recombination induced by the defects at the junction inter-
+face and in the bulk ﬁ lm is suggested to be responsible for the 
+lower efﬁ ciency. Various improvements can be envisioned, such 
+as improvement of the crystal quality of MoS 2 ﬁ lm by optimizing 
+growth conditions and implementation of surface/interface pas-
+sivation to reduce carrier recombination. In addition, as the 
+response speed is related to the RC const
+
+# 补充材料（SI）
+
+Copyright WILEY-VCH Verlag GmbH & Co. KGaA, 69469 Weinheim, Germany, 2015.
+Supporting Information
+for Adv. Funct. Mater., DOI: 10.1002/adfm.201500216
+MoS2/Si Heterojunction with Vertically Standing Layered
+Structure for Ultrafast, High-Detectivity, Self-Driven Visible–
+Near Infrared Photodetectors
+Liu Wang, Jiansheng Jie,* Zhibin Shao, Qing Zhang, Xiaohong
+Zhang,* Yuming Wang, Zheng Sun, and Shuit-Tong Lee*
+
+ 
+ 
+1 
+ 
+Copyright WILEY-VCH Verlag GmbH & Co. KGaA, 69469 Weinheim, Germany, 2013. 
+ 
+Supporting Information  
+ 
+ 
+MoS2/Si Heterojunction with Vertically Standing Layered Structure for Ultra-fast, 
+High-Detectivity Visible-Near Infrared Self-Driven Photodetector 
+ 
+Liu Wang, Jiansheng Jie,* Zhibin Shao, Qing Zhang, Xiaohong Zhang,* Yuming Wang, 
+Zheng Sun, and Shuit-Tong Lee* 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure S1. I-V curve of the Ag/MoS2/Ag stacking structure, indicating the ohmic contact of 
+MoS2 with Ag electrode. 
+ 
+ 
+
+ 
+ 
+2 
+ 
+ 
+Figure S2. I-V curve of the MoS2/Si heterojunction measured at forward bias of 0-0.3 V. The 
+semi-logarithmic curve is fitted by a straight line. 
+ 
+ 
+ 
+Figure S3. Absorption spectrum of the MoS2 film on Si substrate. The absorption of bare Si 
+substrate was also plotted for comparison.  
+ 
+ 
+
+ 
+ 
+3 
+ 
+ 
+Figure S4. Photoresponse characteristics of the MoS2/Si heterojunction photodetector to 
+pulsed NIR light irradiation (808 nm laser) over time in air. The device shows negligible 
+performance degradation after storing in air for a month. 
+ 
+ 

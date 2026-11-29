@@ -1,0 +1,50 @@
+{
+  "key": "K15",
+  "arm": "A0",
+  "model": "flash",
+  "rep": 1,
+  "data": {
+    "doi": "10.1021/acs.nanolett.5b02559",
+    "journal_year": {
+      "journal": "Nano Letters",
+      "year": 2015
+    },
+    "material_thickness_nm": {
+      "material": "MoS2",
+      "thickness_nm": null
+    },
+    "layer_count": "单层",
+    "channel_lw_um": {
+      "L": 3,
+      "W": 5
+    },
+    "electrode": {
+      "material": "未说明",
+      "thickness_nm": null
+    },
+    "best_responsivity_aw": 50000,
+    "responsivity_conditions": {
+      "wavelength_nm": 635,
+      "optical_power": "lowest powers（脉冲激光 1 Hz 重复频率，功率依赖曲线中的最低光强端）",
+      "vds_v": 5,
+      "vg_v": null
+    },
+    "zero_gate_responsivity_aw": 10000,
+    "response_time": {
+      "rise": null,
+      "fall": "VG = 0 V 时 t ~10 s，VG = −40 V 时 t ~10 ms；最短衰减时间（90%−10%）7 ms，41 mW/cm2"
+    },
+    "device_count_and_attribution": {
+      "count": 5,
+      "note": "论文（正文+SI 表 T1）共展示 5 个独立器件：MoS2_1（单层，5×3 um，HfO2 封装）、MoS2_2（双层，7×4 um，HfO2）、MoS2_3（双层，12.5×2.4 um，HfO2）、MoS2_4（单层，6.0×1.5 um，Al2O3）、MoSe2（多层，11.5×6.5 um，HfO2）。最高响应度 5×10^4 A/W 属于单层 MoS2_1 器件（即正文 Figure 2/Figure 4 的主器件，VDS = 5 V，635 nm 脉冲光、最低光强、VG 在 −20 至 0 V 区间）；VG = 0 V 时 ~10^4 A/W 亦为该器件。表 T1 中“strong gate”下的响应度分别为 434、400、563、406、16 A/W，属各器件在强栅压下的数值，非最高响应度。"
+    }
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 9219,
+  "completion_tokens": 1843,
+  "reasoning_tokens": 1316,
+  "error": null,
+  "seconds": 9.6,
+  "artifact_sha": null,
+  "raw": "{\n  \"doi\": \"10.1021/acs.nanolett.5b02559\",\n  \"journal_year\": {\"journal\": \"Nano Letters\", \"year\": 2015},\n  \"material_thickness_nm\": {\"material\": \"MoS2\", \"thickness_nm\": null},\n  \"layer_count\": \"单层\",\n  \"channel_lw_um\": {\"L\": 3, \"W\": 5},\n  \"electrode\": {\"material\": \"未说明\", \"thickness_nm\": null},\n  \"best_responsivity_aw\": 50000,\n  \"responsivity_conditions\": {\"wavelength_nm\": 635, \"optical_power\": \"lowest powers（脉冲激光 1 Hz 重复频率，功率依赖曲线中的最低光强端）\", \"vds_v\": 5, \"vg_v\": null},\n  \"zero_gate_responsivity_aw\": 10000,\n  \"response_time\": {\"rise\": null, \"fall\": \"VG = 0 V 时 t ~10 s，VG = −40 V 时 t ~10 ms；最短衰减时间（90%−10%）7 ms，41 mW/cm2\"},\n  \"device_count_and_attribution\": {\"count\": 5, \"note\": \"论文（正文+SI 表 T1）共展示 5 个独立器件：MoS2_1（单层，5×3 um，HfO2 封装）、MoS2_2（双层，7×4 um，HfO2）、MoS2_3（双层，12.5×2.4 um，HfO2）、MoS2_4（单层，6.0×1.5 um，Al2O3）、MoSe2（多层，11.5×6.5 um，HfO2）。最高响应度 5×10^4 A/W 属于单层 MoS2_1 器件（即正文 Figure 2/Figure 4 的主器件，VDS = 5 V，635 nm 脉冲光、最低光强、VG 在 −20 至 0 V 区间）；VG = 0 V 时 ~10^4 A/W 亦为该器件。表 T1 中“strong gate”下的响应度分别为 434、400、563、406、16 A/W，属各器件在强栅压下的数值，非最高响应度。\"}\n}"
+}

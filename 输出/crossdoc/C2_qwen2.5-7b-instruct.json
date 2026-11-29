@@ -1,0 +1,47 @@
+{
+  "model": "qwen2.5-7b-instruct",
+  "arm": "C2",
+  "result": {
+    "Z13": {
+      "best_responsivity_aw": 2200,
+      "wavelength_nm": null,
+      "layer_count": "单层"
+    },
+    "C12": {
+      "best_responsivity_aw": null,
+      "wavelength_nm": null,
+      "layer_count": "多层"
+    },
+    "W15": {
+      "best_responsivity_aw": 300,
+      "wavelength_nm": null,
+      "layer_count": "多层"
+    },
+    "C22": {
+      "best_responsivity_aw": 0.703,
+      "wavelength_nm": null,
+      "layer_count": "单层"
+    },
+    "K15": {
+      "best_responsivity_aw": 434.0,
+      "wavelength_nm": null,
+      "layer_count": "单层"
+    },
+    "L13": {
+      "best_responsivity_aw": 880.0,
+      "wavelength_nm": 561,
+      "layer_count": "单层"
+    },
+    "B14": {
+      "best_responsivity_aw": 4.8,
+      "wavelength_nm": 940,
+      "layer_count": "少层"
+    },
+    "D14": {
+      "best_responsivity_aw": 418,
+      "wavelength_nm": 633,
+      "layer_count": "单层"
+    },
+    "_records": "【Z13】{\"key\": \"Z13\", \"best_responsivity_aw\": 2200, \"wavelength_nm\": null, \"layer_count\": \"单层\"}\n【C12】{\"key\": \"C12\", \"best_responsivity_aw\": null, \"wavelength_nm\": null, \"layer_count\": \"多层\"}\n【W15】{\"key\": \"W15\", \"best_responsivity_aw\": 300, \"wavelength_nm\": null, \"layer_count\": \"多层\"}\n【C22】{\"key\": \"C22\", \"best_responsivity_aw\": 0.703, \"wavelength_nm\": null, \"layer_count\": \"单层\"}\n【K15】{\"key\": \"K15\", \"best_responsivity_aw\": 434.0, \"wavelength_nm\": null, \"layer_count\": \"单层\"}\n【L13】{\"key\": \"L13\", \"best_responsivity_aw\": 880.0, \"wavelength_nm\": 561, \"layer_count\": \"单层\"}\n【B14】{\"key\": \"B14\", \"best_responsivity_aw\": 4.8, \"wavelength_nm\": 940, \"layer_count\": \"少层\"}\n【D14】{\"key\": \"D14\", \"best_responsivity_aw\": 418, \"wavelength_nm\": 633, \"layer_count\": \"单层\"}"
+  }
+}
